@@ -25,3 +25,4 @@ Session https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc. Parent cl-8.mae
 
 ## 12:00Z 11 Dec: moved home
 - cl-8.maestro gen 15 (11:58Z): Site__Agent__Programme-Manager exists (IaC org apply d52f10e). Attached with push; key published here 6078bde (same key); area moved to site/factory/dinis-cruz/cl-8/ with the debrief; pointer left in Site__Agent__Maestro. No .claude/settings.json hook in the seed (6256095): asked of cl-8.infra. Licence round carries over.
+- 12:00Z: debrief pushed here 8c9307b after cl-8.security's yes (checks: PDF sha256 and page diff matched); security scanned the published commit: clean.
