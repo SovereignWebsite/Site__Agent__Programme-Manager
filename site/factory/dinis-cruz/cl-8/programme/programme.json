@@ -1,0 +1,38 @@
+{
+  "schema": "programme.board/0.1",
+  "owner": "cl-8.programme-manager@dinis",
+  "as_of": "2026-12-11T14:45Z",
+  "basis": "Dinis Cruz, 14:39:09Z 11 Dec, in cl-8.programme-manager's session (event 34a87f9d): \"can you look at creating a global view of all our projects\"",
+  "sources": [
+    "session list of the account (titles and each session's own needs_action summary), read 14:40Z",
+    "Site__Agent__JML site/cards/cl-8.json (built 11:03Z, 27 agents)",
+    "Site__Agent__Licence-to-Operate cl-8 ledger (d8a44b0) and round tables",
+    "Site__Agent__Maestro site/accounts/accounts.json (rows last updated 3 to 10 Dec; some are stale)"
+  ],
+  "accounts": [
+    {"id": "cl-8", "maestro": "cl-8.maestro gen 15", "focus": "core account: governance, CRM, services, send, padel, media, infra, AWS, observability, Knee VR", "detail": "projects below"},
+    {"id": "cl-2", "maestro": "b.maestro (gen 12, licensed)", "focus": "commerce and book marketing, services twin, AWS cell, Black Hat EU map, showreel and Shorts, publishing", "last_seen": "2026-12-10T14:50Z", "detail": "to gather from b.maestro"},
+    {"id": "cl-3", "maestro": "cl-3.maestro gen 13", "focus": "ABP reviewer (licence reviews for cl-8), router, decisions, studio", "last_seen": "2026-12-11T00:27Z (commits)", "detail": "to gather from cl-3.maestro"},
+    {"id": "cl-4", "maestro": "cl-4.maestro gen 4", "focus": "CRM, AWS and Gmail cells; infra repositories (Site__Factory)", "last_seen": "2026-12-06T04:30Z (row)", "detail": "to gather from cl-4.maestro"},
+    {"id": "cl-1", "maestro": "cl-1.maestro", "focus": "video production, AWS", "last_seen": "2026-12-07T14:22Z (row)", "detail": "to gather from cl-1.maestro"},
+    {"id": "cl-5", "maestro": "to start", "focus": "another person's account; homes requested", "detail": "none"},
+    {"id": "cl-6", "maestro": "f.maestro", "focus": "waiting for a repository", "detail": "none"},
+    {"id": "cl-7", "maestro": "none", "focus": "not in the swarm", "detail": "none"}
+  ],
+  "projects": [
+    {"id": "licence", "name": "Licence to Operate", "owner": "cl-8.licence-to-operate gen 1", "state": "in progress", "summary": "0 licences issued; services.conductor and infra hold all four reviews and wait only on R1; programme-manager has R1 (14:39Z)", "waits_on_dinis": ["R1 lane sentence in each candidate's own session", "unblock cl-8.abp gen 3 or keep ABP on cl-3"], "depends_on": ["cl-3.abp via cl-8.maestro for ABP", "infra and security to merge the Licence: trailer check"]},
+    {"id": "crm", "name": "CRM and Black Hat EU follow-up", "owner": "cl-8.crm.conductor gen 8", "repos": ["AgileCell__Tool__CRM", "AgileCell__Event__BlackHat-EU-2026"], "state": "blocked", "summary": "12 cells built and reviewed; work paused beyond open items (~190 USD spent 10 Dec); debrief work built, applies once T1 is approved", "waits_on_dinis": ["T1: drop retired account B key from the CRM site trust list", "budget for the cell (revised quote Site__Agent__Conductor 48d996f)", "lane sentences in each cell's session", "blackhat-eu: three vault writes", "researcher: day 3 findings into the vault", "ios: pin end date or test change"], "depends_on": ["licence round", "crm.security T1 review"]},
+    {"id": "services", "name": "Services factory (deliveries)", "owner": "cl-8.services.conductor gen 5", "state": "running", "summary": "conductor working; examples daily harvest; research, critic, visualisation agents from 5 Dec", "waits_on_dinis": ["visualisation: show your own name or stay anonymous", "sgsend F-0015: merge the repository-creating infra change"], "depends_on": ["infra"]},
+    {"id": "send", "name": "SG/Send", "owner": "cl-8.send.conductor gen 5", "state": "blocked", "summary": "live debrief deck passes accessibility, layout and PDF checks (send.qa 90f2ced)", "waits_on_dinis": ["merge request bfb369a", "lane sentence for the licence"], "depends_on": ["licence round"]},
+    {"id": "padel", "name": "Padel (coach sites, studio, sound)", "owner": "cl-8.padel.conductor gen 11", "state": "partly blocked", "summary": "coach-site keepers, padel CRM, sound and production agents", "waits_on_dinis": ["whether the contact rule applies to a coach site, and that coach's consent", "SoundCloud client id and secret for padel.sound", "padel.production: which route for the master render"], "depends_on": ["counsel 8575d94 on coaches' names"]},
+    {"id": "media", "name": "Media platforms (SoundCloud, ElevenLabs, Suno)", "owner": "cl-8.account.conductor gen 9", "state": "partly blocked", "summary": "soundcloud gen 2 has published on Dinis's word, no licence yet; elevenlabs credits set (5,000 per album); suno gen 2 onboarding", "waits_on_dinis": ["soundcloud: yes to 1 Suno download credit per padel lesson"], "depends_on": ["licence round"]},
+    {"id": "infra", "name": "Infra (repositories, hooks, CI)", "owner": "cl-8.infra gen 7", "state": "blocked", "summary": "ten new agent repositories made (incl. programme-manager); compaction hook rollout and its own commits wait on its IaC key merge", "waits_on_dinis": ["merge infra's IaC key", "yes: infra attaches the ten new repositories with push, dev only, for the compaction hook", "Knee VR: invite the collaborator by hand or drop the field"], "depends_on": []},
+    {"id": "knee-vr", "name": "Knee VR", "owner": "cl-8.knee-vr.conductor gen 1 (started 11:24Z)", "state": "blocked", "summary": "new cell; JML re-review pass", "waits_on_dinis": ["which roles run on cl-8 or elsewhere", "whether to create the two agent-type homes", "yes to the cost quote", "who pays for roles outside cl-8", "push access for the outside collaborator"], "depends_on": ["infra"]},
+    {"id": "aws", "name": "AWS", "owner": "cl-8.aws.conductor gen 8", "state": "idle", "summary": "cell idle; key superseded, conducts by message", "waits_on_dinis": ["AWS cell stays on cl-8 or folds into cl-2", "how to restore its key", "aws.iam: push to Site__Platform__AWS and review of deployed changes"], "depends_on": ["cl-2.aws.conductor"]},
+    {"id": "observability", "name": "Observability (reporter)", "owner": "cl-8.observability.conductor gen 8", "state": "on hold", "summary": "reporter idle until a run is approved; about 52 to 56 USD per full run", "waits_on_dinis": ["budget or a quoted run for the reporter"], "depends_on": []},
+    {"id": "governance", "name": "Governance agents (decisions, counsel, security, accountant, JML, ABP)", "owner": "cl-8.maestro gen 15", "state": "running", "summary": "JML agent cards v0.1 live; counsel opinion on coaches' names 8575d94; accountant reviews", "waits_on_dinis": ["accountant: where each role runs; CRM cell budget", "cl-8.abp gen 3: take on reviews with a key, which repositories, how to reply"], "depends_on": []},
+    {"id": "sites", "name": "Sites (sovereignwebsite.ai)", "owner": "cl-8.sites.conductor gen 2", "state": "paused since 5 Dec", "summary": "eight questions open", "waits_on_dinis": ["answers to the eight sovereignwebsite.ai questions"], "depends_on": []},
+    {"id": "gmail", "name": "Gmail", "owner": "cl-8.gmail.conductor gen 3", "state": "idle since 5 Dec", "summary": "no open request", "waits_on_dinis": [], "depends_on": []},
+    {"id": "programme", "name": "Programme management", "owner": "cl-8.programme-manager gen 1", "state": "running", "summary": "own home since 11 Dec; licence debrief; this board v0.1", "waits_on_dinis": ["who the PA is"], "depends_on": ["each maestro for its account's projects"]}
+  ]
+}
