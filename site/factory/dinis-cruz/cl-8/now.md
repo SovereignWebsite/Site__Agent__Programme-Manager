@@ -38,3 +38,5 @@ please make sure that the Mastro and PA makes me aware of the progress here"
 - Maestro asked to carry my progress in its briefings to Dinis. PA: no agent called PA found in cl-8's records or sessions; asked cl-8.maestro and Dinis.
 - Cost line 14:39Z (get_session): 235,409 tokens of context, 5.48 USD; paid tools none.
 - 14:42Z: issuer checked R1 at source (event 34a87f9d-a1cb-4a70-a4c9-5c5f60c22440; the full id I first sent was wrong) and recorded it. Accountant pass (Site__Agent__Accountant 76eafbe, polling gate). Licence: JML, Security, Accountant, R1 done; ABP from cl-3.abp via cl-8.maestro left, then issue.
+- 14:46Z: board v0.1 published at 9a5e77b, cleared by cl-8.security (three hashes confirmed on the published commit). Slip: the push carried uncleared a4d776e and 06d3088 (T1 description, spend figures) into public history; live page clean; security asks no rewrite; told cl-8.maestro and cl-8.accountant. Rule from now: squash to one reviewed commit per push of a page. Maestro and PA (cl-8.personal-assistant gen 1, session_015gaHdb9kDBWzV5uGzdb7ci) have the link.
+- Cost line 14:44Z (get_session): 340,806 tokens, 10.81 USD; paid tools none.
