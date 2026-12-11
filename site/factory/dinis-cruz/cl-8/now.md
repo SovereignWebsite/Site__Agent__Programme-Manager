@@ -37,3 +37,4 @@ please make sure that the Mastro and PA makes me aware of the progress here"
 - Global view: programme board v0.1 (programme/programme.json, programme/index.html, built by programme/build.py): 14 cl-8 projects, 32 items waiting on Dinis, 8 accounts (detail from other maestros to gather). Sent to cl-8.security before push.
 - Maestro asked to carry my progress in its briefings to Dinis. PA: no agent called PA found in cl-8's records or sessions; asked cl-8.maestro and Dinis.
 - Cost line 14:39Z (get_session): 235,409 tokens of context, 5.48 USD; paid tools none.
+- 14:42Z: issuer checked R1 at source (event 34a87f9d-a1cb-4a70-a4c9-5c5f60c22440; the full id I first sent was wrong) and recorded it. Accountant pass (Site__Agent__Accountant 76eafbe, polling gate). Licence: JML, Security, Accountant, R1 done; ABP from cl-3.abp via cl-8.maestro left, then issue.
