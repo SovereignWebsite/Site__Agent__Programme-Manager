@@ -9,6 +9,11 @@
           "account": "cl-8",
           "agent": "cl-8.programme-manager@dinis",
           "agent_json": "factory/dinis-cruz/cl-8/agent.json"
+        },
+        {
+          "account": "cl-3",
+          "agent": "cl-3.send.pm@dinis",
+          "agent_json": "factory/dinis-cruz/cl-3/send-pm/agent.json"
         }
       ]
     }
