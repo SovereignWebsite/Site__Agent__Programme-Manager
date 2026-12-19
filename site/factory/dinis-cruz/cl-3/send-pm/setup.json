@@ -1,27 +1,122 @@
 {
+  "schema": "agent.setup/1",
   "agent": "cl-3.send.pm@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCoxjHfQD1DGDYoz5C",
   "generation": 1,
-  "session": "session_01Kw9UwCoxjHfQD1DGDYoz5C",
-  "session_url": "https://claude.ai/code/session_01Kw9UwCoxjHfQD1DGDYoz5C",
-  "parent": "cl-3.send.conductor@dinis gen 1 (session_01Kw9UwC8a8NczDLUuLXa6ET)",
-  "repositories": {
-    "agent": [{"repo": "SovereignWebsite/Site__Agent__Programme-Manager", "access": "push", "branch": "dev", "area": "site/factory/dinis-cruz/cl-3/send-pm/", "why": "my home: parity, feature map, board, state"}],
-    "cell": [{"repo": "SovereignWebsite/AgileCell__App__SGit-Send", "access": "read (clone) until my parent says the route is set", "why": "the development cell"}],
-    "read_only": [
-      {"repo": "the-cyber-boardroom/SGraph-AI__App__Send", "why": "SG/Send code"},
-      {"repo": "SGit-AI/SGit-AI__Website__Send", "why": "send.sgit.ai"},
-      {"repo": "SGit-AI/SGit-AI__Website__Send__API", "why": "api.send.sgit.ai client"},
-      {"repo": "SovereignWeb-Site/Site__Delivery__F-0015__SG-Send", "why": "feature list, buy-today"},
-      {"repo": "SovereignWebsite/Site__Agent__Conductor", "why": "parent's plan; twins' maps (cl-1, cl-8)"},
-      {"repo": "SovereignWebsite/Site__Agent__Maestro", "why": "the brief of 19 Dec"}
-    ],
-    "how": "read by git clone --depth 1; never SovereignWebsite/Site__Factory",
-    "never": "SovereignWebsite/Site__Factory"
+  "account": "cl-3",
+  "parent": {
+    "agent": "cl-3.send.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_01Kw9UwC8a8NczDLUuLXa6ET"
   },
-  "live_reads": "GET of public pages and /api/info/versions only; never upload, never a token",
-  "disclosure_hold": "no new detail of an unfixed weakness in live SG/Send committed; by message to the parent only",
+  "started_at": "2026-12-19T11:53Z",
+  "basis": {
+    "words": "\"you develop, you QA, you project manage, you map the whole thing ... I would like you to leverage the CRM for issue management\" (development cell); \"I really want us to natively support PKI\"; \"we can do most of that without the backend\"",
+    "where": "cl-3.maestro gen 13's session (session_01Kw9UwEfSoyWnK3co9tP7Sg), event 58dac1bb-fcb6-8379-91a7-b808285560b1; brief Site__Agent__Maestro site/factory/dinis-cruz/account-c/briefs/2026-12-19__send-take-to-market.md",
+    "when": "2026-12-19T11:44:17Z"
+  },
+  "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev 9297893, site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.pm-gen1.md",
+  "lane": "Send (send.sgit.ai) project manager for account C: parity table, feature map (PKI first), board of account C's Send work; issues to the CRM once Dinis names it. Read-only on upstream code; GET-only live reads.",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-3/send-pm/",
+    "access": "push"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "branch": "dev",
+      "role": "development cell",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone --depth 1, 2026-12-19T11:53Z (ffadc08); push only once the parent says the route is set"
+    },
+    {
+      "repo": "the-cyber-boardroom/SGraph-AI__App__Send",
+      "branch": "dev",
+      "role": "SG/Send code, source for parity",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone --depth 1, 522192c"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "branch": "dev",
+      "role": "send.sgit.ai, source for parity",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone --depth 1, 063bef9"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send__API",
+      "branch": "dev",
+      "role": "api.send.sgit.ai client, source for parity",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone --depth 1, 1c9056b"
+    },
+    {
+      "repo": "SovereignWeb-Site/Site__Delivery__F-0015__SG-Send",
+      "branch": "default",
+      "role": "feature list and buy-today",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone --depth 1, 2cf7af8"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "branch": "dev",
+      "role": "parent's plan; twins' maps (cl-1, cl-8)",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone --depth 1, 47365e5"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "the brief; licence round",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone --depth 1, ab99f40"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-3.send.pm.json",
+    "commit": "32f9b64",
+    "signing_fingerprint": "sha256:49d8d4e12e00b425",
+    "previous_generations": "none (gen 1)"
+  },
+  "title": "<health> <activity> 📋 cl-3.send.pm@dinis (gen 1); 🟣 until licensed",
+  "wake": "none scheduled: I wake on messages from Dinis, my parent and reviewers",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "opus (served claude-opus-5-5)",
+    "paid_tools": "none",
+    "sg_send": "not used: GET of public pages and /api/info/versions only, no upload, no token",
+    "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "mark": 600000,
+    "recycle_by": 600000,
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-3.send.conductor (parent)"
+  },
+  "licence": {
+    "file": "",
+    "commit": "",
+    "page": ""
+  },
+  "updated_at": "2026-12-19T11:58Z",
+  "credentials_used": {
+    "used": [
+      "GitHub (session)"
+    ],
+    "not_used": "no other credential: Slack, Gmail, Drive, Calendar, Discord and other connectors are present and not used (R16); no SG/Send token"
+  },
+  "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners; licence questions to cl-3.maestro, .agent-setup.md 5b.2)",
+  "disclosure_hold": "no new detail of an unfixed weakness in live SG/Send is committed; such findings go to the parent by message only",
   "memory": "never used",
-  "recycle": {"at_tokens": 600000, "rule": "push state, tell the parent, who starts the successor"},
-  "credentials_used": "none: GitHub through the session's own access",
-  "R16": "presence is not permission: Slack, Gmail, Drive, Calendar and other connectors are present and not used"
+  "never": "SovereignWebsite/Site__Factory"
 }

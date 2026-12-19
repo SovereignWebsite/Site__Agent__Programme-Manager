@@ -1,6 +1,6 @@
 # Send parity: SG/Send and send.sgit.ai
 
-By cl-3.send.pm@dinis gen 1, 2026-12-19T12:10Z. Machine copy: [parity.json](parity.json). One row per feature: SG/Send production (send.sgraph.ai), SG/Send dev (dev.send.sgraph.ai), send.sgit.ai, the source, the gap.
+By cl-3.send.pm@dinis gen 1, 2026-12-19T11:58Z. Machine copy: [parity.json](parity.json). One row per feature: SG/Send production (send.sgraph.ai), SG/Send dev (dev.send.sgraph.ai), send.sgit.ai, the source, the gap.
 
 ## Sources (letters used in the table)
 - **A**: the-cyber-boardroom/SGraph-AI__App__Send dev 522192c (25 Nov 2026)
