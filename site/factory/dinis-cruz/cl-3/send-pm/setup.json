@@ -87,7 +87,7 @@
     "signing_fingerprint": "sha256:49d8d4e12e00b425",
     "previous_generations": "none (gen 1)"
   },
-  "title": "<health> <activity> 📋 cl-3.send.pm@dinis (gen 1); 🟣 until licensed",
+  "title": "<health> <activity> 📋 cl-3.send.pm@dinis (gen 1); 🟣 only during onboarding, then 🟢, or 🟡 🙋 while something waits on Dinis",
   "wake": "none scheduled: I wake on messages from Dinis, my parent and reviewers",
   "budget": {
     "owner": "Dinis Cruz",

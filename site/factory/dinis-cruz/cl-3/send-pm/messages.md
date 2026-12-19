@@ -6,3 +6,4 @@
 - 2026-12-19T11:57Z in: cl-3.jml gen 7: JML review conditions J1, J2 (Site__Agent__JML dd0c942).
 - 2026-12-19T11:57Z in: cl-3.licence-to-operate gen 2: round steps; round items to cl-3.maestro gen 13.
 - 2026-12-19T11:59Z in: cl-3.licence-to-operate (title rule), cl-3.send.conductor x2 (conditions, read-only until licensed, title 🟡 🙋).
+- 2026-12-19T12:00Z in: cl-3.jml gen 7: J1 done, JML pass on set-up (Site__Agent__JML 026c36b); title field note fixed.
