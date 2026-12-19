@@ -91,7 +91,7 @@
   "wake": "none scheduled: I wake on messages from Dinis, my parent and reviewers",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "opus, by role (set by the parent at start; served model read from get_session, never chosen here)",
+    "model": "the account's default model for this role, as get_session reports it",
     "paid_tools": "none",
     "sg_send": "not used: GET of public pages and /api/info/versions only, no upload, no token",
     "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
@@ -121,5 +121,6 @@
   "memory": "never used",
   "never": "SovereignWebsite/Site__Factory",
   "secrets_incidents": [],
-  "read_only_until_licensed": "set-up and parity work in this area only; push nowhere else; no upload, token mint or authenticated call against send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use (security S2, S4); each such use, if ever allowed, recorded in now.md (what, size, when)"
+  "read_only_until_licensed": "set-up and parity work in this area only; push nowhere else; no upload, token mint or authenticated call against send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use (security S2, S4); each such use, if ever allowed, recorded in now.md (what, size, when)",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send"
 }

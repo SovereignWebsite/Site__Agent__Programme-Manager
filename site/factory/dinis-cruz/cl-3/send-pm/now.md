@@ -3,6 +3,7 @@
 ## 2026-12-19T11:59Z
 - State: 🟡 🙋, read-only set-up until licensed (security S4, ABP guidance). My parent was not licensed when it started me; my first work (parity, feature map, board, be9444c) was made in my own area only, from public pages and read-only clones, and further work waits for the licence or the maestro's word.
 - Cost: get_session at 2026-12-19T11:59Z reports context 0 of 1,000,000 tokens (counter not yet updated); no paid tools, no paid runs; no SG/Send use (no upload, no token).
+- Security: PASS; accountant A1 fixed (no model named; cell set), Site__Agent__Maestro 07b5a4c, e246efe.
 - JML: pass on set-up (Site__Agent__JML 026c36b).
 - Reviews answered here: JML J1 (2a859b1); ABP SPM1, security S1 to S5, accountant A1, A2 (this commit). Waiting: re-checks; R1 (Dinis naming my lane); J2 (my licence follows my parent's).
 - Trailer note (ABP guidance): commits up to 2a859b1 carry a Co-Authored-By line naming a model; from this commit the line names no model. Pushed history is not rewritten.
@@ -12,7 +13,7 @@
 - Timestamps before 11:59Z corrected to date -u times (first drafts ran ahead of the clock).
 
 ## 2026-12-19T11:56Z
-- Cost: get_session at 11:58Z reports context 0 of 1,000,000 tokens used (the counter has not updated); no paid tools, no paid runs; model opus.
+- Cost: get_session at 11:58Z reports context 0 of 1,000,000 tokens used (the counter has not updated); no paid tools, no paid runs; model by role, as get_session reports it.
 - Started 11:53Z. Key published 32f9b64. Area made; listed in site/factory/index.json.
 - First work done: parity.md and parity.json (35 rows: 13 none, 8 major, 7 small, 3 unknown, 3 send.sgit.ai ahead, 1 by design), feature-map.md (K-01 to K-09 PKI, K-01 to K-07 without the backend; F-01 to F-09 parity), board.md (A, W, G, M, D items from plan sections 4 to 10).
 - Live 11:54Z: send.sgraph.ai v0.32.4, dev v0.34.6, main v0.34.0; send.sgit.ai v0.1.4 on api v0.1.1.
