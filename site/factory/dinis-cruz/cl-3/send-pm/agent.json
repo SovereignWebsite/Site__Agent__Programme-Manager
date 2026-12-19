@@ -9,15 +9,27 @@
   "reports_to": "Dinis Cruz",
   "parent": "cl-3.send.conductor@dinis gen 1 (session_01Kw9UwC8a8NczDLUuLXa6ET)",
   "started": "2026-12-19T11:53Z, start prompt Site__Agent__Conductor 9297893 (site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.pm-gen1.md)",
-  "key": {"file": "site/keys/cl-3.send.pm.json", "commit": "32f9b64", "signing_fingerprint": "sha256:49d8d4e12e00b425"},
+  "key": {
+    "file": "site/keys/cl-3.send.pm.json",
+    "commit": "32f9b64",
+    "signing_fingerprint": "sha256:49d8d4e12e00b425"
+  },
   "home": "SovereignWebsite/Site__Agent__Programme-Manager, area site/factory/dinis-cruz/cl-3/send-pm/",
-  "state": "active",
+  "state": "active, read-only set-up until licensed",
   "waiting_on": [
-    {"what": "which CRM holds Send's issues (board D-01 to D-04 all wait on Dinis)", "who": "Dinis Cruz, via cl-3.send.conductor", "since": "2026-12-19T11:56Z"},
-    {"what": "licence round", "who": "cl-3.licence-to-operate (questions to cl-3.maestro)", "since": "2026-12-19T11:56Z"}
+    {
+      "what": "which CRM holds Send's issues (board D-01 to D-04 all wait on Dinis)",
+      "who": "Dinis Cruz, via cl-3.send.conductor",
+      "since": "2026-12-19T11:56Z"
+    },
+    {
+      "what": "licence round",
+      "who": "cl-3.licence-to-operate (questions to cl-3.maestro)",
+      "since": "2026-12-19T11:56Z"
+    }
   ],
   "licence": "not yet licensed; joins account C's round",
-  "updated": "2026-12-19T11:56Z",
+  "updated": "2026-12-19T11:59Z",
   "setup": "setup.json (agent.setup/1)",
-  "jml": "conditions J1 (answered in this commit), J2 (licence follows the parent's), Site__Agent__JML dd0c942"
+  "jml": "reviews: JML conditions J1, J2 (Site__Agent__JML dd0c942); security S1 to S5 and accountant A1, A2 (Site__Agent__Maestro 2135f04); ABP SPM1 (5213f6b); answered in this area"
 }

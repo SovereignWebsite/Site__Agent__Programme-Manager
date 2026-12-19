@@ -1,6 +1,12 @@
 # cl-3.send.pm: now
 
 ## 2026-12-19T11:59Z
+- State: 🟡 🙋, read-only set-up until licensed (security S4, ABP guidance). My parent was not licensed when it started me; my first work (parity, feature map, board, be9444c) was made in my own area only, from public pages and read-only clones, and further work waits for the licence or the maestro's word.
+- Cost: get_session at 2026-12-19T11:59Z reports context 0 of 1,000,000 tokens (counter not yet updated); no paid tools, no paid runs; no SG/Send use (no upload, no token).
+- Reviews answered here: JML J1 (2a859b1); ABP SPM1, security S1 to S5, accountant A1, A2 (this commit). Waiting: re-checks; R1 (Dinis naming my lane); J2 (my licence follows my parent's).
+- Trailer note (ABP guidance): commits up to 2a859b1 carry a Co-Authored-By line naming a model; from this commit the line names no model. Pushed history is not rewritten.
+
+## 2026-12-19T11:59Z
 - JML review (cl-3.jml gen 7, Site__Agent__JML dd0c942): conditions. J1 answered here: setup.json now agent.setup/1, role.md has Wrong session, R14, R16 and memory, now.md has a cost line. J2: my licence follows my parent's. Round runs with cl-3.maestro; 🟣 until licensed.
 - Timestamps before 11:59Z corrected to date -u times (first drafts ran ahead of the clock).
 

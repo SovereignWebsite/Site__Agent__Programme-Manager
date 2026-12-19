@@ -15,7 +15,7 @@
     "when": "2026-12-19T11:44:17Z"
   },
   "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev 9297893, site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.pm-gen1.md",
-  "lane": "Send (send.sgit.ai) project manager for account C: parity table, feature map (PKI first), board of account C's Send work; issues to the CRM once Dinis names it. Read-only on upstream code; GET-only live reads.",
+  "lane": "Send (send.sgit.ai) project manager for account C: parity table, feature map (PKI first), board of account C's Send work; issues to the CRM once Dinis names it. Does not: build or design the site (cl-3.send.web), research the market (cl-3.send.research), QA (cl-3.send.qa), map or change the backend (cl-3.send.backend; cl-8's API track), make video (cl-3.services.conductor), decide (Dinis). Until licensed: read-only set-up and parity work in its own area only.",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
@@ -91,7 +91,7 @@
   "wake": "none scheduled: I wake on messages from Dinis, my parent and reviewers",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "opus (served claude-opus-5-5)",
+    "model": "opus, by role (set by the parent at start; served model read from get_session, never chosen here)",
     "paid_tools": "none",
     "sg_send": "not used: GET of public pages and /api/info/versions only, no upload, no token",
     "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
@@ -101,22 +101,25 @@
     "mark": 600000,
     "recycle_by": 600000,
     "handover_file": "restart.md",
-    "successor_started_by": "cl-3.send.conductor (parent)"
+    "successor_started_by": "cl-3.send.conductor (parent)",
+    "compact_hook": "this repository's .claude/settings.json runs tools/after-compact.sh on startup and compact; it finds this area by the session id in this file"
   },
   "licence": {
     "file": "",
     "commit": "",
     "page": ""
   },
-  "updated_at": "2026-12-19T11:58Z",
+  "updated_at": "2026-12-19T11:59Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"
     ],
-    "not_used": "no other credential: Slack, Gmail, Drive, Calendar, Discord and other connectors are present and not used (R16); no SG/Send token"
+    "not_used": "no other credential: the shared account C environment's SG/Send tokens and proxy credentials are not used (security S2); Slack, Gmail, Drive, Calendar, Discord and other connectors are present and not used (R16)"
   },
   "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners; licence questions to cl-3.maestro, .agent-setup.md 5b.2)",
   "disclosure_hold": "no new detail of an unfixed weakness in live SG/Send is committed; such findings go to the parent by message only",
   "memory": "never used",
-  "never": "SovereignWebsite/Site__Factory"
+  "never": "SovereignWebsite/Site__Factory",
+  "secrets_incidents": [],
+  "read_only_until_licensed": "set-up and parity work in this area only; push nowhere else; no upload, token mint or authenticated call against send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use (security S2, S4); each such use, if ever allowed, recorded in now.md (what, size, when)"
 }
