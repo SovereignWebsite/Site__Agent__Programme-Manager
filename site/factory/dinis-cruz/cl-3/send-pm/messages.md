@@ -9,3 +9,4 @@
 - 2026-12-19T12:00Z in: cl-3.jml gen 7: J1 done, JML pass on set-up (Site__Agent__JML 026c36b); title field note fixed.
 - 2026-12-19T12:00Z in: cl-3.send.conductor: JML pass, security PASS (Site__Agent__Maestro 07b5a4c, e246efe); accountant A1: no model named, cell set. Fixed.
 - 2026-12-19T12:01Z in: cl-3.security-accountant gen 5: A1 closed, accountant PASS (Site__Agent__Maestro 79c4133).
+- 2026-12-19T12:02Z in: cl-3.abp gen 7: SPM2 met; SPM1 open until Dinis names cl-3.send.pm (Site__Agent__Maestro 69cbcf5).

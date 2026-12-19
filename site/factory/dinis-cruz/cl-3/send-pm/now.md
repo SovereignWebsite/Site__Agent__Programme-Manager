@@ -3,7 +3,7 @@
 ## 2026-12-19T11:59Z
 - State: 🟡 🙋, read-only set-up until licensed (security S4, ABP guidance). My parent was not licensed when it started me; my first work (parity, feature map, board, be9444c) was made in my own area only, from public pages and read-only clones, and further work waits for the licence or the maestro's word.
 - Cost: get_session at 2026-12-19T11:59Z reports context 0 of 1,000,000 tokens (counter not yet updated); no paid tools, no paid runs; no SG/Send use (no upload, no token).
-- Security PASS, accountant PASS (Site__Agent__Maestro 79c4133), JML pass; ABP SPM2 met (secrets_incidents since 8c9e5d8). Left: ABP close, R1 (Dinis), J2 (parent first).
+- Security PASS, accountant PASS (Site__Agent__Maestro 79c4133), JML pass; ABP SPM2 met (secrets_incidents since 8c9e5d8). ABP: SPM2 met, SPM1 open until Dinis names me (69cbcf5). Left: R1 = ABP SPM1 (Dinis names cl-3.send.pm; then quote event and time in setup.json basis), J2 (parent first).
 - JML: pass on set-up (Site__Agent__JML 026c36b).
 - Reviews answered here: JML J1 (2a859b1); ABP SPM1, security S1 to S5, accountant A1, A2 (this commit). Waiting: re-checks; R1 (Dinis naming my lane); J2 (my licence follows my parent's).
 - Trailer note (ABP guidance): commits up to 2a859b1 carry a Co-Authored-By line naming a model; from this commit the line names no model. Pushed history is not rewritten.
