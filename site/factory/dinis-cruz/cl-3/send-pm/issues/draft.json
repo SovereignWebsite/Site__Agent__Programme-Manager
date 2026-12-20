@@ -11,7 +11,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "brief 2026-12-19__send-take-to-market.md; plan.md",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.conductor",
+        "cell": "programme",
+        "lane": "programme",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-P",
@@ -23,7 +29,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "parity.md; plan section 2",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.pm",
+        "cell": "development",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-K",
@@ -35,7 +47,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "feature-map.md section 1",
-      "fields": {}
+      "fields": {
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 PKI track with cl-3",
+        "cell": "development",
+        "lane": "pki",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-W",
@@ -47,7 +65,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "plan section 5",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.web",
+        "cell": "development",
+        "lane": "website",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-Q",
@@ -59,7 +83,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "plan section 12",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.qa",
+        "cell": "QA and docs",
+        "lane": "qa",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-M",
@@ -71,7 +101,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "plan section 6",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.research",
+        "cell": "development",
+        "lane": "market",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-D",
@@ -83,7 +119,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "plan section 4",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.writer; cl-3.services.conductor",
+        "cell": "QA and docs",
+        "lane": "docs",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-A",
@@ -95,7 +137,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "plan section 7",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.pm with cl-3.send.web",
+        "cell": "development",
+        "lane": "admin",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-B",
@@ -107,7 +155,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "plan sections 8 and 11",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.backend",
+        "cell": "back end",
+        "lane": "backend",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-R",
@@ -119,7 +173,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "plan section 10",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.conductor",
+        "cell": "programme",
+        "lane": "decisions",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-R1",
@@ -131,7 +191,13 @@
       "state": "waiting",
       "blocked_by": [],
       "source": "board D-01",
-      "fields": {}
+      "fields": {
+        "account": "Dinis",
+        "agent": "Dinis",
+        "cell": "programme",
+        "lane": "decisions",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-R2",
@@ -143,7 +209,13 @@
       "state": "waiting",
       "blocked_by": [],
       "source": "board D-02; parity P-08",
-      "fields": {}
+      "fields": {
+        "account": "Dinis",
+        "agent": "Dinis",
+        "cell": "programme",
+        "lane": "decisions",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-R3",
@@ -155,7 +227,13 @@
       "state": "waiting",
       "blocked_by": [],
       "source": "board D-03; T-060",
-      "fields": {}
+      "fields": {
+        "account": "Dinis",
+        "agent": "Dinis",
+        "cell": "programme",
+        "lane": "decisions",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-R4",
@@ -167,7 +245,13 @@
       "state": "waiting",
       "blocked_by": [],
       "source": "board D-04",
-      "fields": {}
+      "fields": {
+        "account": "Dinis",
+        "agent": "Dinis",
+        "cell": "programme",
+        "lane": "decisions",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-R5",
@@ -179,7 +263,13 @@
       "state": "waiting",
       "blocked_by": [],
       "source": "licence round",
-      "fields": {}
+      "fields": {
+        "account": "Dinis",
+        "agent": "Dinis",
+        "cell": "programme",
+        "lane": "decisions",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-R6",
@@ -191,7 +281,13 @@
       "state": "waiting",
       "blocked_by": [],
       "source": "plan section 11",
-      "fields": {}
+      "fields": {
+        "account": "Dinis",
+        "agent": "Dinis",
+        "cell": "programme",
+        "lane": "decisions",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-R7",
@@ -203,7 +299,13 @@
       "state": "waiting",
       "blocked_by": [],
       "source": "feature-map K-08",
-      "fields": {}
+      "fields": {
+        "account": "Dinis",
+        "agent": "Dinis",
+        "cell": "programme",
+        "lane": "decisions",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-P08",
@@ -220,7 +322,12 @@
       "source": "P-08, F-01",
       "fields": {
         "parity_gap": "major",
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 client track (cl-3 tracks)",
+        "cell": "development",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -237,7 +344,12 @@
       "source": "P-10, F-02; cl-8 client v0.1.2 candidate",
       "fields": {
         "parity_gap": "major",
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 client track (cl-3 tracks)",
+        "cell": "development",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -255,7 +367,12 @@
       "source": "P-18, F-06",
       "fields": {
         "parity_gap": "major",
-        "backend": "yes"
+        "backend": "yes",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 client track (cl-3 tracks)",
+        "cell": "back end",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -272,7 +389,12 @@
       "source": "P-09, F-03",
       "fields": {
         "parity_gap": "major",
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 client track (cl-3 tracks)",
+        "cell": "development",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -289,7 +411,12 @@
       "source": "P-11, F-04",
       "fields": {
         "parity_gap": "major",
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 client track (cl-3 tracks)",
+        "cell": "development",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -306,7 +433,12 @@
       "source": "P-35, F-05; cl-8 plan section 2",
       "fields": {
         "parity_gap": "major",
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 client track (cl-3 tracks)",
+        "cell": "development",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -323,7 +455,12 @@
       "source": "P-20, F-07",
       "fields": {
         "parity_gap": "major",
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 client track (cl-3 tracks)",
+        "cell": "development",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -340,7 +477,12 @@
       "source": "P-13, P-17, P-19, F-08",
       "fields": {
         "parity_gap": "small",
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 client track (cl-3 tracks)",
+        "cell": "development",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -355,7 +497,12 @@
       "source": "P-29, P-30, F-09",
       "fields": {
         "parity_gap": "small",
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 client track (cl-3 tracks)",
+        "cell": "development",
+        "lane": "parity",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -371,7 +518,12 @@
       ],
       "source": "feature-map K-01",
       "fields": {
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 PKI track with cl-3",
+        "cell": "development",
+        "lane": "pki",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -387,7 +539,12 @@
       ],
       "source": "feature-map K-02",
       "fields": {
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 PKI track with cl-3",
+        "cell": "development",
+        "lane": "pki",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -401,7 +558,12 @@
       "blocked_by": [],
       "source": "feature-map K-03",
       "fields": {
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 PKI track with cl-3",
+        "cell": "development",
+        "lane": "pki",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -415,7 +577,12 @@
       "blocked_by": [],
       "source": "feature-map K-04",
       "fields": {
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 PKI track with cl-3",
+        "cell": "development",
+        "lane": "pki",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -429,7 +596,12 @@
       "blocked_by": [],
       "source": "feature-map K-05",
       "fields": {
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 PKI track with cl-3",
+        "cell": "development",
+        "lane": "pki",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -443,7 +615,12 @@
       "blocked_by": [],
       "source": "feature-map K-06",
       "fields": {
-        "backend": "no"
+        "backend": "no",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 PKI track with cl-3",
+        "cell": "development",
+        "lane": "pki",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -459,7 +636,12 @@
       ],
       "source": "feature-map K-08",
       "fields": {
-        "backend": "yes"
+        "backend": "yes",
+        "account": "cl-8 (with cl-3)",
+        "agent": "cl-8 PKI track with cl-3",
+        "cell": "back end",
+        "lane": "pki",
+        "effort": "to set by cl-3.send.conductor"
       }
     },
     {
@@ -474,7 +656,13 @@
         "SEND-R5"
       ],
       "source": "board G-03; parity P-10",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.qa",
+        "cell": "QA and docs",
+        "lane": "qa",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-Q2",
@@ -488,7 +676,13 @@
         "SEND-R5"
       ],
       "source": "board G-06; parity P-15",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.qa",
+        "cell": "QA and docs",
+        "lane": "qa",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-Q3",
@@ -502,7 +696,13 @@
         "SEND-R5"
       ],
       "source": "plan section 12",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.qa",
+        "cell": "QA and docs",
+        "lane": "qa",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-Q4",
@@ -516,7 +716,13 @@
         "SEND-Q3"
       ],
       "source": "plan section 12",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.qa with cl-3.send.pm",
+        "cell": "QA and docs",
+        "lane": "qa",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-W1",
@@ -528,7 +734,13 @@
       "state": "open",
       "blocked_by": [],
       "source": "board W-01",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.web",
+        "cell": "development",
+        "lane": "website",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-W2",
@@ -543,7 +755,13 @@
         "SEND-W1"
       ],
       "source": "board W-02",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.web",
+        "cell": "development",
+        "lane": "website",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-M1",
@@ -557,7 +775,13 @@
         "SEND-R5"
       ],
       "source": "board M-01",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.research",
+        "cell": "development",
+        "lane": "market",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-A1",
@@ -571,7 +795,13 @@
         "SEND-R3"
       ],
       "source": "board M-02",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.pm with cl-3.send.web",
+        "cell": "development",
+        "lane": "admin",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-B1",
@@ -585,7 +815,13 @@
         "SEND-R5"
       ],
       "source": "board M-03; plan section 11",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.backend",
+        "cell": "back end",
+        "lane": "backend",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-B2",
@@ -599,7 +835,13 @@
         "SEND-R5"
       ],
       "source": "board M-04; plan section 11",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.backend",
+        "cell": "back end",
+        "lane": "backend",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-D1",
@@ -613,7 +855,13 @@
         "SEND-R5"
       ],
       "source": "plan section 4",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.conductor",
+        "cell": "video (membership of services' video production cell)",
+        "lane": "docs",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-C1",
@@ -627,7 +875,13 @@
         "SEND-R3"
       ],
       "source": "article test 3",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "cl-3.send.pm",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-C2",
@@ -641,7 +895,13 @@
         "SEND-R3"
       ],
       "source": "article test 4",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "infra (factory.c)",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      }
     },
     {
       "id": "SEND-C3",
@@ -655,7 +915,13 @@
         "SEND-R3"
       ],
       "source": "article test 6",
-      "fields": {}
+      "fields": {
+        "account": "cl-3",
+        "agent": "infra (factory.c)",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      }
     }
   ]
 }
