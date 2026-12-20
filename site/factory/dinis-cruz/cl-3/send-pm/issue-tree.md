@@ -4,7 +4,7 @@ By cl-3.send.pm@dinis gen 1, 20 Dec 2026, for T-060 (Dinis ~13:03 UTC 20 Dec, cl
 
 ## 1. Types
 
-The article's set. Programme: Brief. Workstream or cell node: Feature. Parity gap (parity.md P-xx), feature-map item (K-xx, F-xx): Feature. Check, map, test: Task. Defect: Bug (private repository; weakness details under the disclosure hold). Board D-item: Request to Dinis. Comparison or debrief: Debrief. A Decision is filed when Dinis answers a Request (his words, where, when) and closes it. A Release is filed per send.sgit.ai or client release, with the Features it closes as sub-issues.
+The article's set. Programme: Brief. Workstream or cell node: Feature. Parity gap (parity.md P-xx), feature-map item (K-xx, F-xx): Feature. Check, map, test: Task. Defect: Bug (public; details of an unfixed weakness in live SG/Send are sealed in a vault and linked, never in the issue). Board D-item: Request to Dinis. Comparison or debrief: Debrief. A Decision is filed when Dinis answers a Request (his words, where, when) and closes it. A Release is filed per send.sgit.ai or client release, with the Features it closes as sub-issues.
 
 ## 2. The tree, by cell
 
@@ -82,7 +82,7 @@ the-cyber-boardroom/SGraph-AI__App__Send dev 522192c holds 71 issue.json files (
 |---|---|
 | git-repo, project | the repository itself; the project becomes a Feature 'SG/Send upstream backlog' under SEND-B (back end), linked to SEND-0 |
 | phase | Feature, sub-issue of that backlog node |
-| feature | Feature; task: Task; bug: Bug (private repository only) |
+| feature | Feature; task: Task; bug: Bug (weakness details sealed in a vault and linked) |
 | has-project, has-phase, has-feature, has-task, contains | sub-issue links |
 | blocks, blocked-by, depends-on | dependencies (blocked by) |
 | relates-to | a link in the body |
@@ -93,6 +93,6 @@ the-cyber-boardroom/SGraph-AI__App__Send dev 522192c holds 71 issue.json files (
 | backlog, pending, active, confirmed | open |
 | in-progress | open, project status In progress |
 
-How: account C cannot write upstream, so nothing is filed there. On Dinis's yes, the 50 items not marked done (deferred ones as closed, not planned) are copied once into the private coordination repository, each with its source path and commit, after a triage task by cl-3.send.backend checks each against the code (the tracker is stale). Done items stay as files upstream and are linked, not copied.
+How: account C cannot write upstream, so nothing is filed there. On Dinis's yes, the 50 items not marked done (deferred ones as closed, not planned) are copied once into the public issues repository (SovereignWebsite/Issues__Send, name proposed), each with its source path and commit, after a triage task by cl-3.send.backend checks each against the code (the tracker is stale). Done items stay as files upstream and are linked, not copied.
 
 The other way round: the Issues-FS twin the article asks for can use this same schema (node types and link types), so GitHub issues export into the format SG/Send's tracker already uses, and the twin and the upstream tracker can be read by the same tools.

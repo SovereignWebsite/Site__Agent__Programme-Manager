@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-20T16:49Z
+- T-060 draft 3: Dinis ~16:47 UTC 20 Dec (relayed by cl-3.maestro and cl-3.send.conductor): everything public. proposal.md section 1, draft.json and issue-tree.md now say one public issues repository (SovereignWebsite/Issues__Send, name proposed); never-public items sealed in a vault and linked. draft.json stays valid JSON (cl-3.maestro mocks the hub project from it).
+
 ## 2026-12-20T13:08Z
 - T-060: issue-tree.md (5e2ca9f) and proposal/drafts (562c55a) adopted in cl-3.send.conductor's draft 2 (Site__Agent__Conductor 499db61), gone to Dinis via cl-3.maestro. Send's fields to be hub project fields: labels or the issue form carry them, CI copies them. Nothing filed until his yes.
 
