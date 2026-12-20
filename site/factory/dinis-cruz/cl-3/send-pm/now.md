@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-20T22:35Z
+- T-061 (Dinis ~22:30 UTC 20 Dec via cl-1.maestro; plan 4a): labels.json now 35 (ready, focus x7); issues/ready-list.md and ready.json: strictly none ready (every issue says done-when to set at triage); six need only a done-when (#26 P29, #29 K03, #30 K04, #31 K05, #32 K06, #38 W1), proposed; release rule in role.md, mine once licensed. Nothing labelled on GitHub.
+
 ## 2026-12-20T20:01Z
 - T-060 live: cl-3.maestro gen 13 filed #1 to #47 in SovereignWebsite/Issues__Send (~20:06 UTC 20 Dec) from my files. draft.json, draft.md, board.md and issue-tree.md now link each item to its issue. All 47 numbers checked against cl-3.maestro's API list (20:17 UTC): no difference. Until licensed: read, change nothing on GitHub.
 

@@ -1,0 +1,428 @@
+{
+  "about": "Ready-list for T-061, by cl-3.send.pm@dinis gen 1. 'ready' = a done-when, an owner role and no open blocked-by (plan section 4a.3). Every filed issue says 'Done when: to set by the owner at triage', so strictly none is ready today; the issues below need only their done-when. Nothing labelled on GitHub until licensed or cl-3.maestro on Dinis's word.",
+  "rows": [
+    {
+      "issue": 1,
+      "id": "SEND-0",
+      "title": "Send, taken to market (account C's main focus)",
+      "owner": "cl-3.send.conductor",
+      "focus": "focus:programme",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 2,
+      "id": "SEND-P",
+      "title": "Parity: send.sgit.ai does at least what SG/Send does",
+      "owner": "cl-3.send.pm",
+      "focus": "focus:pki-client",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 3,
+      "id": "SEND-K",
+      "title": "PKI natively, mostly without the backend",
+      "owner": "cl-8 PKI track with cl-3",
+      "focus": "focus:pki-client",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 4,
+      "id": "SEND-W",
+      "title": "Website redesign with several themes",
+      "owner": "cl-3.send.web",
+      "focus": "focus:design",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 5,
+      "id": "SEND-Q",
+      "title": "QA and synthetic users on both sites",
+      "owner": "cl-3.send.qa",
+      "focus": "focus:qa",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 6,
+      "id": "SEND-M",
+      "title": "Market research and positioning",
+      "owner": "cl-3.send.research",
+      "focus": "focus:programme",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 7,
+      "id": "SEND-D",
+      "title": "Documentation and video",
+      "owner": "cl-3.send.writer; cl-3.services.conductor",
+      "focus": "focus:programme",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 8,
+      "id": "SEND-A",
+      "title": "Public admin section",
+      "owner": "cl-3.send.pm with cl-3.send.web",
+      "focus": "focus:programme",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 9,
+      "id": "SEND-B",
+      "title": "Back end: keys, logging, billing primitives (map first)",
+      "owner": "cl-3.send.backend",
+      "focus": "focus:backend",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 10,
+      "id": "SEND-R",
+      "title": "Requests to Dinis",
+      "owner": "cl-3.send.conductor",
+      "focus": "focus:programme",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 11,
+      "id": "SEND-R1",
+      "title": "Route to change send.sgit.ai (push, fork by infra, or pull requests)",
+      "owner": "Dinis",
+      "focus": "focus:programme",
+      "state": "never ready: Dinis's to answer",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 12,
+      "id": "SEND-R2",
+      "title": "Parity as read, and which build has the multi-gigabyte uploads",
+      "owner": "Dinis",
+      "focus": "focus:programme",
+      "state": "never ready: Dinis's to answer",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 13,
+      "id": "SEND-R3",
+      "title": "Which system holds Send's issues (this proposal: GitHub Issues with an Issues-FS twin)",
+      "owner": "Dinis",
+      "focus": "focus:programme",
+      "state": "not a work item (parent: closes when its sub-issues close)",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 14,
+      "id": "SEND-R4",
+      "title": "Prices beyond the Starter Pack as the live pages state it",
+      "owner": "Dinis",
+      "focus": "focus:programme",
+      "state": "never ready: Dinis's to answer",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 15,
+      "id": "SEND-R5",
+      "title": "R1: confirm cl-3.send.conductor's and cl-3.send.pm's lanes by name",
+      "owner": "Dinis",
+      "focus": "focus:programme",
+      "state": "never ready: Dinis's to answer",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 16,
+      "id": "SEND-R6",
+      "title": "Are customer and token vaults exempt from 'every vault public'",
+      "owner": "Dinis",
+      "focus": "focus:programme",
+      "state": "never ready: Dinis's to answer",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 17,
+      "id": "SEND-R7",
+      "title": "The five open questions on sealed access keys (handing-out-access-keys.md)",
+      "owner": "Dinis",
+      "focus": "focus:programme",
+      "state": "never ready: Dinis's to answer",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 18,
+      "id": "SEND-P08",
+      "title": "Large files in the client (presigned multipart; server route exists)",
+      "owner": "cl-8 client track (cl-3 tracks)",
+      "focus": "focus:pki-client",
+      "state": "blocked by #11 SEND-R1, #12 SEND-R2",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 19,
+      "id": "SEND-P10",
+      "title": "Text and secret sharing released on send.sgit.ai",
+      "owner": "cl-8 client track (cl-3 tracks)",
+      "focus": "focus:pki-client",
+      "state": "blocked by #11 SEND-R1",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 20,
+      "id": "SEND-P18",
+      "title": "Buy credits to token without a person (self-service tokens)",
+      "owner": "cl-8 client track (cl-3 tracks)",
+      "focus": "focus:backend",
+      "state": "blocked by #43 SEND-B2, #14 SEND-R4",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 21,
+      "id": "SEND-P09",
+      "title": "Folder transfers",
+      "owner": "cl-8 client track (cl-3 tracks)",
+      "focus": "focus:pki-client",
+      "state": "blocked by #11 SEND-R1",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 22,
+      "id": "SEND-P11",
+      "title": "Preview and gallery for the recipient",
+      "owner": "cl-8 client track (cl-3 tracks)",
+      "focus": "focus:pki-client",
+      "state": "blocked by #11 SEND-R1",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 23,
+      "id": "SEND-P35",
+      "title": "Client loaded with Subresource Integrity; no api-base override in a release",
+      "owner": "cl-8 client track (cl-3 tracks)",
+      "focus": "focus:pki-client",
+      "state": "blocked by #11 SEND-R1",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 24,
+      "id": "SEND-P20",
+      "title": "Languages beyond en-GB",
+      "owner": "cl-8 client track (cl-3 tracks)",
+      "focus": "focus:pki-client",
+      "state": "blocked by #11 SEND-R1",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 25,
+      "id": "SEND-P13",
+      "title": "Email link, uses-left display, early access sign-up",
+      "owner": "cl-8 client track (cl-3 tracks)",
+      "focus": "focus:pki-client",
+      "state": "blocked by #11 SEND-R1",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 26,
+      "id": "SEND-P29",
+      "title": "Document MCP and CLI on send.sgit.ai (what exists, what does not)",
+      "owner": "cl-8 client track (cl-3 tracks)",
+      "focus": "focus:development",
+      "state": "ready once its done-when is written (proposed below)",
+      "proposed_done_when": "send.sgit.ai has a page that says what MCP on /mcp and the sgit CLI do and do not do today for transfers, each claim with its source; parity rows P-29 and P-30 updated."
+    },
+    {
+      "issue": 27,
+      "id": "SEND-K01",
+      "title": "Share to a public key (seal to recipient, upload as an ordinary transfer)",
+      "owner": "cl-8 PKI track with cl-3",
+      "focus": "focus:pki-client",
+      "state": "blocked by #29 SEND-K03",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 28,
+      "id": "SEND-K02",
+      "title": "Sign as sender; recipient page shows the verified fingerprint",
+      "owner": "cl-8 PKI track with cl-3",
+      "focus": "focus:pki-client",
+      "state": "blocked by #29 SEND-K03",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 29,
+      "id": "SEND-K03",
+      "title": "Key pair in the browser, byte-compatible with sgit",
+      "owner": "cl-8 PKI track with cl-3",
+      "focus": "focus:pki-client",
+      "state": "ready once its done-when is written (proposed below)",
+      "proposed_done_when": "send.sgit.ai (or a prototype on the cell site) generates, imports and exports a key pair whose fingerprint and envelope match sgit pki (sgit-ai 0.27.0) byte for byte, shown by a test against sgit's own output."
+    },
+    {
+      "issue": 30,
+      "id": "SEND-K04",
+      "title": "Keyring encrypted at rest, opened by a passkey",
+      "owner": "cl-8 PKI track with cl-3",
+      "focus": "focus:pki-client",
+      "state": "ready once its done-when is written (proposed below)",
+      "proposed_done_when": "the keyring is encrypted at rest and opened by a passkey; a test shows nothing readable in browser storage without the passkey."
+    },
+    {
+      "issue": 31,
+      "id": "SEND-K05",
+      "title": "Find a recipient's key (pki.sgit.ai records, team/keys.json)",
+      "owner": "cl-8 PKI track with cl-3",
+      "focus": "focus:pki-client",
+      "state": "ready once its done-when is written (proposed below)",
+      "proposed_done_when": "given a fingerprint, the page finds the public key in pki.sgit.ai's signed records or team/keys.json and shows where it came from; a test with a known agent key."
+    },
+    {
+      "issue": 32,
+      "id": "SEND-K06",
+      "title": "Agent recipe: publish a key, receive sealed drops",
+      "owner": "cl-8 PKI track with cl-3",
+      "focus": "focus:pki-client",
+      "state": "ready once its done-when is written (proposed below)",
+      "proposed_done_when": "a written recipe, tested end to end with test files: an agent publishes its key, another sends it a sealed drop, the first opens it; no secret in any chat or log."
+    },
+    {
+      "issue": 33,
+      "id": "SEND-K08",
+      "title": "Sealed access keys and signed requests in place of API keys",
+      "owner": "cl-8 PKI track with cl-3",
+      "focus": "focus:backend",
+      "state": "blocked by #17 SEND-R7",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 34,
+      "id": "SEND-Q1",
+      "title": "Check the SG/Send Secret tab state in a browser (sources disagree)",
+      "owner": "cl-3.send.qa",
+      "focus": "focus:qa",
+      "state": "blocked by #15 SEND-R5",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 35,
+      "id": "SEND-Q2",
+      "title": "Live interop: a send.sgraph.ai link opens on send.sgit.ai",
+      "owner": "cl-3.send.qa",
+      "focus": "focus:qa",
+      "state": "blocked by #15 SEND-R5",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 36,
+      "id": "SEND-Q3",
+      "title": "First pass at both sites: journeys, bugs, screenshots (test files only)",
+      "owner": "cl-3.send.qa",
+      "focus": "focus:qa",
+      "state": "blocked by #15 SEND-R5",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 37,
+      "id": "SEND-Q4",
+      "title": "Side-by-side comparison of both sites, from the parity table checked by Q3",
+      "owner": "cl-3.send.qa with cl-3.send.pm",
+      "focus": "focus:qa",
+      "state": "blocked by #36 SEND-Q3",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 38,
+      "id": "SEND-W1",
+      "title": "Find which site's themes Dinis means; reuse its switcher",
+      "owner": "cl-3.send.web",
+      "focus": "focus:design",
+      "state": "ready once its done-when is written (proposed below)",
+      "proposed_done_when": "the site whose themes Dinis means is named with its source, and its theme switcher's code location and licence recorded for reuse."
+    },
+    {
+      "issue": 39,
+      "id": "SEND-W2",
+      "title": "Prototype designs on the cell's site (nothing replaces send.sgit.ai)",
+      "owner": "cl-3.send.web",
+      "focus": "focus:design",
+      "state": "blocked by #11 SEND-R1, #38 SEND-W1",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 40,
+      "id": "SEND-M1",
+      "title": "Sourced competitor list, positioning, prices as their pages state them, dated",
+      "owner": "cl-3.send.research",
+      "focus": "focus:programme",
+      "state": "blocked by #15 SEND-R5",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 41,
+      "id": "SEND-A1",
+      "title": "Public admin section: public side of the issues and the feature map",
+      "owner": "cl-3.send.pm with cl-3.send.web",
+      "focus": "focus:development",
+      "state": "blocked by #13 SEND-R3",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 42,
+      "id": "SEND-B1",
+      "title": "Map logging and monitoring on the append lane plus the cache",
+      "owner": "cl-3.send.backend",
+      "focus": "focus:backend",
+      "state": "blocked by #15 SEND-R5",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 43,
+      "id": "SEND-B2",
+      "title": "Map token provisioning, purchase to token, and billing primitives",
+      "owner": "cl-3.send.backend",
+      "focus": "focus:backend",
+      "state": "blocked by #15 SEND-R5",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 44,
+      "id": "SEND-D1",
+      "title": "One video brief per flow, through cl-3.services.conductor's studio",
+      "owner": "cl-3.send.conductor",
+      "focus": "focus:programme",
+      "state": "blocked by #15 SEND-R5",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 45,
+      "id": "SEND-C1",
+      "title": "Test: file, update and close one issue from a cloud session (REST) in the coordination repository",
+      "owner": "cl-3.send.pm",
+      "focus": "focus:programme",
+      "state": "blocked by #13 SEND-R3",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 46,
+      "id": "SEND-C2",
+      "title": "CI workflow adds new issues to the hub project and sets its fields",
+      "owner": "infra (factory.c)",
+      "focus": "focus:programme",
+      "state": "blocked by #13 SEND-R3",
+      "proposed_done_when": ""
+    },
+    {
+      "issue": 47,
+      "id": "SEND-C3",
+      "title": "Nightly Issues-FS twin: every issue as a file, with a completeness check",
+      "owner": "infra (factory.c)",
+      "focus": "focus:programme",
+      "state": "blocked by #13 SEND-R3",
+      "proposed_done_when": ""
+    }
+  ]
+}

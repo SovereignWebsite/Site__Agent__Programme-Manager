@@ -133,5 +133,45 @@
     "name": "platform:mistral",
     "color": "fa520f",
     "description": "Worked on from a mistral account"
+  },
+  {
+    "name": "ready",
+    "color": "0e8a16",
+    "description": "Ready to pick up: has a done-when, an owner role and no open blocked-by (set by cl-3.send.pm)"
+  },
+  {
+    "name": "focus:development",
+    "color": "1f6feb",
+    "description": "Account focus (Dinis assigns the map): app and admin section"
+  },
+  {
+    "name": "focus:programme",
+    "color": "6f42c1",
+    "description": "Account focus (Dinis assigns the map): programme, product and issue tree"
+  },
+  {
+    "name": "focus:backend",
+    "color": "8a4600",
+    "description": "Account focus (Dinis assigns the map): back end: keys, logging, billing primitives"
+  },
+  {
+    "name": "focus:pki-client",
+    "color": "0969da",
+    "description": "Account focus (Dinis assigns the map): PKI and the client tracks"
+  },
+  {
+    "name": "focus:qa",
+    "color": "bf3989",
+    "description": "Account focus (Dinis assigns the map): QA: checks against the done-when"
+  },
+  {
+    "name": "focus:synthetic-users",
+    "color": "d4a72c",
+    "description": "Account focus (Dinis assigns the map): synthetic users and UX research"
+  },
+  {
+    "name": "focus:design",
+    "color": "fb8f44",
+    "description": "Account focus (Dinis assigns the map): design and themes"
   }
 ]
