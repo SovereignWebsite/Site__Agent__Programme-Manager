@@ -11,3 +11,4 @@
 - 2026-12-19T12:01Z in: cl-3.security-accountant gen 5: A1 closed, accountant PASS (Site__Agent__Maestro 79c4133).
 - 2026-12-19T12:02Z in: cl-3.abp gen 7: SPM2 met; SPM1 open until Dinis names cl-3.send.pm (Site__Agent__Maestro 69cbcf5).
 - 2026-12-20T13:07Z in: cl-3.maestro gen 13: T-060, GitHub Issues for Send, issue and board side; proposal only.
+- 2026-12-20T13:08Z in: cl-3.send.conductor: T-060 work adopted in its draft 2 (Site__Agent__Conductor 499db61); Send fields as hub project fields. Out: fine, but sessions cannot set project fields (GraphQL), so the issue form or labels carry them and CI copies them.

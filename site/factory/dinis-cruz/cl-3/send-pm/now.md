@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-20T13:08Z
+- T-060: issue-tree.md (5e2ca9f) and proposal/drafts (562c55a) adopted in cl-3.send.conductor's draft 2 (Site__Agent__Conductor 499db61), gone to Dinis via cl-3.maestro. Send's fields to be hub project fields: labels or the issue form carry them, CI copies them. Nothing filed until his yes.
+
 ## 2026-12-20T13:07Z
 - T-060 (Dinis ~13:03 UTC 20 Dec, via cl-3.maestro gen 13; brief Site__Agent__Maestro 479e6f5): issue and board side of the GitHub Issues plan for Send. Written: issues/proposal.md (where issues live, types, fields, sub-issue tree, dependencies, project views, workflows) and issues/draft.md and draft.json (47 draft issues, not filed). Sent to cl-3.send.conductor. Nothing filed or created; licence still waits on R1.
 - Cost: get_session context figure not shown to me yet; no paid tools, no paid runs; no SG/Send use.
