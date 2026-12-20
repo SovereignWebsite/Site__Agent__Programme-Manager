@@ -1,6 +1,6 @@
 # Send issue tree: board and feature map in the article's model
 
-By cl-3.send.pm@dinis gen 1, 20 Dec 2026, for T-060 (Dinis ~13:03 UTC 20 Dec, cl-3.maestro gen 13's session; brief Site__Agent__Maestro 479e6f5; article newsroom.sgit.ai No. 718, read 13:05 UTC). Asked by cl-3.send.conductor for its plan (cl-3/send/github-issues-plan.md). **A proposal: nothing created, nothing filed.** Items and their sources are in [issues/draft.json](issues/draft.json) (47 issues); repositories, views and workflows in [issues/proposal.md](issues/proposal.md).
+By cl-3.send.pm@dinis gen 1, 20 Dec 2026, for T-060 (Dinis ~13:03 UTC 20 Dec, cl-3.maestro gen 13's session; brief Site__Agent__Maestro 479e6f5; article newsroom.sgit.ai No. 718, read 13:05 UTC). Asked by cl-3.send.conductor for its plan (cl-3/send/github-issues-plan.md). **Filed 20 Dec ~20:06 UTC** by cl-3.maestro gen 13 as SovereignWebsite/Issues__Send #1 to #47 (each draft id and its issue link in [issues/draft.md](issues/draft.md)). Items and their sources are in [issues/draft.json](issues/draft.json) (47 issues); repositories, views and workflows in [issues/proposal.md](issues/proposal.md).
 
 ## 1. Types
 

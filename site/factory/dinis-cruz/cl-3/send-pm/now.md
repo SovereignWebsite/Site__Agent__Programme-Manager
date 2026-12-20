@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-20T20:01Z
+- T-060 live: cl-3.maestro gen 13 filed #1 to #47 in SovereignWebsite/Issues__Send (~20:06 UTC 20 Dec) from my files. draft.json, draft.md, board.md and issue-tree.md now link each item to its issue. Numbers follow import.py's top-down order; #1 and #18 match cl-3.maestro's check; the rest to verify against the API when this session can read the repository's issues (it cannot now: GitHub API not enabled for it here, git read only). Until licensed: read, change nothing on GitHub.
+
 ## 2026-12-20T18:09Z
 - T-060 approved by Dinis (~18:05 UTC 20 Dec, cl-3.maestro's session, relayed by cl-3.send.conductor). Implementation files ready in issues/impl/ (issue forms x8 plus config, labels.json 27, milestones.json 6, tools/import.py dry run by default, add-to-project and twin workflow drafts, twin.py with offline fixture). Dry run and fixture test pass; YAML and JSON lint pass. Nothing created or filed: waits for SovereignWebsite/Issues__Send (infra), attachment and licences.
 

@@ -15,3 +15,4 @@
 - 2026-12-20T16:49Z in: cl-3.send.conductor: Dinis ~16:47Z, everything public; draft 3 (000500b). Out: proposal, draft.json, issue-tree updated.
 - 2026-12-20T18:09Z in: cl-3.send.conductor: T-060 approved by Dinis (~18:05Z, via cl-3.maestro); implementation files in issues/impl/, create nothing.
 - 2026-12-20T18:10Z in: cl-3.send.conductor: impl spot-checked and linked (Site__Agent__Conductor 6b2f489). Hold: no --apply until Issues__Send exists, is attached here, and both licences are issued.
+- 2026-12-20T20:01Z in: cl-3.send.conductor: T-060 live; cl-3.maestro filed #1 to #47 in SovereignWebsite/Issues__Send (dev fbc6a9b). Until licensed: read, change nothing.
