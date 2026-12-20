@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-20T18:09Z
+- T-060 approved by Dinis (~18:05 UTC 20 Dec, cl-3.maestro's session, relayed by cl-3.send.conductor). Implementation files ready in issues/impl/ (issue forms x8 plus config, labels.json 27, milestones.json 6, tools/import.py dry run by default, add-to-project and twin workflow drafts, twin.py with offline fixture). Dry run and fixture test pass; YAML and JSON lint pass. Nothing created or filed: waits for SovereignWebsite/Issues__Send (infra), attachment and licences.
+
 ## 2026-12-20T16:49Z
 - T-060 draft 3: Dinis ~16:47 UTC 20 Dec (relayed by cl-3.maestro and cl-3.send.conductor): everything public. proposal.md section 1, draft.json and issue-tree.md now say one public issues repository (SovereignWebsite/Issues__Send, name proposed); never-public items sealed in a vault and linked. draft.json stays valid JSON (cl-3.maestro mocks the hub project from it).
 

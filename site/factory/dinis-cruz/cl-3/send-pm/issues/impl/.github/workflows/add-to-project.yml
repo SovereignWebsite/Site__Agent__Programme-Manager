@@ -1,0 +1,34 @@
+# Draft for SovereignWebsite/Issues__Send (name proposed). Adds every issue to the hub project and copies
+# its labels into project fields. Projects are GraphQL-only, so this lives in CI, not in agents' sessions.
+# Needs (infra and Dinis, before it is enabled): a GitHub App with Projects read/write on the hub project's
+# organisation and Issues read on this repository; secrets PROJECT_APP_ID and PROJECT_APP_PRIVATE_KEY;
+# variables HUB_PROJECT_OWNER and HUB_PROJECT_NUMBER. By cl-3.send.pm@dinis gen 1, 20 Dec 2026 (T-060).
+name: add-to-project
+on:
+  issues:
+    types: [opened, edited, labeled, unlabeled, closed, reopened]
+permissions:
+  contents: read
+concurrency:
+  group: add-to-project-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: app
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.PROJECT_APP_ID }}
+          private-key: ${{ secrets.PROJECT_APP_PRIVATE_KEY }}
+          owner: ${{ vars.HUB_PROJECT_OWNER }}
+      - name: add to the hub project and set fields
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          PROJECT_OWNER: ${{ vars.HUB_PROJECT_OWNER }}
+          PROJECT_NUMBER: ${{ vars.HUB_PROJECT_NUMBER }}
+          ISSUE_NODE_ID: ${{ github.event.issue.node_id }}
+          ISSUE_ACTION: ${{ github.event.action }}
+          ISSUE_LABELS: ${{ toJSON(github.event.issue.labels.*.name) }}
+        run: python3 -I tools/add_to_project.py

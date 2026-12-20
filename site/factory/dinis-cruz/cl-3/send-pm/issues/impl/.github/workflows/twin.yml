@@ -1,0 +1,32 @@
+# Draft for SovereignWebsite/Issues__Send (name proposed). Nightly Issues-FS twin: every issue (state=all),
+# with comments, sub-issues and dependencies, as one file per issue under issues-fs/ in the shape of
+# SGraph-AI__App__Send's .issues/issue.json; a completeness check fails the run on any gap.
+# Open before enabling (infra): how the twin's commit is signed, since the estate's signer check expects
+# each commit signed by a known key. By cl-3.send.pm@dinis gen 1, 20 Dec 2026 (T-060).
+name: twin
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: twin
+  cancel-in-progress: false
+jobs:
+  twin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: copy every issue to issues-fs/ and check completeness
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I tools/twin.py --repo "${{ github.repository }}" --out issues-fs
+      - name: commit the twin
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add issues-fs
+          git diff --cached --quiet || git commit -m "twin: issues as of $(date -u +%FT%H:%MZ)"
+          git push

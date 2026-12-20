@@ -13,3 +13,4 @@
 - 2026-12-20T13:07Z in: cl-3.maestro gen 13: T-060, GitHub Issues for Send, issue and board side; proposal only.
 - 2026-12-20T13:08Z in: cl-3.send.conductor: T-060 work adopted in its draft 2 (Site__Agent__Conductor 499db61); Send fields as hub project fields. Out: fine, but sessions cannot set project fields (GraphQL), so the issue form or labels carry them and CI copies them.
 - 2026-12-20T16:49Z in: cl-3.send.conductor: Dinis ~16:47Z, everything public; draft 3 (000500b). Out: proposal, draft.json, issue-tree updated.
+- 2026-12-20T18:09Z in: cl-3.send.conductor: T-060 approved by Dinis (~18:05Z, via cl-3.maestro); implementation files in issues/impl/, create nothing.

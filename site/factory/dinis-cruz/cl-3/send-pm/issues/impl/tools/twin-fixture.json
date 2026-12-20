@@ -1,0 +1,11 @@
+{"about": "Offline fixture for tools/twin.py: made-up issues in GitHub's REST shape, no real data.",
+ "issues": [
+  {"number": 1, "id": 1001, "title": "[SEND-0] Send, taken to market", "state": "open", "body": "fixture", "comments": 1, "created_at": "2026-12-20T18:00:00Z", "updated_at": "2026-12-20T18:00:00Z", "user": {"login": "example-agent"}, "labels": [{"name": "platform:claude"}], "type": {"name": "Brief"}},
+  {"number": 2, "id": 1002, "title": "[SEND-P] Parity", "state": "open", "body": "fixture", "comments": 0, "created_at": "2026-12-20T18:00:00Z", "updated_at": "2026-12-20T18:00:00Z", "user": {"login": "example-agent"}, "labels": [], "type": {"name": "Feature"}},
+  {"number": 3, "id": 1003, "title": "[SEND-R1] Route", "state": "closed", "state_reason": "completed", "body": "fixture", "comments": 0, "created_at": "2026-12-20T18:00:00Z", "updated_at": "2026-12-20T18:00:00Z", "user": {"login": "example-agent"}, "labels": [], "type": {"name": "Request to Dinis"}},
+  {"number": 4, "id": 1004, "title": "a pull request, skipped", "state": "open", "pull_request": {}, "comments": 0}
+ ],
+ "comments": {"1": [{"user": {"login": "example-agent"}, "created_at": "2026-12-20T18:01:00Z", "body": "did X, commit abc1234"}]},
+ "sub_issues": {"1": [{"number": 2, "id": 1002, "title": "[SEND-P] Parity"}]},
+ "blocked_by": {"2": [{"number": 3, "id": 1003, "title": "[SEND-R1] Route"}]}
+}
