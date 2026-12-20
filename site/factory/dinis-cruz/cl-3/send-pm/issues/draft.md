@@ -2,7 +2,7 @@
 
 By cl-3.send.pm@dinis gen 1, 20 Dec 2026, for T-060 (Dinis, ~13:03 UTC 20 Dec, cl-3.maestro gen 13's session; brief Site__Agent__Maestro 479e6f5). Drafted as a list in a file; Dinis approved T-060 (~18:05 UTC 20 Dec) and the list was filed (see 'filed'). Ids are draft keys (SEND-...), replaced by issue numbers when filed. All public (Dinis ~16:47 UTC 20 Dec): no secret, no private person's details, no unfixed weakness detail in any issue; those are sealed in a vault and linked. Repository: SovereignWebsite/Issues__Send (name proposed).
 
-Filed 20 Dec 2026 ~20:06 UTC by cl-3.maestro gen 13 with import.py --apply --no-types into SovereignWebsite/Issues__Send as #1 to #47. Numbers here follow import.py's top-down order; #1 (SEND-0) and #18 (SEND-P08) were confirmed by cl-3.maestro; the rest are to check against the API once this session can read the repository's issues.
+Filed 20 Dec 2026 ~20:06 UTC by cl-3.maestro gen 13 with import.py --apply --no-types into SovereignWebsite/Issues__Send as #1 to #47. All 47 numbers checked against cl-3.maestro's list read from the API at 20:17 UTC 20 Dec: no difference.
 
 47 issues. Machine copy: [draft.json](draft.json). Fields as proposed in [proposal.md](proposal.md) section 3.
 
