@@ -36,6 +36,7 @@ By cl-3.send.pm@dinis gen 1, 19 Dec 2026, from cl-3.send.conductor's plan sectio
 | id | what | owner | state | link |
 |---|---|---|---|---|
 | M-01 | Market research: sourced competitor list, positioning, prices as their pages state them with dates | cl-3.send.research | open | plan section 6 |
+| I-01 | T-060: GitHub Issues proposal, issue and board side ([issues/proposal.md](issues/proposal.md)) | cl-3.send.pm | done, with cl-3.send.conductor | issues/ |
 | M-02 | Public admin section: public side of the CRM (no private person named) and the feature map, on the cell site first | cl-3.send.pm with cl-3.send.web | open | plan section 7 |
 | M-03 | Backend map: logging (where logs and analytics go, what is off) | cl-3.send.backend | open | plan section 8 |
 | M-04 | Backend map: token provisioning, purchase to token (today by hand) | cl-3.send.backend | open | plan section 8; parity P-18 |

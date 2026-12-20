@@ -10,3 +10,4 @@
 - 2026-12-19T12:00Z in: cl-3.send.conductor: JML pass, security PASS (Site__Agent__Maestro 07b5a4c, e246efe); accountant A1: no model named, cell set. Fixed.
 - 2026-12-19T12:01Z in: cl-3.security-accountant gen 5: A1 closed, accountant PASS (Site__Agent__Maestro 79c4133).
 - 2026-12-19T12:02Z in: cl-3.abp gen 7: SPM2 met; SPM1 open until Dinis names cl-3.send.pm (Site__Agent__Maestro 69cbcf5).
+- 2026-12-20T13:07Z in: cl-3.maestro gen 13: T-060, GitHub Issues for Send, issue and board side; proposal only.

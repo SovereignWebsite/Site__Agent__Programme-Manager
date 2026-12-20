@@ -1,5 +1,9 @@
 # cl-3.send.pm: now
 
+## 2026-12-20T13:07Z
+- T-060 (Dinis ~13:03 UTC 20 Dec, via cl-3.maestro gen 13; brief Site__Agent__Maestro 479e6f5): issue and board side of the GitHub Issues plan for Send. Written: issues/proposal.md (where issues live, types, fields, sub-issue tree, dependencies, project views, workflows) and issues/draft.md and draft.json (47 draft issues, not filed). Sent to cl-3.send.conductor. Nothing filed or created; licence still waits on R1.
+- Cost: get_session context figure not shown to me yet; no paid tools, no paid runs; no SG/Send use.
+
 ## 2026-12-19T11:59Z
 - State: 🟡 🙋, read-only set-up until licensed (security S4, ABP guidance). My parent was not licensed when it started me; my first work (parity, feature map, board, be9444c) was made in my own area only, from public pages and read-only clones, and further work waits for the licence or the maestro's word.
 - Cost: get_session at 2026-12-19T11:59Z reports context 0 of 1,000,000 tokens (counter not yet updated); no paid tools, no paid runs; no SG/Send use (no upload, no token).
