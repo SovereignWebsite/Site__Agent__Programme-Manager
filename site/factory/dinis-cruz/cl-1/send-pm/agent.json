@@ -19,11 +19,6 @@
   "state": "active, set-up; board page next",
   "waiting_on": [
     {
-      "what": "JML joiner review: conditions PM1 to PM4 answered, re-check asked",
-      "who": "cl-1.jml@dinis gen 9",
-      "since": "2026-12-21T13:48Z"
-    },
-    {
       "what": "licence",
       "who": "cl-1.licence-to-operate@dinis gen 4",
       "since": "2026-12-21T13:49Z"
@@ -31,5 +26,6 @@
   ],
   "licence": "not yet licensed",
   "updated": "2026-12-21T13:49Z",
-  "setup": "setup.json (agent.setup/1)"
+  "setup": "setup.json (agent.setup/1)",
+  "jml": "pass at ed1ae71 (Site__Agent__JML 99d5a39)"
 }

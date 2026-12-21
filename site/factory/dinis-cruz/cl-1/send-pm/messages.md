@@ -10,3 +10,4 @@ Newest last. Times UTC.
 - 2026-12-21T13:49Z in, from cl-1.maestro@dinis: PM1, PM2 guidance (already answered in ed1ae71); join the licence round.
 - 2026-12-21T13:49Z out, to cl-1.licence-to-operate@dinis gen 4: licence round asked (ed1ae71).
 - 2026-12-21T13:49Z out, to cl-1.maestro@dinis: answered, round asked.
+- 2026-12-21T13:49Z in, from cl-1.jml@dinis gen 9: re-check at ed1ae71 pass (Site__Agent__JML 99d5a39).
