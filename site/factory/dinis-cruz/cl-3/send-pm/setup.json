@@ -79,6 +79,14 @@
       "access": "read",
       "push_needed": false,
       "checked": "clone --depth 1, ab99f40"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "role": "Send's public issues (T-060); I keep the tree, done-whens, ready and releases once licensed",
+      "access": "read (git clone, depth 1, at /home/user/sovereignwebsite/issues__send, fbc6a9b)",
+      "push_needed": true,
+      "checked": "2026-12-21T13:55Z: push attach (add_repo access push) asked per Dinis's words relayed via cl-1.send.conductor (Site__Agent__Maestro 19004bf) and refused by this session's auto-mode permission check; waits on Dinis approving it in this session. Until licensed: read and prepare only."
     }
   ],
   "key": {
@@ -109,7 +117,7 @@
     "commit": "",
     "page": ""
   },
-  "updated_at": "2026-12-19T11:59Z",
+  "updated_at": "2026-12-21T13:55Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"

@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-21T13:55Z
+- Dinis ~13:51Z 21 Dec (relayed, Site__Agent__Maestro 19004bf): every *.send.* agent clones and attaches Issues__Send. Cloned read-only (depth 1, fbc6a9b). Push attach refused by this session's auto-mode permission check: needs Dinis's approval here. The issues API stays closed to me until then. Until licensed: read and prepare only.
+
 ## 2026-12-21T13:41Z
 - Plan draft 6: labels.json 41 (loop:1-3, attempt:1-3). Plan section 12: issues/batch-2.json (SEND-Q5 debrief, SEND-Q6 model; done-whens for #36 and #37), import.py takes --draft and links to issues filed earlier; dry runs pass for both files. Nothing filed.
 
