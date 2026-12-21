@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 0; this session at 13:50Z: used_tokens 157204, cost_usd 2.13 (get_session).
 
+## 2026-12-21 13:53Z
+- Dinis (via cl-1.send.conductor, ~13:51Z): every *.send.* agent attaches Issues__Send; show him the board link when ready. Deploy of 0cd7001 refused by Signers (run 50815496776) on 5c0661d and 63b2ff8 by cl-8.programme.synthetic@dinis, not mine. Told cl-1.send.conductor (link and source link for Dinis) and cl-1.maestro (to route). Title 🔴.
+
 ## 2026-12-21 13:52Z
 - Board v1: board/index.html (32 queue, 0 ready, 0 development, 0 QA, 0 done; 7 open asks of Dinis; 10 trees), from the API read 13:50:59Z, snapshot board/issues-snapshot.json. Issues__Send attached with push solely to read the API, on cl-1.send.conductor's yes (13:50Z). Title back to 🟢.
 
