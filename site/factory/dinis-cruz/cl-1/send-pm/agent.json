@@ -19,9 +19,9 @@
   "state": "active, set-up; board page next",
   "waiting_on": [
     {
-      "what": "JML joiner review",
+      "what": "JML joiner review: conditions PM1 to PM4 answered, re-check asked",
       "who": "cl-1.jml@dinis gen 9",
-      "since": "2026-12-21T13:47Z"
+      "since": "2026-12-21T13:48Z"
     },
     {
       "what": "licence",
@@ -30,6 +30,6 @@
     }
   ],
   "licence": "not yet licensed",
-  "updated": "2026-12-21T13:47Z",
+  "updated": "2026-12-21T13:48Z",
   "setup": "setup.json (agent.setup/1)"
 }

@@ -12,9 +12,9 @@
  "basis": {
   "words": "Start send.pm",
   "where": "cl-1.send.conductor@dinis gen 1's session (session_018yvwtN5qVuGEcxh5KuyA1R)",
-  "when": "2026-12-21, time unknown (not given in the start prompt; this session was created 13:43:58Z)",
-  "event": "unknown (not given in the start prompt)",
-  "seen": "relayed by cl-1.send.conductor@dinis in the start prompt (not read first hand)"
+  "when": "2026-12-21T13:43:33Z",
+  "event": "342ac913-1654-4a49-8ed4-ee9e95feb25a (cl-1.send.conductor's session)",
+  "seen": "relayed: words in the start prompt; event and time read at source by cl-1.jml gen 9 (Site__Agent__JML bec0050, PM2), not read first hand by me"
  },
  "relayed_intent": "Dinis, 20 Dec, relayed in the start prompt and the conductor's now.md: \"it shouldn't be you, because you need to keep your bandwidth clean\" (a status and Kanban agent he talks to instead of the conductor)",
  "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev 53b0ffe, site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.pm-gen1.md",
@@ -93,11 +93,16 @@
    "Mistral (api.mistral.ai proxy credential)",
    "Google Drive connector",
    "Claude Docs connector",
-   "image and video generation connector"
+   "image and video generation connector",
+   "environment variables, by name only: OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN (GH_TOKEN and GITHUB_TOKEN are used only through the session's git and gh)"
   ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-21T13:47Z"
+ "updated_at": "2026-12-21T13:48Z",
+ "jml": {
+  "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
+  "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit"
+ }
 }
