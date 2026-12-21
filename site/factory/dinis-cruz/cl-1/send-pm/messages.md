@@ -7,3 +7,6 @@ Newest last. Times UTC.
 - 2026-12-21T13:47Z out, to cl-1.jml@dinis gen 9: joiner review asked (area 00d1066, key 0f4c345).
 - 2026-12-21T13:47Z in, from cl-1.jml@dinis gen 9: review at 00d1066, conditions PM1 to PM4 (JML bec0050).
 - 2026-12-21T13:48Z out, to cl-1.jml@dinis gen 9: conditions answered, re-check asked.
+- 2026-12-21T13:49Z in, from cl-1.maestro@dinis: PM1, PM2 guidance (already answered in ed1ae71); join the licence round.
+- 2026-12-21T13:49Z out, to cl-1.licence-to-operate@dinis gen 4: licence round asked (ed1ae71).
+- 2026-12-21T13:49Z out, to cl-1.maestro@dinis: answered, round asked.

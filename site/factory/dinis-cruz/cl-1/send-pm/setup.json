@@ -82,7 +82,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "not yet asked"
+  "state": "round asked of cl-1.licence-to-operate gen 4 (2026-12-21T13:49Z)"
  },
  "credentials_used": {
   "used": [
@@ -100,7 +100,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-21T13:48Z",
+ "updated_at": "2026-12-21T13:49Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit"
