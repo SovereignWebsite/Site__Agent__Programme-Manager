@@ -14,6 +14,11 @@
           "account": "cl-3",
           "agent": "cl-3.send.pm@dinis",
           "agent_json": "factory/dinis-cruz/cl-3/send-pm/agent.json"
+        },
+        {
+          "account": "cl-1",
+          "agent": "cl-1.send.pm@dinis",
+          "agent_json": "factory/dinis-cruz/cl-1/send-pm/agent.json"
         }
       ]
     }

@@ -1,0 +1,102 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.send.pm@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.send.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+ },
+ "started_at": "2026-12-21T13:43:58Z",
+ "basis": {
+  "words": "Start send.pm",
+  "where": "cl-1.send.conductor@dinis gen 1's session (session_018yvwtN5qVuGEcxh5KuyA1R)",
+  "when": "2026-12-21, time unknown (not given in the start prompt; this session was created 13:43:58Z)",
+  "event": "unknown (not given in the start prompt)",
+  "seen": "relayed by cl-1.send.conductor@dinis in the start prompt (not read first hand)"
+ },
+ "relayed_intent": "Dinis, 20 Dec, relayed in the start prompt and the conductor's now.md: \"it shouldn't be you, because you need to keep your bandwidth clean\" (a status and Kanban agent he talks to instead of the conductor)",
+ "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev 53b0ffe, site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.pm-gen1.md",
+ "lane": "Read only, then report: Kanban board page, daily status on request, and hand-drawn SVG status infographics of the Send work, from Issues__Send, members' areas and git history.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/send-pm/",
+  "access": "push",
+  "push_works": "0f4c345"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Issues__Send",
+   "branch": "dev",
+   "role": "the Send issues: source for the board and status",
+   "access": "read",
+   "push_needed": false,
+   "checked": "fbc6a9b"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "role": "the conductor's area: pipeline, workflow page (style), members' state",
+   "access": "read",
+   "push_needed": false,
+   "checked": "53b0ffe"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
+   "branch": "dev",
+   "role": "the cell: add myself to cell.json members only",
+   "access": "push, not yet attached",
+   "push_needed": true,
+   "checked": "not yet read"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.send.pm.json",
+  "commit": "0f4c345",
+  "signing_fingerprint": "sha256:4335e89563560efd",
+  "previous_generations": "none"
+ },
+ "title": "<health> <activity> 📊 cl-1.send.pm@dinis (gen 1)",
+ "wake": "none",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "compact (a session Dinis works in); recycle at 600k or when the work ends",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh at 4192d33",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.send.conductor@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet asked"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "SG/Send (dev.send.sgraph.ai proxy credential)",
+   "Mistral (api.mistral.ai proxy credential)",
+   "Google Drive connector",
+   "Claude Docs connector",
+   "image and video generation connector"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-21T13:45Z"
+}
