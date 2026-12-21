@@ -4,7 +4,7 @@
   "account": "cl-1",
   "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
   "session_url": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
-  "title": "🟢 ⏳ 📊 cl-1.send.pm@dinis (gen 1)",
+  "title": "🟢 📊 cl-1.send.pm@dinis (gen 1)",
   "role": "Status and reporting member of the Send Agile Cell on account A: Kanban board, daily status, status infographics; read only",
   "reports_to": "Dinis Cruz",
   "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
@@ -16,21 +16,17 @@
     "signing_fingerprint": "sha256:4335e89563560efd"
   },
   "home": "SovereignWebsite/Site__Agent__Programme-Manager, area site/factory/dinis-cruz/cl-1/send-pm/",
-  "state": "active; board waiting on access answer",
+  "state": "active; board page live (board/), licence round open",
   "waiting_on": [
     {
       "what": "licence",
       "who": "cl-1.licence-to-operate@dinis gen 4",
       "since": "2026-12-21T13:49Z"
-    },
-    {
-      "what": "how to read Issues__Send issue data (API needs a push attach; my start prompt says push only where I must push)",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-21T13:50Z"
     }
   ],
   "licence": "not yet licensed",
-  "updated": "2026-12-21T13:50Z",
+  "updated": "2026-12-21T13:52Z",
   "setup": "setup.json (agent.setup/1)",
-  "jml": "pass at ed1ae71 (Site__Agent__JML 99d5a39)"
+  "jml": "pass at ed1ae71 (Site__Agent__JML 99d5a39)",
+  "board": "board/index.html, built by board/build.py from board/issues-snapshot.json"
 }
