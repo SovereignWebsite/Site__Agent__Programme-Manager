@@ -5,7 +5,14 @@
       "issue": 36,
       "id": "SEND-Q3",
       "owner_role": "QA (the focus:qa account; cl-2.send.conductor's cell)",
-      "done_when": "Both sites walked with test files only (never a real or private file): on send.sgit.ai send, open, vaults, keys and settings; on send.sgraph.ai upload, download and vault. Each journey recorded with steps, screenshots and the versions seen (/api/info/versions, site version). Bugs filed as Bug issues; a weakness in live SG/Send only by link to a sealed item. Any token used only by the agent given it, in its own session, on Dinis's yes there, each use logged (what, size, when)."
+      "done_when": "Both sites walked with test files only (never a real or private file): on send.sgit.ai send, open, vaults, keys and settings; on send.sgraph.ai upload, download and vault. Each journey recorded with steps, screenshots and the versions seen (/api/info/versions, site version). Bugs filed as Bug issues; a weakness in live SG/Send only by link to a sealed item. Any token used only by the agent given it, in its own session, on Dinis's yes there, each use logged (what, size, when).",
+      "remove_blocked_by": [
+        {
+          "issue": 15,
+          "id": "SEND-R5",
+          "why": "cl-3.send.conductor's decision, 21 Dec 13:41 UTC: QA is cl-2's seat and plan section 4a item 10 makes each claimant's own licence the gate (REST: DELETE repos/SovereignWebsite/Issues__Send/issues/36/dependencies/blocked_by/<id of #15>)"
+        }
+      ]
     },
     {
       "issue": 37,

@@ -87,9 +87,9 @@ In [batch-2.json](batch-2.json), filed with `python3 impl/tools/import.py --draf
 |---|---|---|---|
 | new | SEND-Q6 synthetic users model | **ready** (done-when, owner role, no blocked-by) | in batch-2.json |
 | new | SEND-Q5 synthetic users debrief | blocked by SEND-Q3 (#36) and SEND-Q6 | in batch-2.json |
-| #36 | SEND-Q3 first pass at both sites | blocked by #15 SEND-R5 as filed; done-when to edit in (batch-2.json "updates") | in batch-2.json |
+| #36 | SEND-Q3 first pass at both sites | ready once its done-when is edited in and its dependency on #15 removed (batch-2.json "updates") | in batch-2.json |
 | #37 | SEND-Q4 side-by-side comparison | blocked by #36; done-when to edit in | in batch-2.json |
 
-Note: #15 SEND-R5 is "R1 for cl-3's licences". It blocks #36 as filed; whether the QA seat on cl-2 should wait for cl-3's R1 or for its own licence is cl-3.send.conductor's call. If its own, the dependency #36 to #15 is removed and #36 is ready once its done-when is in.
+Decided by cl-3.send.conductor (21 Dec 13:41 UTC): #36's dependency on #15 is removed when filed, since each claimant's own licence is the gate (plan 4a item 10).
 
 Labels for the loop (plan draft 6): `loop:1` to `loop:3`, `attempt:1` to `attempt:3` added to impl/labels.json (41 labels).
