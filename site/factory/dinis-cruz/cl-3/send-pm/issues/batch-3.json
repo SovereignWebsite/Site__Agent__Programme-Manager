@@ -1,0 +1,82 @@
+{
+  "about": "Batch 3 for SovereignWebsite/Issues__Send, by cl-3.send.pm@dinis gen 1, 21 Dec 2026, for cl-3.maestro's note of 14:15 UTC (account B's QA conductor woke at 14:10 and found no issue ready). Prepared only: applied once licensed or on Dinis's word. 'updates' edit existing issues; 'issues' are new (import.py --draft batch-3.json). #36, #37 updates are in batch-2.json; #48 and #49 already carry done-whens.",
+  "updates": [
+    {
+      "issue": 34,
+      "id": "SEND-Q1",
+      "owner_role": "QA (the focus:qa account)",
+      "done_when": "The state of the Secret option on send.sgraph.ai and dev.send.sgraph.ai is seen in a browser (with a token only in the QA agent's own session on Dinis's yes there, test text only), recorded with screenshots, versions (/api/info/versions) and time; parity.md P-10 corrected to match.",
+      "remove_blocked_by": [
+        {
+          "issue": 15,
+          "id": "SEND-R5",
+          "why": "same as #36 (cl-3.send.conductor, 21 Dec 13:41 UTC): each claimant's own licence is the gate"
+        }
+      ],
+      "add_labels": [
+        "ready"
+      ]
+    },
+    {
+      "issue": 35,
+      "id": "SEND-Q2",
+      "owner_role": "QA (the focus:qa account)",
+      "done_when": "A link made on send.sgraph.ai with a test file is opened on send.sgit.ai (and the other way if the send.sgit.ai token allows), result recorded with steps, versions and screenshots; parity.md P-15 updated to shipped or a Bug filed.",
+      "remove_blocked_by": [
+        {
+          "issue": 15,
+          "id": "SEND-R5",
+          "why": "as #34"
+        }
+      ],
+      "add_labels": [
+        "ready"
+      ]
+    },
+    {
+      "issue": 36,
+      "id": "SEND-Q3",
+      "add_labels": [
+        "ready"
+      ],
+      "note": "done-when and removal of #15 in batch-2.json"
+    },
+    {
+      "issue": 37,
+      "id": "SEND-Q4",
+      "add_labels": [],
+      "note": "done-when in batch-2.json; stays blocked by #36"
+    },
+    {
+      "issue": 49,
+      "id": "SEND-Q6",
+      "add_labels": [
+        "ready",
+        "focus:qa"
+      ],
+      "note": "meets the rule as filed"
+    }
+  ],
+  "issues": [
+    {
+      "id": "SEND-T-cl2",
+      "type": "Task",
+      "title": "Send cell, cl-2: wake log",
+      "parent": "SEND-0",
+      "workstream": "programme",
+      "owner": "cl-2.send.conductor@dinis",
+      "state": "open",
+      "blocked_by": [],
+      "source": "plan draft 6 section 4a item 8 (Site__Agent__Conductor cbcdb85); cl-3.maestro 14:15 UTC 21 Dec",
+      "done_when": "Never closed while the seat exists: the account's Send conductor comments its state at each wake (claims, releases, members, blockers).",
+      "fields": {
+        "focus": "qa",
+        "account": "cl-2",
+        "agent": "cl-2.send.conductor@dinis",
+        "cell": "QA and docs",
+        "lane": "programme",
+        "effort": "n/a"
+      }
+    }
+  ]
+}

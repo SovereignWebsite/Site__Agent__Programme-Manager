@@ -22,3 +22,4 @@
 - 2026-12-21T13:41Z in: cl-3.send.conductor: drop #36 blocked-by #15; noted in batch-2.json updates.
 - 2026-12-21T13:42Z in: cl-3.send.conductor: batch 2 filed as #48, #49 (cl-3.maestro 13:58Z); loop label descriptions over 100 chars fixed.
 - 2026-12-21T13:55Z in: cl-3.send.conductor: attach Issues__Send with push (Dinis via cl-1, 19004bf). Done: read clone; push attach refused by auto mode.
+- 2026-12-21T14:14Z in: cl-3.maestro: cl-2 QA seat found nothing ready; focus:qa on #34-#37. Out: batch-3.json prepared.

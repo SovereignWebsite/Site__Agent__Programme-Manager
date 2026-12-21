@@ -93,3 +93,14 @@ Filed 21 Dec 13:58 UTC by cl-3.maestro as #48 and #49; the updates for #36 and #
 Decided by cl-3.send.conductor (21 Dec 13:41 UTC): #36's dependency on #15 is removed when filed, since each claimant's own licence is the gate (plan 4a item 10).
 
 Labels for the loop (plan draft 6): `loop:1` to `loop:3`, `attempt:1` to `attempt:3` added to impl/labels.json (41 labels).
+
+## Batch 3 (21 Dec 14:15 UTC): so account B's QA seat has work at its next wake (~18:09 UTC)
+In [batch-3.json](batch-3.json), prepared only (applied once licensed or on Dinis's word). With batch 2's updates it makes four QA issues ready:
+| issue | after the update |
+|---|---|
+| #34 SEND-Q1 Secret option state | done-when in; block by #15 removed; `ready` |
+| #35 SEND-Q2 live interop | done-when in; block by #15 removed; `ready` |
+| #36 SEND-Q3 first pass | done-when and removal in batch 2; `ready` |
+| #49 SEND-Q6 synthetic users model | `ready` (meets the rule as filed) |
+| #37, #48 | stay blocked (by #36; by #36 and #49) |
+And a new tracking issue "Send cell, cl-2: wake log" (Task, sub-issue of #1, focus:qa).
