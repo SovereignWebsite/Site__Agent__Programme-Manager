@@ -79,3 +79,17 @@ The focus map per account is Dinis's (send-focus-question.md). Here focus is by 
 
 ## Release rule (mine, once licensed)
 At each of my wakes: an open issue claimed (assigned, or a "Claimed by" comment) with no comment or commit reference for two wakes of the claiming account is released: I comment "Released by cl-3.send.pm: no update for two wakes (last update <time>)", unassign, put `ready` back, and tell that account's Send conductor.
+
+## Batch 2 (21 Dec): plan section 12, focus:qa
+In [batch-2.json](batch-2.json), filed with `python3 impl/tools/import.py --draft batch-2.json` (dry run by default). Owner role QA (the focus:qa account; cl-2.send.conductor holds that seat).
+
+| issue | id | state once filed | done-when |
+|---|---|---|---|
+| new | SEND-Q6 synthetic users model | **ready** (done-when, owner role, no blocked-by) | in batch-2.json |
+| new | SEND-Q5 synthetic users debrief | blocked by SEND-Q3 (#36) and SEND-Q6 | in batch-2.json |
+| #36 | SEND-Q3 first pass at both sites | blocked by #15 SEND-R5 as filed; done-when to edit in (batch-2.json "updates") | in batch-2.json |
+| #37 | SEND-Q4 side-by-side comparison | blocked by #36; done-when to edit in | in batch-2.json |
+
+Note: #15 SEND-R5 is "R1 for cl-3's licences". It blocks #36 as filed; whether the QA seat on cl-2 should wait for cl-3's R1 or for its own licence is cl-3.send.conductor's call. If its own, the dependency #36 to #15 is removed and #36 is ready once its done-when is in.
+
+Labels for the loop (plan draft 6): `loop:1` to `loop:3`, `attempt:1` to `attempt:3` added to impl/labels.json (41 labels).

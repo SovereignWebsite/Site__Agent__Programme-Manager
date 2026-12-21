@@ -18,3 +18,4 @@
 - 2026-12-20T20:01Z in: cl-3.send.conductor: T-060 live; cl-3.maestro filed #1 to #47 in SovereignWebsite/Issues__Send (dev fbc6a9b). Until licensed: read, change nothing.
 - 2026-12-20T20:02Z in: cl-3.maestro gen 13: the 47 issue numbers from the API; checked, no difference.
 - 2026-12-20T22:35Z in: cl-3.send.conductor: T-061 (pipeline, plan 4a, Site__Agent__Conductor 3aac3ae): ready and focus labels, ready-list, release rule.
+- 2026-12-21T13:41Z in: cl-3.send.conductor: plan draft 6 (cbcdb85) loop and attempt labels; plan section 12 issues for the QA seat (cl-2.send.conductor).

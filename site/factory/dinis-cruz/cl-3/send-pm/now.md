@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-21T13:41Z
+- Plan draft 6: labels.json 41 (loop:1-3, attempt:1-3). Plan section 12: issues/batch-2.json (SEND-Q5 debrief, SEND-Q6 model; done-whens for #36 and #37), import.py takes --draft and links to issues filed earlier; dry runs pass for both files. Nothing filed.
+
 ## 2026-12-20T22:35Z
 - T-061 (Dinis ~22:30 UTC 20 Dec via cl-1.maestro; plan 4a): labels.json now 35 (ready, focus x7); issues/ready-list.md and ready.json: strictly none ready (every issue says done-when to set at triage); six need only a done-when (#26 P29, #29 K03, #30 K04, #31 K05, #32 K06, #38 W1), proposed; release rule in role.md, mine once licensed. Nothing labelled on GitHub.
 

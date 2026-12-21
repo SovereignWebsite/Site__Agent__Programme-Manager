@@ -1,0 +1,62 @@
+{
+  "about": "Batch 2 for SovereignWebsite/Issues__Send, by cl-3.send.pm@dinis gen 1, 21 Dec 2026: plan section 12 (QA and synthetic users), focus:qa, sub-issues of SEND-Q (#5). Ready to file with: python3 impl/tools/import.py --draft batch-2.json (dry run by default). #36 SEND-Q3 (first pass) and #37 SEND-Q4 (comparison) already exist: their proposed done-whens are under 'updates', to edit into those issues, not filed again. Nothing filed.",
+  "updates": [
+    {
+      "issue": 36,
+      "id": "SEND-Q3",
+      "owner_role": "QA (the focus:qa account; cl-2.send.conductor's cell)",
+      "done_when": "Both sites walked with test files only (never a real or private file): on send.sgit.ai send, open, vaults, keys and settings; on send.sgraph.ai upload, download and vault. Each journey recorded with steps, screenshots and the versions seen (/api/info/versions, site version). Bugs filed as Bug issues; a weakness in live SG/Send only by link to a sealed item. Any token used only by the agent given it, in its own session, on Dinis's yes there, each use logged (what, size, when)."
+    },
+    {
+      "issue": 37,
+      "id": "SEND-Q4",
+      "owner_role": "QA with cl-3.send.pm",
+      "done_when": "A side-by-side comparison for the website: one row per parity.md row, each site's state as checked by #36 with its evidence linked; parity.md corrected where the pass disagrees. Public, so Dinis has reviewed that exact version before it is published."
+    }
+  ],
+  "issues": [
+    {
+      "id": "SEND-Q5",
+      "type": "Debrief",
+      "title": "Synthetic users debrief: what works, the use cases, how it fits together",
+      "parent": "SEND-Q",
+      "workstream": "qa",
+      "owner": "QA (the focus:qa account)",
+      "state": "open",
+      "blocked_by": [
+        "SEND-Q3",
+        "SEND-Q6"
+      ],
+      "source": "Dinis 19 Dec 13:09:53Z (e4d5da36) and 13:15:15Z (4c3d609c), Site__Agent__Conductor bf2ef26 services/briefs/2026-12-19__conductor-pa-qa-synthetic-users.md; plan section 12",
+      "done_when": "A debrief issue comment (and a page on the cell's site) on what works, the use cases seen and how the parts fit together, from the synthetic users' runs; each claim linked to a run, screenshot or issue.",
+      "fields": {
+        "focus": "qa",
+        "account": "focus:qa account",
+        "agent": "QA",
+        "cell": "QA and docs",
+        "lane": "qa",
+        "effort": "to set by cl-3.send.conductor"
+      }
+    },
+    {
+      "id": "SEND-Q6",
+      "type": "Feature",
+      "title": "The synthetic users model: personas, briefs written with QA, runs that replay the site and known bugs",
+      "parent": "SEND-Q",
+      "workstream": "qa",
+      "owner": "QA (the focus:qa account)",
+      "state": "open",
+      "blocked_by": [],
+      "source": "Dinis 19 Dec 13:09:53Z (e4d5da36) and 13:15:15Z (4c3d609c), Site__Agent__Conductor bf2ef26 services/briefs/2026-12-19__conductor-pa-qa-synthetic-users.md; plan section 12",
+      "done_when": "A written model: personas by role, use case and attitude (from very technical to not technical; \"I don't have any time\", \"I'm very worried\", \"I just care about getting a file shared\"); the brief QA writes for each persona; how a run replays the site from that persona's view, follows the documentation and checks it, and replays known bugs so a fix shows; weaknesses only by link to a sealed item. One recorded run per persona on test files.",
+      "fields": {
+        "focus": "qa",
+        "account": "focus:qa account",
+        "agent": "QA",
+        "cell": "QA and docs",
+        "lane": "qa",
+        "effort": "to set by cl-3.send.conductor"
+      }
+    }
+  ]
+}

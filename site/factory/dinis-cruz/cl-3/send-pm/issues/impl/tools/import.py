@@ -25,8 +25,8 @@ AREA = os.path.dirname(ISSUES)
 
 def load(p): return json.load(open(p))
 
-def plan():
-    draft = load(os.path.join(ISSUES, "draft.json"))["issues"]
+def plan(draft_file="draft.json"):
+    draft = load(os.path.join(ISSUES, draft_file))["issues"]
     labels = load(os.path.join(IMPL, "labels.json"))
     milestones = load(os.path.join(IMPL, "milestones.json"))["milestones"]
     parity = {r["id"]: r for r in load(os.path.join(AREA, "parity.json"))["rows"]}
@@ -36,6 +36,7 @@ def plan():
     for i in draft:
         f = i.get("fields", {})
         lab = {"platform:claude"}
+        if f.get("focus"): lab.add("focus:" + f["focus"])
         if f.get("parity_gap"): lab.add("gap:" + f["parity_gap"].replace(" ", "-"))
         if f.get("backend"): lab.add("backend:" + f["backend"])
         if i["workstream"] == "pki": lab.add("area:pki")
@@ -46,10 +47,10 @@ def plan():
         unknown = lab - label_names
         if unknown: sys.exit(f"{i['id']}: labels not in labels.json: {sorted(unknown)}")
         body = "\n".join([
-            f"Draft id: {i['id']} (from cl-3.send.pm's draft.json).", "",
+            f"Draft id: {i['id']} (from cl-3.send.pm's {draft_file}).", "",
             "### Source", i.get("source") or "to add at triage", "",
             "### Owner agent", i["owner"], "",
-            "### Done when", "to set by the owner at triage", "",
+            "### Done when", i.get("done_when") or "to set by the owner at triage", "",
             "### Fields", *[f"- {k}: {v}" for k, v in f.items()], "",
             "### Never public", "- [x] No secret, no private person's details and no unfixed weakness detail is in this issue.",
         ])
@@ -57,14 +58,16 @@ def plan():
                     "labels": sorted(lab), "milestone": None if (i["workstream"] == "pki" and f.get("backend") == "yes") else ms_by_ws.get(i["workstream"]),
                     "parent": i["parent"] or None, "blocked_by": i.get("blocked_by", [])})
     ids = {x["id"] for x in out}
+    known = ids | {i["id"] for i in load(os.path.join(ISSUES, "draft.json"))["issues"]}  # filed in batch 1
     for x in out:
         for ref in ([x["parent"]] if x["parent"] else []) + x["blocked_by"]:
-            if ref not in ids: sys.exit(f"{x['id']}: refers to unknown {ref}")
+            if ref not in known: sys.exit(f"{x['id']}: refers to unknown {ref}")
     # top down: parents before children
     ordered, seen = [], set()
     def visit(x):
         if x["id"] in seen: return
-        if x["parent"]: visit(next(y for y in out if y["id"] == x["parent"]))
+        par = next((y for y in out if y["id"] == x["parent"]), None)
+        if par: visit(par)
         seen.add(x["id"]); ordered.append(x)
     for x in out: visit(x)
     return labels, milestones, ordered
@@ -95,8 +98,9 @@ def main():
     a.add_argument("--apply", action="store_true", help="make the calls (default: dry run)")
     a.add_argument("--repo", default="SovereignWebsite/Issues__Send", help="OWNER/NAME (name proposed)")
     a.add_argument("--no-types", action="store_true", help="do not send issue types")
+    a.add_argument("--draft", default="draft.json", help="issues file next to draft.json (e.g. batch-2.json)")
     o = a.parse_args()
-    labels, milestones, issues = plan()
+    labels, milestones, issues = plan(o.draft)
     gh, r = GH(o.repo, o.apply), f"repos/{o.repo}"
     print(f"{'APPLY' if o.apply else 'DRY RUN'}: {len(labels)} labels, {len(milestones)} milestones, {len(issues)} issues into {o.repo}")
     have = {l["name"] for l in gh.pages(f"{r}/labels")}
@@ -107,12 +111,14 @@ def main():
         if m["title"] not in ms:
             got = gh.call("POST", f"{r}/milestones", {"title": m["title"], "description": m["description"]})
             ms[m["title"]] = got["number"] if got else f"<{m['key']}>"
-    existing = {}
+    existing, import_re = {}, __import__("re")
     for it in gh.pages(f"{r}/issues?state=all"):
         if "pull_request" in it: continue
-        for x in issues:
-            if f"[{x['id']}]" in it["title"]: existing[x["id"]] = it
-    num = {}
+        m = import_re.match(r"\[(SEND-[A-Z0-9]+)\]", it["title"])
+        if m: existing[m.group(1)] = it
+    num = {k: v for k, v in existing.items()}
+    for ref in {x["parent"] for x in issues if x["parent"]} | {b for x in issues for b in x["blocked_by"]}:
+        num.setdefault(ref, {"number": f"<existing {ref}>", "id": f"<id {ref}>"})
     for x in issues:
         if x["id"] in existing:
             num[x["id"]] = existing[x["id"]]; print(f"skip {x['id']}: already #{existing[x['id']]['number']}"); continue
