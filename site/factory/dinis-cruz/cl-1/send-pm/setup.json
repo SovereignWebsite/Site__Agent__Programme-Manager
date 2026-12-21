@@ -49,9 +49,10 @@
    "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
    "branch": "dev",
    "role": "the cell: add myself to cell.json members only",
-   "access": "push, not yet attached",
+   "access": "push (add_repo push 2026-12-21T13:47Z)",
    "push_needed": true,
-   "checked": "not yet read"
+   "checked": "977600f",
+   "joined": "key 6c1dd99, member 3fc81df"
   }
  ],
  "key": {
@@ -60,7 +61,7 @@
   "signing_fingerprint": "sha256:4335e89563560efd",
   "previous_generations": "none"
  },
- "title": "<health> <activity> 📊 cl-1.send.pm@dinis (gen 1)",
+ "title": "🟢 📊 cl-1.send.pm@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -98,5 +99,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-21T13:45Z"
+ "updated_at": "2026-12-21T13:47Z"
 }
