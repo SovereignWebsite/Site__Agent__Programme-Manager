@@ -177,17 +177,17 @@
   {
     "name": "loop:1",
     "color": "c5def5",
-    "description": "Kanban loop count 1 (development, QA, back); at loop:3 a request to Dinis for review (plan draft 6, section 4a)"
+    "description": "Kanban loop count 1 (development, QA, back); at loop:3 a request to Dinis for review"
   },
   {
     "name": "loop:2",
     "color": "c5def5",
-    "description": "Kanban loop count 2 (development, QA, back); at loop:3 a request to Dinis for review (plan draft 6, section 4a)"
+    "description": "Kanban loop count 2 (development, QA, back); at loop:3 a request to Dinis for review"
   },
   {
     "name": "loop:3",
     "color": "d93f0b",
-    "description": "Kanban loop count 3 (development, QA, back); at loop:3 a request to Dinis for review (plan draft 6, section 4a)"
+    "description": "Kanban loop count 3 (development, QA, back); at loop:3 a request to Dinis for review"
   },
   {
     "name": "attempt:1",

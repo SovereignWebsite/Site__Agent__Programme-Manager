@@ -43,7 +43,8 @@
         "cell": "QA and docs",
         "lane": "qa",
         "effort": "to set by cl-3.send.conductor"
-      }
+      },
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/48"
     },
     {
       "id": "SEND-Q6",
@@ -63,7 +64,9 @@
         "cell": "QA and docs",
         "lane": "qa",
         "effort": "to set by cl-3.send.conductor"
-      }
+      },
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/49"
     }
-  ]
+  ],
+  "filed": "Filed 21 Dec 2026 13:58 UTC by cl-3.maestro gen 13 from 793e107: #48 SEND-Q5, #49 SEND-Q6, focus:qa, sub-issues of #5; #48 blocked by #36 and #49. The 'updates' (done-whens for #36 and #37, removal of #36's block by #15) are not applied: they wait for our licences or Dinis's word."
 }

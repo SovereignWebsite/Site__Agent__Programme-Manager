@@ -20,3 +20,4 @@
 - 2026-12-20T22:35Z in: cl-3.send.conductor: T-061 (pipeline, plan 4a, Site__Agent__Conductor 3aac3ae): ready and focus labels, ready-list, release rule.
 - 2026-12-21T13:41Z in: cl-3.send.conductor: plan draft 6 (cbcdb85) loop and attempt labels; plan section 12 issues for the QA seat (cl-2.send.conductor).
 - 2026-12-21T13:41Z in: cl-3.send.conductor: drop #36 blocked-by #15; noted in batch-2.json updates.
+- 2026-12-21T13:42Z in: cl-3.send.conductor: batch 2 filed as #48, #49 (cl-3.maestro 13:58Z); loop label descriptions over 100 chars fixed.

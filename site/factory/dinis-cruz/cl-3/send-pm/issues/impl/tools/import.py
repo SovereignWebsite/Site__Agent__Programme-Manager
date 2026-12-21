@@ -32,6 +32,8 @@ def plan(draft_file="draft.json"):
     parity = {r["id"]: r for r in load(os.path.join(AREA, "parity.json"))["rows"]}
     ms_by_ws = {ws: m["title"] for m in milestones for ws in m["workstreams"]}
     label_names = {l["name"] for l in labels}
+    long = [l["name"] for l in labels if len(l.get("description", "")) > 100]
+    if long: sys.exit(f"label descriptions over GitHub's 100 characters: {long}")
     out = []
     for i in draft:
         f = i.get("fields", {})

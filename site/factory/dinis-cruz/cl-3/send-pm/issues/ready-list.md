@@ -81,12 +81,12 @@ The focus map per account is Dinis's (send-focus-question.md). Here focus is by 
 At each of my wakes: an open issue claimed (assigned, or a "Claimed by" comment) with no comment or commit reference for two wakes of the claiming account is released: I comment "Released by cl-3.send.pm: no update for two wakes (last update <time>)", unassign, put `ready` back, and tell that account's Send conductor.
 
 ## Batch 2 (21 Dec): plan section 12, focus:qa
-In [batch-2.json](batch-2.json), filed with `python3 impl/tools/import.py --draft batch-2.json` (dry run by default). Owner role QA (the focus:qa account; cl-2.send.conductor holds that seat).
+Filed 21 Dec 13:58 UTC by cl-3.maestro as #48 and #49; the updates for #36 and #37 are not applied yet. Source: [batch-2.json](batch-2.json), filed with `python3 impl/tools/import.py --draft batch-2.json` (dry run by default). Owner role QA (the focus:qa account; cl-2.send.conductor holds that seat).
 
 | issue | id | state once filed | done-when |
 |---|---|---|---|
-| new | SEND-Q6 synthetic users model | **ready** (done-when, owner role, no blocked-by) | in batch-2.json |
-| new | SEND-Q5 synthetic users debrief | blocked by SEND-Q3 (#36) and SEND-Q6 | in batch-2.json |
+| [#49](https://github.com/SovereignWebsite/Issues__Send/issues/49) | SEND-Q6 synthetic users model | **ready** (done-when, owner role, no blocked-by): label `ready` when allowed | in the issue |
+| [#48](https://github.com/SovereignWebsite/Issues__Send/issues/48) | SEND-Q5 synthetic users debrief | blocked by #36 and #49 | in the issue |
 | #36 | SEND-Q3 first pass at both sites | ready once its done-when is edited in and its dependency on #15 removed (batch-2.json "updates") | in batch-2.json |
 | #37 | SEND-Q4 side-by-side comparison | blocked by #36; done-when to edit in | in batch-2.json |
 
