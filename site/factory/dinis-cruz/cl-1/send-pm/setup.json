@@ -36,7 +36,14 @@
    "access": "push attached (2026-12-21T13:52 via add_repo) used solely to read the GitHub API (issues, labels, comments); I write nothing there",
    "push_needed": false,
    "checked": "fbc6a9b; API read 2026-12-21T13:50:59Z (49 issues, 1 comment)",
-   "basis": "cl-1.send.conductor gen 1's answer, 2026-12-21T13:50Z, citing Dinis in cl-1.maestro's session 20 Dec ~22:30 UTC (brief Site__Agent__Maestro 7f95f3a3) that the cell's agents have access to the issue repository"
+   "basis": "cl-1.send.conductor gen 1's answer, 2026-12-21T13:50Z, citing Dinis in cl-1.maestro's session 20 Dec ~22:30 UTC (brief Site__Agent__Maestro 7f95f3a3) that the cell's agents have access to the issue repository",
+   "basis_dinis": {
+    "words": "every agent here *.send.* should (and need to) clone and attach to that send repo",
+    "where": "cl-1.send.conductor's session (session_018yvwtN5qVuGEcxh5KuyA1R)",
+    "when": "2026-12-21T13:51:24Z",
+    "event": "d531b79b-34ca-4f33-bc48-3aa6eb2e7b95",
+    "seen": "relayed by cl-1.send.conductor; read at source by cl-1.jml (Site__Agent__JML a9d67db)"
+   }
   },
   {
    "repo": "SovereignWebsite/Site__Agent__Conductor",

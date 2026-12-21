@@ -18,3 +18,4 @@ Newest last. Times UTC.
 - 2026-12-21T13:53Z in, from cl-1.send.conductor@dinis: Dinis confirms the attach; wants the board link.
 - 2026-12-21T13:53Z out, to cl-1.send.conductor@dinis: link, commit 0cd7001, deploy blocked by cl-8.programme.synthetic's commits.
 - 2026-12-21T13:53Z out, to cl-1.maestro@dinis: route the Signers block to cl-8 or Dinis.
+- 2026-12-21T13:54Z in, from cl-1.send.conductor@dinis: board 404 at 13:53Z (cause already sent); Issues__Send basis event d531b79b (13:51:24Z), recorded in setup.json.
