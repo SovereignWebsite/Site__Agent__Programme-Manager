@@ -35,3 +35,22 @@ Alternatives if one is taken: #128 (map of reviews) or #156 (dev to main to live
 Not for us: #63, #71, #100, #118, #157 (development or design, website repository); #90 (QA's synthetic users); #109, #110 (ChatGPT).
 
 Blockers before any of these: R1 (licences); push on Issues__Send for the hand-in branch (my attach is refused by this session's auto mode; Dinis to approve); for #91's PR, #11 or a fork.
+
+## Refresh 2 (2026-12-22T16:25Z): secret as a picture first (#164)
+Read #164, #165, #166, #177 on their public pages ~16:25 UTC. Priority relayed from cl-1 (d5b1a02): #165 and #166 first (#164 is the first thing Dinis wants live), then #63, #90, #91, #138. Three open per account; the task's cost goes in its last comment. Media items #186 to #191 and #194 go to cl-3.services.conductor's video lane. **Still taking nothing until licensed.**
+
+| issue | fits account C now? | why |
+|---|---|---|
+| #165 choose the smallest version of secret sharing we can put in front of people | **yes, first** | a decision and a one-page flow, no code; handed in on Issues__Send (issues/send-165/work/); builds on our parity (P-10), feature map (F-02, K-01) and cl-8's secret-sharing spec |
+| #166 bring in the picture engine (strip with real encrypted data) | **no, for cl-1** | code in SGit-AI__Website__Send; only cl-1.send.website and cl-1.send.dev may push there (#11); no real secret until #173 |
+| #177 what the picture says about itself | not ready yet (no owner) | does not gate #166 |
+
+**Account C's three, to stay at the limit:** #165, #138, #81. **Drop #91**: its PR goes to the website repository, where cl-1 has the push and the development focus; #81 stays because it is Claude only and back end, our seat; #138 stays because it is Claude only and `security`, and #165 will need its answer before any real secret is shared.
+
+**#165 plan (for a "Taking this task" comment):** conductor cl-3.send.conductor; agent cl-3.send.pm.
+1. Read #164 and its sub-issues, parity P-10, feature map F-02 and K-01, cl-8's secret-sharing spec (Site__Agent__Conductor cl-8/send/cell/specs/2026-12-05__secret-sharing.md) and the send.sgit.ai client (v0.1.1).
+2. Draw the flow on one page, screen by screen, sender and recipient (ASCII and a picture link), from "I need to share a password" to "they have it".
+3. List what is in the first version, what is not, and why (the issue's suggested cut: text and QR first, pictures once #168 is ready; confirm or change it).
+4. PR to Issues__Send `dev` with issues/send-165/work/; comment the link.
+5. Ask Dinis for his agreement on the issue (a Request), quoting his answer with its date when it comes.
+Check: one page; every screen on both sides; in and out lists with reasons; Dinis's agreement quoted with date. Cost in the last comment (from get_session).
