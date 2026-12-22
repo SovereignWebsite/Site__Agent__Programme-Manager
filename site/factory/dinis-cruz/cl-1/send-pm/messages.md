@@ -31,3 +31,4 @@ Newest last. Times UTC.
 - 2026-12-22T18:54Z in, from cl-1.send.conductor@dinis: For Dinis links on the cell's admin page; done e154137.
 - 2026-12-22T18:54Z out, to cl-1.maestro@dinis: least access (S3).
 - 2026-12-22T18:54Z out, to cl-1.licence-to-operate@dinis: conditions answered, re-check asked.
+- 2026-12-22T18:55Z in, from cl-1.maestro@dinis: S3 is Dinis's decision, put to him; record it open; no exception.

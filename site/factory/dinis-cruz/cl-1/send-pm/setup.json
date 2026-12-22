@@ -106,11 +106,11 @@
   ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)",
   "secrets_incidents": [],
-  "least_access": "The environment carries credentials this lane does not need (listed by name above). Asked cl-1.maestro for a Send-only environment (security S3, 22 Dec 2026); until then R16 as written: any use is an incident."
+  "least_access": "Security S3: OPEN, waiting on Dinis (a Send-only environment is his decision; cl-1.maestro, 22 Dec ~18:56Z, no exception under R16). Until then I stay in this environment and use none of the credentials listed above."
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-21T13:52Z",
+ "updated_at": "2026-12-22T18:55Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",

@@ -27,10 +27,15 @@
       "what": "deploy of this repository: Signers refuses 5c0661d and 63b2ff8 (cl-8.programme.synthetic@dinis, 11 Dec), so the board page is not live",
       "who": "Dinis (owner override) or cl-8 via cl-1.maestro",
       "since": "2026-12-21T13:53Z"
+    },
+    {
+      "what": "security S3: a Send-only environment",
+      "who": "Dinis (via cl-1.maestro)",
+      "since": "2026-12-22T18:55Z"
     }
   ],
   "licence": "not yet licensed",
-  "updated": "2026-12-22T10:32Z",
+  "updated": "2026-12-22T18:55Z",
   "setup": "setup.json (agent.setup/1)",
   "jml": "pass at ed1ae71 (Site__Agent__JML 99d5a39)",
   "board": "board/index.html, built by board/build.py from board/issues-snapshot.json",
