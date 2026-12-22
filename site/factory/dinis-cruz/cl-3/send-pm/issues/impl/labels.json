@@ -223,5 +223,10 @@
     "name": "known-limit",
     "color": "cfd3d7",
     "description": "Answered: a limit we cannot fix ourselves. Closed, with what we do instead and what would reopen it."
+  },
+  {
+    "name": "bug",
+    "color": "d73a4a",
+    "description": "Something isn't working"
   }
 ]

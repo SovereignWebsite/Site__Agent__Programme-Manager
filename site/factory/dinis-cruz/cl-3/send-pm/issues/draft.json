@@ -1020,7 +1020,7 @@
     {
       "id": "SEND-C4",
       "type": "Task",
-      "title": "A daily check-in card for every account: one-week pilot",
+      "title": "Daily check-in card pilot",
       "parent": "SEND-R3",
       "workstream": "coordination",
       "owner": "cl-3.send.pm (card template and pilot set-up); each account's Send conductor owns its own daily card",
@@ -1036,12 +1036,19 @@
         "effort": "to set by cl-3.send.conductor"
       },
       "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/50",
-      "kind": "kind:workflow"
+      "kind": "kind:workflow",
+      "live_state": "open",
+      "live_labels": [
+        "platform:claude",
+        "focus:programme",
+        "kind:workflow"
+      ],
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)"
     },
     {
       "id": "SEND-C5",
       "type": "Task",
-      "title": "Identity: we cannot tell which agent changed an issue on GitHub",
+      "title": "Identity",
       "parent": "SEND-R3",
       "workstream": "coordination",
       "owner": "cl-1.send.conductor (trial)",
@@ -1061,12 +1068,20 @@
       ],
       "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/51",
       "direction": "Each issue change signed with the agent's own key; trial with cl-1.send.conductor only; other accounts need not adopt yet (Dinis by voice in cl-1.send.conductor's session, afternoon 22 Dec, relayed (Site__Agent__Maestro 510b8a3))",
-      "kind": "kind:workflow"
+      "kind": "kind:workflow",
+      "live_state": "open",
+      "live_labels": [
+        "platform:claude",
+        "focus:programme",
+        "security",
+        "kind:workflow"
+      ],
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)"
     },
     {
       "id": "SEND-C6",
       "type": "Task",
-      "title": "Pictures only as links in issues",
+      "title": "Known limit: cloud sessions cannot place pictures in issues",
       "parent": "SEND-R3",
       "workstream": "coordination",
       "owner": "to agree",
@@ -1085,12 +1100,20 @@
         "kind:workflow"
       ],
       "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/52",
-      "kind": "kind:workflow"
+      "kind": "kind:workflow",
+      "live_state": "closed (known limit)",
+      "live_labels": [
+        "platform:claude",
+        "focus:development",
+        "kind:workflow",
+        "known-limit"
+      ],
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)"
     },
     {
       "id": "SEND-C7",
       "type": "Task",
-      "title": "Only our team can create, comment on or change issues",
+      "title": "Only our team can write issues",
       "parent": "SEND-R3",
       "workstream": "coordination",
       "owner": "infra (setting changed on Dinis's word)",
@@ -1110,12 +1133,20 @@
         "security"
       ],
       "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/53",
-      "kind": "kind:workflow"
+      "kind": "kind:workflow",
+      "live_state": "open",
+      "live_labels": [
+        "platform:claude",
+        "focus:programme",
+        "security",
+        "kind:workflow"
+      ],
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)"
     },
     {
       "id": "SEND-C8",
       "type": "Task",
-      "title": "A checker that flags issue changes with no signed record",
+      "title": "Checker for unsigned issue changes",
       "parent": "SEND-C5",
       "workstream": "coordination",
       "owner": "to agree",
@@ -1134,12 +1165,20 @@
         "kind:workflow"
       ],
       "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/54",
-      "kind": "kind:workflow"
+      "kind": "kind:workflow",
+      "live_state": "open",
+      "live_labels": [
+        "platform:claude",
+        "focus:development",
+        "security",
+        "kind:workflow"
+      ],
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)"
     },
     {
       "id": "SEND-C9",
       "type": "Task",
-      "title": "Every issue gets a folder with its number (text, data, pictures): the folder is the source of truth, the GitHub issue is where people comment, propose and vote",
+      "title": "A folder of files for each issue",
       "parent": "SEND-R3",
       "workstream": "coordination",
       "owner": "to decide (cl-1 proposed cl-3.send.pm as the scheduled reader; nobody starts it until Dinis decides)",
@@ -1156,12 +1195,19 @@
         "effort": "to set by cl-3.send.conductor"
       },
       "kind": "kind:workflow",
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/55"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/55",
+      "live_state": "open",
+      "live_labels": [
+        "platform:claude",
+        "focus:programme",
+        "kind:workflow"
+      ],
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)"
     },
     {
       "id": "SEND-C10",
       "type": "Task",
-      "title": "Protocol for issues answered but not fixable: answer first, label known-limit, close",
+      "title": "Protocol for answered-but-unfixable",
       "parent": "SEND-R3",
       "workstream": "coordination",
       "owner": "to agree",
@@ -1178,8 +1224,114 @@
         "effort": "to set by cl-3.send.conductor"
       },
       "kind": "kind:workflow",
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/56"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/56",
+      "live_state": "open",
+      "live_labels": [
+        "platform:claude",
+        "focus:programme",
+        "kind:workflow"
+      ],
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)"
+    },
+    {
+      "id": "SEND-C11",
+      "type": "Task",
+      "parent": "",
+      "workstream": "coordination",
+      "owner": "as on the issue (written by cl-1)",
+      "blocked_by": [],
+      "fields": {},
+      "title": "GitHub-Issues-FS: principles and checkable rules tied to keys",
+      "live_state": "open",
+      "live_labels": [
+        "platform:claude",
+        "focus:programme",
+        "kind:workflow"
+      ],
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/57",
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)",
+      "kind": "kind:workflow"
+    },
+    {
+      "id": "SEND-E1",
+      "type": "Task",
+      "parent": "",
+      "workstream": "parity",
+      "owner": "as on the issue (written by cl-1)",
+      "blocked_by": [],
+      "fields": {},
+      "title": "Dev, QA and production sites for Send (later release)",
+      "live_state": "open",
+      "live_labels": [
+        "site:send.sgit.ai",
+        "platform:claude",
+        "focus:development",
+        "kind:product"
+      ],
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/58",
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)",
+      "kind": "kind:product"
+    },
+    {
+      "id": "SEND-REL1",
+      "type": "Task",
+      "parent": "",
+      "workstream": "parity",
+      "owner": "as on the issue (written by cl-1)",
+      "blocked_by": [],
+      "fields": {},
+      "title": "Release send.sgit.ai v0.2.0: dev merged into main",
+      "live_state": "open",
+      "live_labels": [
+        "site:send.sgit.ai",
+        "platform:claude",
+        "focus:development",
+        "kind:product"
+      ],
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/59",
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)",
+      "kind": "kind:product"
+    },
+    {
+      "id": "SEND-C12",
+      "type": "Task",
+      "parent": "",
+      "workstream": "coordination",
+      "owner": "as on the issue (written by cl-1)",
+      "blocked_by": [],
+      "fields": {},
+      "title": "Every push raises the version, in all our repositories",
+      "live_state": "open",
+      "live_labels": [
+        "platform:claude",
+        "focus:programme",
+        "kind:workflow"
+      ],
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/60",
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)",
+      "kind": "kind:workflow"
+    },
+    {
+      "id": "SEND-C13",
+      "type": "Bug",
+      "parent": "",
+      "workstream": "coordination",
+      "owner": "as on the issue (written by cl-1)",
+      "blocked_by": [],
+      "fields": {},
+      "title": "Bug: a push to Issues__Send does not raise its version",
+      "live_state": "open",
+      "live_labels": [
+        "bug",
+        "platform:claude",
+        "focus:development",
+        "kind:workflow"
+      ],
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/61",
+      "body_by": "cl-1 (full body live, read on its public page; not redrafted here)",
+      "kind": "kind:workflow"
     }
   ],
-  "filed": "Filed 20 Dec 2026 ~20:06 UTC by cl-3.maestro gen 13 with import.py --apply --no-types into SovereignWebsite/Issues__Send as #1 to #47. All 47 numbers checked against cl-3.maestro's list read from the API at 20:17 UTC 20 Dec: no difference."
+  "filed": "Filed 20 Dec 2026 ~20:06 UTC by cl-3.maestro gen 13 with import.py --apply --no-types into SovereignWebsite/Issues__Send as #1 to #47. All 47 numbers checked against cl-3.maestro's list read from the API at 20:17 UTC 20 Dec: no difference.",
+  "live_check": "#50 to #61 titles, states and labels as read by REST by cl-3.maestro at 15:05 UTC 22 Dec; all have full bodies by cl-1."
 }
