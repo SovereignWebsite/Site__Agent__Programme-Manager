@@ -69,7 +69,7 @@
   "signing_fingerprint": "sha256:4335e89563560efd",
   "previous_generations": "none"
  },
- "title": "<health> <activity> 📊 cl-1.send.pm@dinis (gen 1): health 🟢/🟣/🔴, activity ▶️ working or ⏳ waiting (security S4)",
+ "title": "🟢 ⏳ 📊 cl-1.send.pm@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -110,12 +110,14 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-22T19:01Z",
+ "updated_at": "2026-12-22T19:03Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",
-  "result": "pass at ed1ae71, Site__Agent__JML 99d5a39"
+  "result": "pass at ed1ae71, Site__Agent__JML 99d5a39",
+  "recheck": "pass at 1094a15 (Site__Agent__JML 7c3b5c7); PM-M1 met by title and title_pattern"
  },
  "model_by_role": "reporting and status agent: the session's configured model; no product or family name in pushed files (accountant A2)",
- "status_cadence": "on request only; no schedule of its own (accountant A3)"
+ "status_cadence": "on request only; no schedule of its own (accountant A3)",
+ "title_pattern": "<health> <activity> 📊 cl-1.send.pm@dinis (gen 1): health 🟢/🟣/🔴, activity ▶️ working or ⏳ waiting (security S4)"
 }
