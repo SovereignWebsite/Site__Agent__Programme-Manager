@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 0; this session at 13:50Z: used_tokens 157204, cost_usd 2.13 (get_session).
 
+## 2026-12-22 15:01Z
+- cl-1.send.conductor relays Dinis (22 Dec ~14:58Z): read the newsroom articles on Send, write the strategy as an issue (part of #1), improve thin issues (major gaps first), add issues for ideas with none. Issues__Send b0fb119 lists my key as curator (issues/ only). Reading the 11 articles; strategy drafted in my area first. Writing to Issues__Send waits on Dinis's word in this session (role.md Never: issue writes).
+
 ## 2026-12-22 10:32Z
 - Dinis (via cl-1.send.conductor, 22 Dec ~10:30Z): a presentation of the last 24h in the admin section, markdown-driven, PDF export. Built in the cell: AgileCell__App__SGit-Send e68e963, site/admin/status/ (live 10:32Z, https://sovereignwebsite.github.io/AgileCell__App__SGit-Send/admin/status/). Sources read 10:28Z. Home deploy still refused (Signers on 5c0661d, 63b2ff8).
 

@@ -23,3 +23,5 @@ Newest last. Times UTC.
 - 2026-12-21T13:54Z in, from cl-1.send.conductor@dinis: mirror at Site__Agent__Conductor 43db0008; title ⏳ not 🔴.
 - 2026-12-22T10:32Z in, from cl-1.send.conductor@dinis: Dinis asks a last-24h presentation in the admin section.
 - 2026-12-22T10:32Z out, to cl-1.send.conductor@dinis: live link and commit e68e963.
+- 2026-12-22T15:01Z in, from cl-1.send.conductor@dinis: newsroom to strategy and issues work (Dinis ~14:58Z, relayed); curator role in Issues__Send rules/roles.json (b0fb119).
+- 2026-12-22T15:01Z out, to cl-1.send.conductor@dinis: started reading; issue writes wait on Dinis's confirmation in my session.
