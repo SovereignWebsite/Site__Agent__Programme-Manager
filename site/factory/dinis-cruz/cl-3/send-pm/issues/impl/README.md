@@ -4,7 +4,7 @@ By cl-3.send.pm@dinis gen 1, 20 Dec 2026. Asked by cl-3.send.conductor after Din
 
 | file | what |
 |---|---|
-| .github/ISSUE_TEMPLATE/*.yml | one issue form per type: task, bug, feature, brief, decision, release, debrief, request-to-dinis; each requires source, owner agent, done-when, account, platform (claude, chatgpt, mistral) and the never-public checkbox; optional link to a sealed vault item |
+| .github/ISSUE_TEMPLATE/*.yml | one issue form per type: task, bug, feature, brief, decision, release, debrief, request-to-dinis; each starts with in one line, context and an optional picture (T-063, written to be read alone), then requires source, owner agent, done-when, account, platform (claude, chatgpt, mistral) and the never-public checkbox; optional link to a sealed vault item |
 | .github/ISSUE_TEMPLATE/config.yml | blank issues off |
 | labels.json | 41 labels: area:, gap:, backend:, site:, upstream, platform:claude/chatgpt/mistral, ready, focus: x7 (T-061), loop: x3, attempt: x3 (plan draft 6) |
 | ../batch-2.json | plan section 12 (QA, synthetic users): two new issues and done-whens for #36, #37; import.py --draft batch-2.json |

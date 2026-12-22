@@ -23,3 +23,4 @@
 - 2026-12-21T13:42Z in: cl-3.send.conductor: batch 2 filed as #48, #49 (cl-3.maestro 13:58Z); loop label descriptions over 100 chars fixed.
 - 2026-12-21T13:55Z in: cl-3.send.conductor: attach Issues__Send with push (Dinis via cl-1, 19004bf). Done: read clone; push attach refused by auto mode.
 - 2026-12-21T14:14Z in: cl-3.maestro: cl-2 QA seat found nothing ready; focus:qa on #34-#37. Out: batch-3.json prepared.
+- 2026-12-22T10:35Z in: cl-3.maestro: T-063 issues written to be understood (Dinis on #11 ~10:30Z, relayed; Site__Agent__Maestro 7b06b17). Out: batch-4 bodies for #1, #10-#17; forms carry the shape.

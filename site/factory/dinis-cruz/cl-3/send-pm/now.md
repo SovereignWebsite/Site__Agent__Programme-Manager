@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-22T10:35Z
+- T-063: issues/batch-4.json and batch-4.md: new bodies for #1 and the requests to Dinis #10 to #17 (in one line, context, ASCII picture, what is asked, options, done when, links, source). Issue forms now start with in one line, context and picture; import.py writes them when a draft has them. Rest of the tree in batch 5. Nothing written to GitHub (attach and licence pending).
+
 ## 2026-12-21T13:55Z
 - Dinis ~13:51Z 21 Dec (relayed, Site__Agent__Maestro 19004bf): every *.send.* agent clones and attaches Issues__Send. Cloned read-only (depth 1, fbc6a9b). Push attach refused by this session's auto-mode permission check: needs Dinis's approval here. The issues API stays closed to me until then. Until licensed: read and prepare only.
 

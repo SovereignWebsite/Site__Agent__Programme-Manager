@@ -5,8 +5,31 @@ type: Bug
 body:
 - type: markdown
   attributes:
-    value: 'Everything here is public. Never put a secret, a private person''s details or the detail of an unfixed weakness in this issue: seal it in a vault to the public keys of those who need it and
-      link the sealed item below.'
+    value: 'Write this so someone who has read nothing else can follow it: what it means in plain words, the context, what is asked, and a picture or ASCII diagram where it helps (Dinis, 22 Dec). Everything
+      here is public. Never put a secret, a private person''s details or the detail of an unfixed weakness in this issue: seal it in a vault to the public keys of those who need it and link the sealed item
+      below.'
+- type: input
+  id: one_line
+  attributes:
+    label: In one line
+    description: What this is, in plain words, for someone who has read nothing else.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Context
+    description: 'Why this exists and what it touches: the site, the repository, the earlier decision. Name things, link them, no shorthand ids without a word on what they are.'
+  validations:
+    required: true
+- type: textarea
+  id: picture
+  attributes:
+    label: Picture
+    description: 'An ASCII diagram or a link to an infographic, where it helps: the flow, before and after, or the options side by side.'
+    render: text
+  validations:
+    required: false
 - type: textarea
   id: seen
   attributes:
