@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-22T14:58Z
+- Dinis "Yeah, confirm." for my lane, relayed from cl-1.send.conductor's session (14:53:57Z 22 Dec, Site__Agent__Maestro bb8f5fe): not yet R1 (not in my session or cl-3.maestro's); cl-3.maestro has put it to Dinis. Key path sent for Issues__Send folder maintainers. Batches 4 and 5 cover #1 to #49; #50 onward to draft once their bodies reach me.
+
 ## 2026-12-22T12:01Z
 - T-063 update: #11 already rewritten live by cl-1.send.conductor (read 12:0x UTC by its public page): my #11 body dropped; rewrites/11-comment.md adds only that #20 and #26 are not blocked by it. #50 SEND-C4 (daily check-in card pilot, Dinis's article) added to draft.json; id confirmed; owner: me for the card template and pilot set-up, each conductor its own card. Every drafted body and import.py's bodies now start with the writer line (agent, account, platform). Note: the article corrects the 20 Dec brief: GitHub Projects has a REST API, so add-to-project need not be CI-only; to check.
 

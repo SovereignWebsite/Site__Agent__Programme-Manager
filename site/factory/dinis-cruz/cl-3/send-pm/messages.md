@@ -32,3 +32,4 @@
 - 2026-12-22T14:12Z in: cl-3.maestro: live descriptions of kind:product, kind:workflow, security; copied.
 - 2026-12-22T14:22Z in: cl-3.maestro: hold #47; #55 SEND-C9 folder per issue (me proposed as scheduled reader, not decided); #56 SEND-C10; known-limit label. Done; known-limit description to copy.
 - 2026-12-22T14:22Z in: cl-3.maestro: live known-limit description; copied.
+- 2026-12-22T14:58Z in: cl-3.maestro: Dinis "Yeah, confirm." relayed via cl-1 (14:53:57Z, bb8f5fe), not yet R1 for us; key path asked for Issues__Send maintainers. Out: key path; asked for #50-#61 bodies to draft.
