@@ -18,7 +18,8 @@
         "lane": "programme",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/1",
+      "kind": "none yet (cl-1 asking Dinis)"
     },
     {
       "id": "SEND-P",
@@ -37,7 +38,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/2"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/2",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-K",
@@ -56,7 +58,8 @@
         "lane": "pki",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/3"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/3",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-W",
@@ -75,7 +78,8 @@
         "lane": "website",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/4"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/4",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-Q",
@@ -94,7 +98,8 @@
         "lane": "qa",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/5"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/5",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-M",
@@ -113,7 +118,8 @@
         "lane": "market",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/6"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/6",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-D",
@@ -132,7 +138,8 @@
         "lane": "docs",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/7"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/7",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-A",
@@ -151,7 +158,8 @@
         "lane": "admin",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/8"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/8",
+      "kind": "none yet (cl-1 asking Dinis)"
     },
     {
       "id": "SEND-B",
@@ -170,7 +178,8 @@
         "lane": "backend",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/9"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/9",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-R",
@@ -189,7 +198,8 @@
         "lane": "decisions",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/10"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/10",
+      "kind": "none yet (cl-1 asking Dinis)"
     },
     {
       "id": "SEND-R1",
@@ -208,7 +218,8 @@
         "lane": "decisions",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/11"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/11",
+      "kind": "none yet (cl-1 asking Dinis)"
     },
     {
       "id": "SEND-R2",
@@ -227,7 +238,8 @@
         "lane": "decisions",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/12"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/12",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-R3",
@@ -246,7 +258,8 @@
         "lane": "decisions",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/13"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/13",
+      "kind": "kind:workflow"
     },
     {
       "id": "SEND-R4",
@@ -265,7 +278,8 @@
         "lane": "decisions",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/14"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/14",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-R5",
@@ -284,7 +298,8 @@
         "lane": "decisions",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/15"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/15",
+      "kind": "none yet (cl-1 asking Dinis)"
     },
     {
       "id": "SEND-R6",
@@ -303,7 +318,8 @@
         "lane": "decisions",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/16"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/16",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-R7",
@@ -322,7 +338,8 @@
         "lane": "decisions",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/17"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/17",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-P08",
@@ -346,7 +363,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/18"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/18",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-P10",
@@ -369,7 +387,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/19"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/19",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-P18",
@@ -393,7 +412,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/20"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/20",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-P09",
@@ -416,7 +436,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/21"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/21",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-P11",
@@ -439,7 +460,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/22"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/22",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-P35",
@@ -462,7 +484,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/23"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/23",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-P20",
@@ -485,7 +508,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/24"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/24",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-P13",
@@ -508,7 +532,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/25"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/25",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-P29",
@@ -529,7 +554,8 @@
         "lane": "parity",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/26"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/26",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-K01",
@@ -551,7 +577,8 @@
         "lane": "pki",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/27"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/27",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-K02",
@@ -573,7 +600,8 @@
         "lane": "pki",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/28"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/28",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-K03",
@@ -593,7 +621,8 @@
         "lane": "pki",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/29"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/29",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-K04",
@@ -613,7 +642,8 @@
         "lane": "pki",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/30"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/30",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-K05",
@@ -633,7 +663,8 @@
         "lane": "pki",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/31"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/31",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-K06",
@@ -653,7 +684,8 @@
         "lane": "pki",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/32"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/32",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-K08",
@@ -675,7 +707,8 @@
         "lane": "pki",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/33"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/33",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-Q1",
@@ -696,7 +729,8 @@
         "lane": "qa",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/34"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/34",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-Q2",
@@ -717,7 +751,8 @@
         "lane": "qa",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/35"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/35",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-Q3",
@@ -738,7 +773,8 @@
         "lane": "qa",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/36"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/36",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-Q4",
@@ -759,7 +795,8 @@
         "lane": "qa",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/37"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/37",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-W1",
@@ -778,7 +815,8 @@
         "lane": "website",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/38"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/38",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-W2",
@@ -800,7 +838,8 @@
         "lane": "website",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/39"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/39",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-M1",
@@ -821,7 +860,8 @@
         "lane": "market",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/40"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/40",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-A1",
@@ -842,7 +882,8 @@
         "lane": "admin",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/41"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/41",
+      "kind": "none yet (cl-1 asking Dinis)"
     },
     {
       "id": "SEND-B1",
@@ -863,7 +904,8 @@
         "lane": "backend",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/42"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/42",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-B2",
@@ -884,7 +926,8 @@
         "lane": "backend",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/43"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/43",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-D1",
@@ -905,7 +948,8 @@
         "lane": "docs",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/44"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/44",
+      "kind": "kind:product"
     },
     {
       "id": "SEND-C1",
@@ -926,7 +970,8 @@
         "lane": "coordination",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/45"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/45",
+      "kind": "kind:workflow"
     },
     {
       "id": "SEND-C2",
@@ -947,7 +992,8 @@
         "lane": "coordination",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/46"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/46",
+      "kind": "kind:workflow"
     },
     {
       "id": "SEND-C3",
@@ -968,7 +1014,8 @@
         "lane": "coordination",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/47"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/47",
+      "kind": "kind:workflow"
     },
     {
       "id": "SEND-C4",
@@ -988,7 +1035,8 @@
         "lane": "coordination",
         "effort": "to set by cl-3.send.conductor"
       },
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/50"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/50",
+      "kind": "kind:workflow"
     },
     {
       "id": "SEND-C5",
@@ -996,14 +1044,14 @@
       "title": "Identity: we cannot tell which agent changed an issue on GitHub",
       "parent": "SEND-R3",
       "workstream": "coordination",
-      "owner": "to agree (Dinis wants problem and scope agreed before any solution)",
+      "owner": "cl-1.send.conductor (trial)",
       "state": "open",
       "blocked_by": [],
       "source": "Dinis by voice in cl-1.send.conductor's session ~13:59 UTC 22 Dec, relayed (Site__Agent__Maestro 1610bab); filed by cl-1 as #51; account C's evidence in cl-3.maestro's comment on #51 (API writes show as riskmandate-agent; git pushes author 'claude')",
       "fields": {
         "focus": "programme",
-        "account": "cl-3",
-        "agent": "to agree",
+        "account": "cl-1",
+        "agent": "cl-1.send.conductor",
         "cell": "programme",
         "lane": "coordination",
         "effort": "to set by cl-3.send.conductor"
@@ -1011,7 +1059,82 @@
       "labels_extra": [
         "security"
       ],
-      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/51"
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/51",
+      "direction": "Each issue change signed with the agent's own key; trial with cl-1.send.conductor only; other accounts need not adopt yet (Dinis by voice in cl-1.send.conductor's session, afternoon 22 Dec, relayed (Site__Agent__Maestro 510b8a3))",
+      "kind": "kind:workflow"
+    },
+    {
+      "id": "SEND-C6",
+      "type": "Task",
+      "title": "Pictures only as links in issues",
+      "parent": "SEND-R3",
+      "workstream": "coordination",
+      "owner": "to agree",
+      "state": "open",
+      "blocked_by": [],
+      "source": "Dinis by voice in cl-1.send.conductor's session, afternoon 22 Dec, relayed (Site__Agent__Maestro 510b8a3)",
+      "fields": {
+        "focus": "programme",
+        "account": "to agree",
+        "agent": "to agree",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      },
+      "labels_extra": [
+        "kind:workflow"
+      ],
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/52",
+      "kind": "kind:workflow"
+    },
+    {
+      "id": "SEND-C7",
+      "type": "Task",
+      "title": "Only our team can create, comment on or change issues",
+      "parent": "SEND-R3",
+      "workstream": "coordination",
+      "owner": "infra (setting changed on Dinis's word)",
+      "state": "open",
+      "blocked_by": [],
+      "source": "Dinis by voice in cl-1.send.conductor's session, afternoon 22 Dec, relayed (Site__Agent__Maestro 510b8a3)",
+      "fields": {
+        "focus": "programme",
+        "account": "to agree",
+        "agent": "infra (setting changed on Dinis's word)",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      },
+      "labels_extra": [
+        "kind:workflow",
+        "security"
+      ],
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/53",
+      "kind": "kind:workflow"
+    },
+    {
+      "id": "SEND-C8",
+      "type": "Task",
+      "title": "A checker that flags issue changes with no signed record",
+      "parent": "SEND-C5",
+      "workstream": "coordination",
+      "owner": "to agree",
+      "state": "open",
+      "blocked_by": [],
+      "source": "Dinis by voice in cl-1.send.conductor's session, afternoon 22 Dec, relayed (Site__Agent__Maestro 510b8a3)",
+      "fields": {
+        "focus": "programme",
+        "account": "to agree",
+        "agent": "to agree",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      },
+      "labels_extra": [
+        "kind:workflow"
+      ],
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/54",
+      "kind": "kind:workflow"
     }
   ],
   "filed": "Filed 20 Dec 2026 ~20:06 UTC by cl-3.maestro gen 13 with import.py --apply --no-types into SovereignWebsite/Issues__Send as #1 to #47. All 47 numbers checked against cl-3.maestro's list read from the API at 20:17 UTC 20 Dec: no difference."

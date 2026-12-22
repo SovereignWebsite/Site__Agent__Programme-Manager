@@ -208,5 +208,15 @@
     "name": "security",
     "color": "b60205",
     "description": "A security problem or risk (separate from area:security, the Send feature area)"
+  },
+  {
+    "name": "kind:workflow",
+    "color": "5319e7",
+    "description": "How we work: coordination, tooling, process"
+  },
+  {
+    "name": "kind:product",
+    "color": "0e8a16",
+    "description": "Send itself: the product, its site, features and checks"
   }
 ]
