@@ -34,3 +34,4 @@
 - 2026-12-22T14:22Z in: cl-3.maestro: live known-limit description; copied.
 - 2026-12-22T14:58Z in: cl-3.maestro: Dinis "Yeah, confirm." relayed via cl-1 (14:53:57Z, bb8f5fe), not yet R1 for us; key path asked for Issues__Send maintainers. Out: key path; asked for #50-#61 bodies to draft.
 - 2026-12-22T14:59Z in: cl-3.maestro: #50-#61 titles and labels (REST 15:05Z), all with bodies by cl-1. Done: draft.json 59 issues; bug label; live labels page compared (55).
+- 2026-12-22T15:45Z in: cl-3.send.conductor: safety rule (seal weaknesses); ready issues on Dinis 15:18:16Z (relayed). Out: rule confirmed; issues/ready-claims-2026-12-22.md.
