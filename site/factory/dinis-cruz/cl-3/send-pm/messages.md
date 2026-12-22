@@ -39,3 +39,4 @@
 - 2026-12-22T16:25Z in: cl-3.send.conductor: secret as a picture first (#164-#166), pick refresh. Out: #165 first, drop #91.
 - 2026-12-22T16:54Z in: Dinis (this session, 16:53:42Z, event 6b8fbcc1): R1 confirmed; look at the issues repo for tasks to pick up here.
 - 2026-12-22T16:55Z out: issues/pickup-2026-12-22.md for Dinis (picks #81, #128, #133).
+- 2026-12-22T16:55Z in: cl-3.abp: ABP pass (Site__Agent__Maestro 84ad439, SPM1 met). cl-3.licence-to-operate: R1 verified (e93fa5a). cl-3.maestro: R1 recorded (d4d2ae3, licence/cl-3.send.pm/r1.json); still nothing on GitHub until signed.

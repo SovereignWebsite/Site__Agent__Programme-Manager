@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-22T16:55Z
+- All reviews pass: JML, security, accountant, ABP (84ad439, SPM1 met at source). R1 recorded by cl-3.maestro (d4d2ae3) and verified by cl-3.licence-to-operate (e93fa5a). Waiting: signature. Pick-up list for Dinis: issues/pickup-2026-12-22.md (#81, #128, #133); account C's three in cl-3.maestro's note were #165, #138, #81, but #165 is closed and #138 waits on Dinis, so #128 and #133 replace them.
+
 ## 2026-12-22T16:54Z
 - R1: Dinis in this session, 16:53:42Z 22 Dec (event 6b8fbcc1-e732-442b-8b25-bb9e307deaf1): "confirm, your lane is Send project management". Recorded in setup.json basis.r1; sent to cl-3.maestro, cl-3.licence-to-operate, cl-3.abp, my parent. Licence not issued yet (J2: after my parent's). He asked me to look at Issues__Send for tasks that can be picked up here.
 
