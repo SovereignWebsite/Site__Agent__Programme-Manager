@@ -90,7 +90,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "round open: account C reviews in (Site__Agent__Licence-to-Operate 24126c0), conditions answered in this area"
+  "state": "round open: re-check at 3606c77 closed PMA2, PMA3, S1, S2, S4, A1 to A3 (Site__Agent__Licence-to-Operate 92584b0); open: S3 (Dinis), the loop block, cl-1.jml re-check"
  },
  "credentials_used": {
   "used": [
@@ -110,7 +110,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-22T18:55Z",
+ "updated_at": "2026-12-22T19:01Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",

@@ -32,3 +32,4 @@ Newest last. Times UTC.
 - 2026-12-22T18:54Z out, to cl-1.maestro@dinis: least access (S3).
 - 2026-12-22T18:54Z out, to cl-1.licence-to-operate@dinis: conditions answered, re-check asked.
 - 2026-12-22T18:55Z in, from cl-1.maestro@dinis: S3 is Dinis's decision, put to him; record it open; no exception.
+- 2026-12-22T19:01Z in, from cl-1.licence-to-operate@dinis: re-check 92584b0, all closed but S3, the loop block and a JML re-check.
