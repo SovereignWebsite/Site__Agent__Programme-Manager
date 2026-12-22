@@ -26,3 +26,4 @@
 - 2026-12-22T10:35Z in: cl-3.maestro: T-063 issues written to be understood (Dinis on #11 ~10:30Z, relayed; Site__Agent__Maestro 7b06b17). Out: batch-4 bodies for #1, #10-#17; forms carry the shape.
 - 2026-12-22T10:38Z in: cl-3.send.conductor: T-063 plan section 5 (55e9454): form headings "What this means", "Context", "Picture (optional)"; rewrites as files. Done.
 - 2026-12-22T12:01Z in: cl-3.maestro: #11 rewritten live by cl-1; #50 SEND-C4 new; writer line rule. Done: #11 dropped (comment draft only), #50 in draft.json, first line on every body.
+- 2026-12-22T12:02Z in: cl-3.maestro: identity varies by account (DinisCruz or riskmandate-agent); Projects REST to check. Done: writer line reworded everywhere; issues/projects-rest-check.md.

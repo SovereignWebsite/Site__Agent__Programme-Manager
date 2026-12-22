@@ -1,6 +1,6 @@
 import json,sys
 out=sys.argv[1]
-HEAD_LINE="Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word."
+HEAD_LINE="Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show under the account's GitHub identity (DinisCruz or riskmandate-agent); no comment by either is by itself Dinis's word."
 NP="### Never public\n- [x] No secret, no private person's details and no unfixed weakness detail is in this issue; any such item is sealed in a vault and linked."
 def body(one,ctx,pic,ask,opts,done,links,src,fields):
     parts=[HEAD_LINE,f"### What this means\n{one}",f"### Context\n{ctx}"]
