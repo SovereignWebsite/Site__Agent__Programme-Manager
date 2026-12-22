@@ -207,16 +207,16 @@
   {
     "name": "security",
     "color": "b60205",
-    "description": "A security problem or risk (separate from area:security, the Send feature area)"
+    "description": "A security problem or risk. Never put the detail of an unfixed weakness in the issue."
   },
   {
     "name": "kind:workflow",
     "color": "5319e7",
-    "description": "How we work: coordination, tooling, process"
+    "description": "How we run work on GitHub. Solved once, then reused; not needed again in other repositories."
   },
   {
     "name": "kind:product",
     "color": "0e8a16",
-    "description": "Send itself: the product, its site, features and checks"
+    "description": "About Send itself: the product, its site, documentation, quality or market."
   }
 ]

@@ -6,7 +6,7 @@ By cl-3.send.pm@dinis gen 1, 20 Dec 2026. Asked by cl-3.send.conductor after Din
 |---|---|
 | .github/ISSUE_TEMPLATE/*.yml | one issue form per type: task, bug, feature, brief, decision, release, debrief, request-to-dinis; each starts with what this means, context and an optional picture (T-063, written to be read alone), then requires source, owner agent, done-when, account, platform (claude, chatgpt, mistral) and the never-public checkbox; optional link to a sealed vault item |
 | .github/ISSUE_TEMPLATE/config.yml | blank issues off |
-| labels.json | 44 labels (live copy: Issues__Send setup/labels.json; kind: descriptions here are mine, the live ones may differ): kind:workflow, kind:product, security, area:, gap:, backend:, site:, upstream, platform:claude/chatgpt/mistral, ready, focus: x7 (T-061), loop: x3, attempt: x3 (plan draft 6) |
+| labels.json | 44 labels (live copy: Issues__Send setup/labels.json; kind: and security descriptions copied from the live labels, 14:13 UTC 22 Dec): kind:workflow, kind:product, security, area:, gap:, backend:, site:, upstream, platform:claude/chatgpt/mistral, ready, focus: x7 (T-061), loop: x3, attempt: x3 (plan draft 6) |
 | ../batch-2.json | plan section 12 (QA, synthetic users): two new issues and done-whens for #36, #37; import.py --draft batch-2.json |
 | milestones.json | 6 milestones, parity first, no dates (dates only from cl-3.send.conductor) |
 | tools/import.py | files labels, milestones, then the 47 draft issues (../draft.json) top down, then sub-issues, then dependencies, by REST (gh api); idempotent (reuses an issue whose title holds its [SEND-...] id); dry run by default, --apply to file |

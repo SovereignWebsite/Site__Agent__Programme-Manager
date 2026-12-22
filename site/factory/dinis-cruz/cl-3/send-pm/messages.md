@@ -29,3 +29,4 @@
 - 2026-12-22T12:02Z in: cl-3.maestro: identity varies by account (DinisCruz or riskmandate-agent); Projects REST to check. Done: writer line reworded everywhere; issues/projects-rest-check.md.
 - 2026-12-22T14:06Z in: cl-3.maestro: #51 SEND-C5 identity problem (not ready, no solution); label security. Done.
 - 2026-12-22T14:11Z in: cl-3.maestro: #51 direction (signed changes, cl-1 trial); #52-#54 new; kind:workflow and kind:product labels. Done.
+- 2026-12-22T14:12Z in: cl-3.maestro: live descriptions of kind:product, kind:workflow, security; copied.
