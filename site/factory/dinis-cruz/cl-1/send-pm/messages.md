@@ -25,3 +25,5 @@ Newest last. Times UTC.
 - 2026-12-22T10:32Z out, to cl-1.send.conductor@dinis: live link and commit e68e963.
 - 2026-12-22T15:01Z in, from cl-1.send.conductor@dinis: newsroom to strategy and issues work (Dinis ~14:58Z, relayed); curator role in Issues__Send rules/roles.json (b0fb119).
 - 2026-12-22T15:01Z out, to cl-1.send.conductor@dinis: started reading; issue writes wait on Dinis's confirmation in my session.
+- 2026-12-22T15:10Z in, from cl-1.send.conductor@dinis: Dinis 15:01 to 15:07Z: four modes (#62, #63 to #81), pay after the value (#82, #83 to #88), small tasks in the shape of #68; #14 and #20 done.
+- 2026-12-22T15:10Z out, to cl-1.send.conductor@dinis: strategy draft revised, three points updated.
