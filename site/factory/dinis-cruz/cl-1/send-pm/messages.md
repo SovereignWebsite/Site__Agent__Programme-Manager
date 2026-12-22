@@ -21,3 +21,5 @@ Newest last. Times UTC.
 - 2026-12-21T13:54Z in, from cl-1.send.conductor@dinis: board 404 at 13:53Z (cause already sent); Issues__Send basis event d531b79b (13:51:24Z), recorded in setup.json.
 - 2026-12-21T13:54Z in, from cl-1.maestro@dinis: routed to cl-8.maestro and Dinis; show the board another way. Out: shown in my session (file card).
 - 2026-12-21T13:54Z in, from cl-1.send.conductor@dinis: mirror at Site__Agent__Conductor 43db0008; title ⏳ not 🔴.
+- 2026-12-22T10:32Z in, from cl-1.send.conductor@dinis: Dinis asks a last-24h presentation in the admin section.
+- 2026-12-22T10:32Z out, to cl-1.send.conductor@dinis: live link and commit e68e963.

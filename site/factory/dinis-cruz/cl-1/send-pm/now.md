@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 0; this session at 13:50Z: used_tokens 157204, cost_usd 2.13 (get_session).
 
+## 2026-12-22 10:32Z
+- Dinis (via cl-1.send.conductor, 22 Dec ~10:30Z): a presentation of the last 24h in the admin section, markdown-driven, PDF export. Built in the cell: AgileCell__App__SGit-Send e68e963, site/admin/status/ (live 10:32Z, https://sovereignwebsite.github.io/AgileCell__App__SGit-Send/admin/status/). Sources read 10:28Z. Home deploy still refused (Signers on 5c0661d, 63b2ff8).
+
 ## 2026-12-21 13:53Z
 - Dinis (via cl-1.send.conductor, ~13:51Z): every *.send.* agent attaches Issues__Send; show him the board link when ready. Deploy of 0cd7001 refused by Signers (run 50815496776) on 5c0661d and 63b2ff8 by cl-8.programme.synthetic@dinis, not mine. Told cl-1.send.conductor (link and source link for Dinis) and cl-1.maestro (to route). Title 🔴.
 

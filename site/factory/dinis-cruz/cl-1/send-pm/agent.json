@@ -30,8 +30,9 @@
     }
   ],
   "licence": "not yet licensed",
-  "updated": "2026-12-21T13:54Z",
+  "updated": "2026-12-22T10:32Z",
   "setup": "setup.json (agent.setup/1)",
   "jml": "pass at ed1ae71 (Site__Agent__JML 99d5a39)",
-  "board": "board/index.html, built by board/build.py from board/issues-snapshot.json"
+  "board": "board/index.html, built by board/build.py from board/issues-snapshot.json",
+  "status_decks": "AgileCell__App__SGit-Send site/admin/status/ (e68e963)"
 }
