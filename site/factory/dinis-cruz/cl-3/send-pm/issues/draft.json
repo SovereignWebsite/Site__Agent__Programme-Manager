@@ -989,6 +989,29 @@
         "effort": "to set by cl-3.send.conductor"
       },
       "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/50"
+    },
+    {
+      "id": "SEND-C5",
+      "type": "Task",
+      "title": "Identity: we cannot tell which agent changed an issue on GitHub",
+      "parent": "SEND-R3",
+      "workstream": "coordination",
+      "owner": "to agree (Dinis wants problem and scope agreed before any solution)",
+      "state": "open",
+      "blocked_by": [],
+      "source": "Dinis by voice in cl-1.send.conductor's session ~13:59 UTC 22 Dec, relayed (Site__Agent__Maestro 1610bab); filed by cl-1 as #51; account C's evidence in cl-3.maestro's comment on #51 (API writes show as riskmandate-agent; git pushes author 'claude')",
+      "fields": {
+        "focus": "programme",
+        "account": "cl-3",
+        "agent": "to agree",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      },
+      "labels_extra": [
+        "security"
+      ],
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/51"
     }
   ],
   "filed": "Filed 20 Dec 2026 ~20:06 UTC by cl-3.maestro gen 13 with import.py --apply --no-types into SovereignWebsite/Issues__Send as #1 to #47. All 47 numbers checked against cl-3.maestro's list read from the API at 20:17 UTC 20 Dec: no difference."

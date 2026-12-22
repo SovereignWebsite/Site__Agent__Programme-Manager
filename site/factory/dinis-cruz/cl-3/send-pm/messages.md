@@ -27,3 +27,4 @@
 - 2026-12-22T10:38Z in: cl-3.send.conductor: T-063 plan section 5 (55e9454): form headings "What this means", "Context", "Picture (optional)"; rewrites as files. Done.
 - 2026-12-22T12:01Z in: cl-3.maestro: #11 rewritten live by cl-1; #50 SEND-C4 new; writer line rule. Done: #11 dropped (comment draft only), #50 in draft.json, first line on every body.
 - 2026-12-22T12:02Z in: cl-3.maestro: identity varies by account (DinisCruz or riskmandate-agent); Projects REST to check. Done: writer line reworded everywhere; issues/projects-rest-check.md.
+- 2026-12-22T14:06Z in: cl-3.maestro: #51 SEND-C5 identity problem (not ready, no solution); label security. Done.

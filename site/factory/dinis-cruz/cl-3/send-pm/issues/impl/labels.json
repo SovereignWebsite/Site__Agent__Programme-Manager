@@ -203,5 +203,10 @@
     "name": "attempt:3",
     "color": "e4e669",
     "description": "Parallel attempt 3: one sub-issue per attempt, QA keeps the best (plan draft 6, section 4a)"
+  },
+  {
+    "name": "security",
+    "color": "b60205",
+    "description": "A security problem or risk (separate from area:security, the Send feature area)"
   }
 ]
