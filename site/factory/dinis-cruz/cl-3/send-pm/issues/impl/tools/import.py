@@ -50,7 +50,7 @@ def plan(draft_file="draft.json"):
         if unknown: sys.exit(f"{i['id']}: labels not in labels.json: {sorted(unknown)}")
         body = "\n".join([
             f"Draft id: {i['id']} (from cl-3.send.pm's {draft_file}).", "",
-            *([f"### In one line", i["one_line"], ""] if i.get("one_line") else []),
+            *([f"### What this means", i["one_line"], ""] if i.get("one_line") else []),
             *([f"### Context", i["context"], ""] if i.get("context") else []),
             *([f"### Picture", "```text", i["picture"], "```", ""] if i.get("picture") else []),
             "### Source", i.get("source") or "to add at triage", "",

@@ -4,7 +4,7 @@ Batch 5 (T-063), by cl-3.send.pm@dinis gen 1, 22 Dec 2026: bodies for the rest o
 
 ## #2 SEND-P
 
-### In one line
+### What this means
 Make send.sgit.ai do at least everything SG/Send (send.sgraph.ai) does today.
 
 ### Context
@@ -41,7 +41,7 @@ parity.md; plan section 2
 
 ## #3 SEND-K
 
-### In one line
+### What this means
 Let people and agents share with public keys (PKI) directly in Send, mostly without changing the back end.
 
 ### Context
@@ -77,7 +77,7 @@ feature-map.md section 1
 
 ## #4 SEND-W
 
-### In one line
+### What this means
 Redesign the Send website so it looks good and explains itself, with several themes.
 
 ### Context
@@ -107,7 +107,7 @@ plan section 5
 
 ## #5 SEND-Q
 
-### In one line
+### What this means
 Check both Send sites as real users would, and compare them side by side.
 
 ### Context
@@ -144,7 +144,7 @@ plan section 12
 
 ## #6 SEND-M
 
-### In one line
+### What this means
 Research the market: who else does this, how they position it, and where Send differs.
 
 ### Context
@@ -174,7 +174,7 @@ plan section 6
 
 ## #7 SEND-D
 
-### In one line
+### What this means
 Documentation and video: explain how Send works, its flows and its use cases.
 
 ### Context
@@ -204,7 +204,7 @@ plan section 4
 
 ## #8 SEND-A
 
-### In one line
+### What this means
 A public admin section: the work, the issues and the feature map, visible to anyone.
 
 ### Context
@@ -234,7 +234,7 @@ plan section 7
 
 ## #9 SEND-B
 
-### In one line
+### What this means
 Map Send's back end (keys, logging, token provisioning, billing) before anyone changes it.
 
 ### Context
@@ -264,7 +264,7 @@ plan sections 8 and 11
 
 ## #18 SEND-P08
 
-### In one line
+### What this means
 Let send.sgit.ai send large files (gigabytes), as SG/Send already does.
 
 ### Context
@@ -304,7 +304,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #19 SEND-P10
 
-### In one line
+### What this means
 Let send.sgit.ai share a text or secret once, with an expiry, as a one-time link.
 
 ### Context
@@ -338,7 +338,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #20 SEND-P18
 
-### In one line
+### What this means
 Let a buyer get an access token without a person in the loop.
 
 ### Context
@@ -378,7 +378,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #21 SEND-P09
 
-### In one line
+### What this means
 Let send.sgit.ai send a whole folder, as SG/Send does.
 
 ### Context
@@ -412,7 +412,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #22 SEND-P11
 
-### In one line
+### What this means
 Let the person receiving a file preview it (image, text, gallery) in the page.
 
 ### Context
@@ -446,7 +446,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #23 SEND-P35
 
-### In one line
+### What this means
 Make sure the browser loads exactly the reviewed encryption code on send.sgit.ai (Subresource Integrity).
 
 ### Context
@@ -480,7 +480,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #24 SEND-P20
 
-### In one line
+### What this means
 Offer send.sgit.ai in more languages than English.
 
 ### Context
@@ -514,7 +514,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #25 SEND-P13
 
-### In one line
+### What this means
 Small parity items: an email-the-link button, showing how many uses a token has left, an early-access sign-up.
 
 ### Context
@@ -548,7 +548,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #26 SEND-P29
 
-### In one line
+### What this means
 Say on send.sgit.ai what an agent can do with MCP and the sgit command line today, and what it cannot.
 
 ### Context
@@ -581,7 +581,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #27 SEND-K01
 
-### In one line
+### What this means
 Share a file or secret sealed to the recipient's public key, so no link key crosses a chat.
 
 ### Context
@@ -614,7 +614,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #28 SEND-K02
 
-### In one line
+### What this means
 Sign what you send, so the recipient's page shows who sent it (a verified fingerprint).
 
 ### Context
@@ -647,7 +647,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #29 SEND-K03
 
-### In one line
+### What this means
 Make and keep a key pair in the browser on send.sgit.ai, compatible with sgit.
 
 ### Context
@@ -680,7 +680,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #30 SEND-K04
 
-### In one line
+### What this means
 Lock the keyring in the browser with a passkey; today it is plain text.
 
 ### Context
@@ -712,7 +712,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #31 SEND-K05
 
-### In one line
+### What this means
 Find someone's public key by its fingerprint: from pki.sgit.ai, or the agents' key list.
 
 ### Context
@@ -744,7 +744,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #32 SEND-K06
 
-### In one line
+### What this means
 A tested recipe for agents: publish a key, receive sealed drops, open them.
 
 ### Context
@@ -776,7 +776,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #33 SEND-K08
 
-### In one line
+### What this means
 Replace plain access tokens with keys sealed to each person, and signed requests.
 
 ### Context
@@ -809,7 +809,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #34 SEND-Q1
 
-### In one line
+### What this means
 Find out in a browser whether SG/Send's Secret option is live today.
 
 ### Context
@@ -841,7 +841,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #35 SEND-Q2
 
-### In one line
+### What this means
 Check that a link made on send.sgraph.ai opens on send.sgit.ai.
 
 ### Context
@@ -873,7 +873,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #36 SEND-Q3
 
-### In one line
+### What this means
 Walk both Send sites end to end, as a user, and record what works and what breaks.
 
 ### Context
@@ -904,7 +904,7 @@ plan section 12
 
 ## #37 SEND-Q4
 
-### In one line
+### What this means
 A side-by-side comparison of the two sites for the website, checked by the first pass.
 
 ### Context
@@ -934,7 +934,7 @@ plan section 12
 
 ## #38 SEND-W1
 
-### In one line
+### What this means
 Find which site's themes Dinis means, and reuse its theme switcher.
 
 ### Context
@@ -966,7 +966,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #39 SEND-W2
 
-### In one line
+### What this means
 Prototype new designs for Send on the cell's site.
 
 ### Context
@@ -998,7 +998,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #40 SEND-M1
 
-### In one line
+### What this means
 Build a sourced list of competitors: positioning, and prices as their pages state them, dated.
 
 ### Context
@@ -1030,7 +1030,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #41 SEND-A1
 
-### In one line
+### What this means
 Build the public admin section: the issues, the board and the feature map.
 
 ### Context
@@ -1062,7 +1062,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #42 SEND-B1
 
-### In one line
+### What this means
 Map where Send's logs and metrics go today, and how the append lane plus cache could carry them.
 
 ### Context
@@ -1094,7 +1094,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #43 SEND-B2
 
-### In one line
+### What this means
 Map how a purchase becomes an access token today, and what is counted for billing.
 
 ### Context
@@ -1127,7 +1127,7 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #44 SEND-D1
 
-### In one line
+### What this means
 One video brief per Send flow, made through account C's video studio.
 
 ### Context
@@ -1157,7 +1157,7 @@ plan section 4
 
 ## #45 SEND-C1
 
-### In one line
+### What this means
 Test: an agent files, updates and closes an issue here from its own session.
 
 ### Context
@@ -1187,7 +1187,7 @@ article test 3
 
 ## #46 SEND-C2
 
-### In one line
+### What this means
 A workflow that adds every new issue to the hub project and fills its fields from labels.
 
 ### Context
@@ -1217,7 +1217,7 @@ article test 4
 
 ## #47 SEND-C3
 
-### In one line
+### What this means
 A nightly copy of every issue to files (the Issues-FS twin), with a completeness check.
 
 ### Context
@@ -1247,7 +1247,7 @@ article test 6
 
 ## #48 SEND-Q5
 
-### In one line
+### What this means
 Debrief the synthetic users' runs: what works, the use cases, how it fits together.
 
 ### Context
@@ -1278,7 +1278,7 @@ Dinis 19 Dec 13:09:53Z (e4d5da36) and 13:15:15Z (4c3d609c), Site__Agent__Conduct
 
 ## #49 SEND-Q6
 
-### In one line
+### What this means
 Write the synthetic users model: personas, their briefs, and runs that replay the site.
 
 ### Context

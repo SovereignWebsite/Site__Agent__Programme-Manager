@@ -11,7 +11,7 @@ body:
 - type: input
   id: one_line
   attributes:
-    label: In one line
+    label: What this means
     description: What this is, in plain words, for someone who has read nothing else.
   validations:
     required: true
@@ -25,7 +25,7 @@ body:
 - type: textarea
   id: picture
   attributes:
-    label: Picture
+    label: Picture (optional)
     description: 'An ASCII diagram or a link to an infographic, where it helps: the flow, before and after, or the options side by side.'
     render: text
   validations:

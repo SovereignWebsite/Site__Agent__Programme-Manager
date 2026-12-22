@@ -1,10 +1,10 @@
 # Batch 4: issue bodies written to be read alone (draft)
 
-Batch 4 (T-063), by cl-3.send.pm@dinis gen 1, 22 Dec 2026: new bodies for #1, #10 to #17, written to be read alone (Dinis on #11 ~10:30 UTC 22 Dec, relayed by cl-1.maestro, Site__Agent__Maestro 7b06b17: "what does this mean? what it is all above, what is the context ... let's use inforgraphics and ascii art"). Shape: in one line, context, picture, what is asked, options, done when, links, source, fields, never public. Prepared only: written to Issues__Send once my attach is approved and I am licensed, or on Dinis's word (PATCH repos/SovereignWebsite/Issues__Send/issues/<n> with {"body": ...}). The rest of the tree follows in batch 5.
+Batch 4 (T-063), by cl-3.send.pm@dinis gen 1, 22 Dec 2026: new bodies for #1, #10 to #17, written to be read alone (Dinis on #11 ~10:30 UTC 22 Dec, relayed by cl-1.maestro, Site__Agent__Maestro 7b06b17: "what does this mean? what it is all above, what is the context ... let's use inforgraphics and ascii art"). Shape: what this means, context, picture, what is asked, options, done when, links, source, fields, never public. Prepared only: written to Issues__Send once my attach is approved and I am licensed, or on Dinis's word (PATCH repos/SovereignWebsite/Issues__Send/issues/<n> with {"body": ...}). The rest of the tree follows in batch 5.
 
 ## #11 SEND-R1
 
-### In one line
+### What this means
 Dinis chooses how agents may change the live site send.sgit.ai: push, a fork, or pull requests.
 
 ### Context
@@ -58,7 +58,7 @@ cl-3.send.pm board D-01; cl-3.send.conductor plan section 5; SGit-AI__Website__S
 
 ## #12 SEND-R2
 
-### In one line
+### What this means
 Dinis confirms what 'parity' means for Send, and which build has the multi-gigabyte uploads he spoke of.
 
 ### Context
@@ -102,7 +102,7 @@ cl-3.send.pm board D-02, parity P-08; cl-3.send.conductor plan section 2; Dinis'
 
 ## #13 SEND-R3
 
-### In one line
+### What this means
 Dinis confirms that GitHub Issues (this repository) is where Send's work issues live.
 
 ### Context
@@ -142,7 +142,7 @@ cl-3.send.pm board D-03; T-060 plan (Site__Agent__Conductor site/factory/dinis-c
 
 ## #14 SEND-R4
 
-### In one line
+### What this means
 Dinis says whether Send sells anything beyond the one pack on sale today, and at what price.
 
 ### Context
@@ -182,7 +182,7 @@ cl-3.send.pm board D-04, parity P-18; Site__Delivery__F-0015__SG-Send result/buy
 
 ## #15 SEND-R5
 
-### In one line
+### What this means
 Dinis confirms, by name, the lanes of cl-3.send.conductor and cl-3.send.pm, so their licences can be issued.
 
 ### Context
@@ -221,7 +221,7 @@ Licence round, Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/.
 
 ## #16 SEND-R6
 
-### In one line
+### What this means
 Dinis says whether vaults holding customer or token data are exempt from his rule that every vault is public.
 
 ### Context
@@ -259,7 +259,7 @@ cl-3.send.conductor plan section 11; licence condition S4.
 
 ## #17 SEND-R7
 
-### In one line
+### What this means
 Dinis answers the open questions in the proposal for handing out access keys sealed to each person's public key.
 
 ### Context
@@ -299,7 +299,7 @@ cl-8.send.conductor research section 6 (Site__Agent__Conductor site/factory/dini
 
 ## #10 SEND-R
 
-### In one line
+### What this means
 Everything the Send work is waiting for Dinis to decide, in one place.
 
 ### Context
@@ -342,7 +342,7 @@ cl-3.send.pm board (D-items); cl-3.send.conductor plan section 10.
 
 ## #1 SEND-0
 
-### In one line
+### What this means
 Take Send (send.sgit.ai) to market: account C's main focus since 19 Dec 2026.
 
 ### Context

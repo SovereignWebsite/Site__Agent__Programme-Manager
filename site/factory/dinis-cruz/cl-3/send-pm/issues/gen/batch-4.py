@@ -2,7 +2,7 @@ import json,sys
 out=sys.argv[1]
 NP="### Never public\n- [x] No secret, no private person's details and no unfixed weakness detail is in this issue; any such item is sealed in a vault and linked."
 def body(one,ctx,pic,ask,opts,done,links,src,fields):
-    parts=[f"### In one line\n{one}",f"### Context\n{ctx}"]
+    parts=[f"### What this means\n{one}",f"### Context\n{ctx}"]
     if pic: parts.append(f"### Picture\n```text\n{pic}\n```")
     parts.append(f"### What is asked\n{ask}")
     if opts: parts.append(f"### Options\n{opts}")
@@ -135,6 +135,6 @@ B.append({"issue":1,"id":"SEND-0","body":body(
 "Closed when Dinis says Send is in market.",
 "- Sub-issues: #2 to #10, and each account's wake-log issue.",
 "Dinis's brief of 19 Dec 11:44:17 UTC (Site__Agent__Maestro account-c/briefs/2026-12-19__send-take-to-market.md); cl-3.send.conductor plan.md.",F("cl-3.send.conductor@dinis","programme","programme").replace("account: Dinis","account: cl-3"))})
-d={"about":"Batch 4 (T-063), by cl-3.send.pm@dinis gen 1, 22 Dec 2026: new bodies for #1, #10 to #17, written to be read alone (Dinis on #11 ~10:30 UTC 22 Dec, relayed by cl-1.maestro, Site__Agent__Maestro 7b06b17: \"what does this mean? what it is all above, what is the context ... let's use inforgraphics and ascii art\"). Shape: in one line, context, picture, what is asked, options, done when, links, source, fields, never public. Prepared only: written to Issues__Send once my attach is approved and I am licensed, or on Dinis's word (PATCH repos/SovereignWebsite/Issues__Send/issues/<n> with {\"body\": ...}). The rest of the tree follows in batch 5.","bodies":B}
+d={"about":"Batch 4 (T-063), by cl-3.send.pm@dinis gen 1, 22 Dec 2026: new bodies for #1, #10 to #17, written to be read alone (Dinis on #11 ~10:30 UTC 22 Dec, relayed by cl-1.maestro, Site__Agent__Maestro 7b06b17: \"what does this mean? what it is all above, what is the context ... let's use inforgraphics and ascii art\"). Shape: what this means, context, picture, what is asked, options, done when, links, source, fields, never public. Prepared only: written to Issues__Send once my attach is approved and I am licensed, or on Dinis's word (PATCH repos/SovereignWebsite/Issues__Send/issues/<n> with {\"body\": ...}). The rest of the tree follows in batch 5.","bodies":B}
 json.dump(d,open(out,"w"),indent=2,ensure_ascii=False)
 print(len(B))
