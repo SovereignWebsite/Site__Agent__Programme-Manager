@@ -1002,7 +1002,7 @@
       "parent": "SEND-R3",
       "workstream": "coordination",
       "owner": "infra (factory.c)",
-      "state": "open",
+      "state": "held until #55 (SEND-C9) is settled (Dinis by voice in cl-1.send.conductor's session ~14:13 to 14:17 UTC 22 Dec, relayed (Site__Agent__Maestro 701dd51))",
       "blocked_by": [
         "SEND-R3"
       ],
@@ -1135,6 +1135,50 @@
       ],
       "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/54",
       "kind": "kind:workflow"
+    },
+    {
+      "id": "SEND-C9",
+      "type": "Task",
+      "title": "Every issue gets a folder with its number (text, data, pictures): the folder is the source of truth, the GitHub issue is where people comment, propose and vote",
+      "parent": "SEND-R3",
+      "workstream": "coordination",
+      "owner": "to decide (cl-1 proposed cl-3.send.pm as the scheduled reader; nobody starts it until Dinis decides)",
+      "state": "open, not agreed",
+      "blocked_by": [],
+      "source": "Dinis by voice in cl-1.send.conductor's session ~14:13 to 14:17 UTC 22 Dec, relayed (Site__Agent__Maestro 701dd51)",
+      "note": "Trial live: issues/52/ in Issues__Send (46bf1c1). Holds #47.",
+      "fields": {
+        "focus": "programme",
+        "account": "to agree",
+        "agent": "to decide (cl-1 proposed cl-3.send.pm as the scheduled reader; nobody starts it until Dinis decides)",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      },
+      "kind": "kind:workflow",
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/55"
+    },
+    {
+      "id": "SEND-C10",
+      "type": "Task",
+      "title": "Protocol for issues answered but not fixable: answer first, label known-limit, close",
+      "parent": "SEND-R3",
+      "workstream": "coordination",
+      "owner": "to agree",
+      "state": "open, not agreed",
+      "blocked_by": [],
+      "source": "Dinis by voice in cl-1.send.conductor's session ~14:13 to 14:17 UTC 22 Dec, relayed (Site__Agent__Maestro 701dd51)",
+      "note": "Draft, not agreed; #52 closed that way as the example.",
+      "fields": {
+        "focus": "programme",
+        "account": "to agree",
+        "agent": "to agree",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      },
+      "kind": "kind:workflow",
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/56"
     }
   ],
   "filed": "Filed 20 Dec 2026 ~20:06 UTC by cl-3.maestro gen 13 with import.py --apply --no-types into SovereignWebsite/Issues__Send as #1 to #47. All 47 numbers checked against cl-3.maestro's list read from the API at 20:17 UTC 20 Dec: no difference."

@@ -218,5 +218,11 @@
     "name": "kind:product",
     "color": "0e8a16",
     "description": "About Send itself: the product, its site, documentation, quality or market."
+  },
+  {
+    "name": "known-limit",
+    "color": "cfd3d7",
+    "description": "",
+    "note": "description to copy from the live label (not in setup/labels.json at eac4540; asked of cl-3.maestro)"
   }
 ]
