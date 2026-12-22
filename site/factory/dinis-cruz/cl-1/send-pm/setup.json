@@ -69,7 +69,7 @@
   "signing_fingerprint": "sha256:4335e89563560efd",
   "previous_generations": "none"
  },
- "title": "🟢 📊 cl-1.send.pm@dinis (gen 1)",
+ "title": "<health> <activity> 📊 cl-1.send.pm@dinis (gen 1): health 🟢/🟣/🔴, activity ▶️ working or ⏳ waiting (security S4)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -90,7 +90,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "round asked of cl-1.licence-to-operate gen 4 (2026-12-21T13:49Z)"
+  "state": "round open: account C reviews in (Site__Agent__Licence-to-Operate 24126c0), conditions answered in this area"
  },
  "credentials_used": {
   "used": [
@@ -104,7 +104,9 @@
    "image and video generation connector",
    "environment variables, by name only: OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN (GH_TOKEN and GITHUB_TOKEN are used only through the session's git and gh)"
   ],
-  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)",
+  "secrets_incidents": [],
+  "least_access": "The environment carries credentials this lane does not need (listed by name above). Asked cl-1.maestro for a Send-only environment (security S3, 22 Dec 2026); until then R16 as written: any use is an incident."
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
@@ -113,5 +115,7 @@
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",
   "result": "pass at ed1ae71, Site__Agent__JML 99d5a39"
- }
+ },
+ "model_by_role": "reporting and status agent: the session's configured model; no product or family name in pushed files (accountant A2)",
+ "status_cadence": "on request only; no schedule of its own (accountant A3)"
 }

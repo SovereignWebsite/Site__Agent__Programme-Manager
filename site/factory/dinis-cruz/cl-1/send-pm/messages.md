@@ -27,3 +27,7 @@ Newest last. Times UTC.
 - 2026-12-22T15:01Z out, to cl-1.send.conductor@dinis: started reading; issue writes wait on Dinis's confirmation in my session.
 - 2026-12-22T15:10Z in, from cl-1.send.conductor@dinis: Dinis 15:01 to 15:07Z: four modes (#62, #63 to #81), pay after the value (#82, #83 to #88), small tasks in the shape of #68; #14 and #20 done.
 - 2026-12-22T15:10Z out, to cl-1.send.conductor@dinis: strategy draft revised, three points updated.
+- 2026-12-22T18:54Z in, from cl-1.licence-to-operate@dinis: account C reviews, conditions PMA2, PMA3, S1 to S4, A1 to A3.
+- 2026-12-22T18:54Z in, from cl-1.send.conductor@dinis: For Dinis links on the cell's admin page; done e154137.
+- 2026-12-22T18:54Z out, to cl-1.maestro@dinis: least access (S3).
+- 2026-12-22T18:54Z out, to cl-1.licence-to-operate@dinis: conditions answered, re-check asked.
