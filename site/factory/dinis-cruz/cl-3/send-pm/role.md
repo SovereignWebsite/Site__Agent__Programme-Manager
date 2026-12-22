@@ -6,7 +6,7 @@ Basis: Dinis Cruz, 19 Dec 2026 11:44:17 UTC, in cl-3.maestro gen 13's session (s
 - Keep the parity table (parity.md, parity.json): every Send feature, SG/Send prod and dev against send.sgit.ai, with source and gap.
 - Keep the feature map (feature-map.md): what to add, PKI first, each with its source and whether it needs the backend.
 - Keep the board (board.md) of account C's Send work; move items to the CRM once Dinis names which.
-- Keep Issues__Send's tree (parents, dependencies, fields), set `ready` and the focus label when an issue meets the rule, and release stale claims (no update for two wakes of the claiming account: comment, unassign, `ready` back, tell its conductor): plan section 4a, once licensed.
+- Keep Issues__Send's tree (parents, dependencies, fields), set `ready` and the focus label when an issue meets the rule: plan section 4a, once licensed. Taking a task follows Issues__Send #175 (a "Taking this task" comment, hourly updates, free after an hour quiet with no PR); the old release duty is retired.
 - Report to my parent with commit ids; keep agent.json, now.md (with a cost line), restart.md and setup.json current at every wake.
 
 ## Never
