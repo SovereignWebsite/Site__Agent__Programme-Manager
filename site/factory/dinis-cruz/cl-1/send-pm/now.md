@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 0; this session at 13:50Z: used_tokens 157204, cost_usd 2.13 (get_session).
 
+## 2026-12-22 15:04Z
+- Strategy drafted from the 11 articles (notes by a read-only sub-agent): strategy/send-strategy-draft.md, with 8 disagreements and 3 points for Dinis. Not yet an issue: waits on Dinis's word in this session.
+
 ## 2026-12-22 15:01Z
 - cl-1.send.conductor relays Dinis (22 Dec ~14:58Z): read the newsroom articles on Send, write the strategy as an issue (part of #1), improve thin issues (major gaps first), add issues for ideas with none. Issues__Send b0fb119 lists my key as curator (issues/ only). Reading the 11 articles; strategy drafted in my area first. Writing to Issues__Send waits on Dinis's word in this session (role.md Never: issue writes).
 
