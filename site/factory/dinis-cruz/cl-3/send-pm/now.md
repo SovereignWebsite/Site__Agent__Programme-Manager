@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-22T16:54Z
+- R1: Dinis in this session, 16:53:42Z 22 Dec (event 6b8fbcc1-e732-442b-8b25-bb9e307deaf1): "confirm, your lane is Send project management". Recorded in setup.json basis.r1; sent to cl-3.maestro, cl-3.licence-to-operate, cl-3.abp, my parent. Licence not issued yet (J2: after my parent's). He asked me to look at Issues__Send for tasks that can be picked up here.
+
 ## 2026-12-22T14:58Z
 - Dinis "Yeah, confirm." for my lane, relayed from cl-1.send.conductor's session (14:53:57Z 22 Dec, Site__Agent__Maestro bb8f5fe): not yet R1 (not in my session or cl-3.maestro's); cl-3.maestro has put it to Dinis. Key path sent for Issues__Send folder maintainers. Batches 4 and 5 cover #1 to #49; #50 onward to draft once their bodies reach me.
 

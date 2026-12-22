@@ -29,7 +29,8 @@
     }
   ],
   "licence": "not yet licensed; joins account C's round",
-  "updated": "2026-12-19T11:59Z",
+  "updated": "2026-12-22T16:54Z",
   "setup": "setup.json (agent.setup/1)",
-  "jml": "reviews: JML conditions J1, J2 (Site__Agent__JML dd0c942); security S1 to S5 and accountant A1, A2 (Site__Agent__Maestro 2135f04); ABP SPM1 (5213f6b); answered in this area"
+  "jml": "reviews: JML conditions J1, J2 (Site__Agent__JML dd0c942); security S1 to S5 and accountant A1, A2 (Site__Agent__Maestro 2135f04); ABP SPM1 (5213f6b); answered in this area",
+  "r1": "Dinis in this session 2026-12-22T16:53:42Z, event 6b8fbcc1: \"confirm, your lane is Send project management\""
 }

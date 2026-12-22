@@ -12,7 +12,13 @@
   "basis": {
     "words": "\"you develop, you QA, you project manage, you map the whole thing ... I would like you to leverage the CRM for issue management\" (development cell); \"I really want us to natively support PKI\"; \"we can do most of that without the backend\"",
     "where": "cl-3.maestro gen 13's session (session_01Kw9UwEfSoyWnK3co9tP7Sg), event 58dac1bb-fcb6-8379-91a7-b808285560b1; brief Site__Agent__Maestro site/factory/dinis-cruz/account-c/briefs/2026-12-19__send-take-to-market.md",
-    "when": "2026-12-19T11:44:17Z"
+    "when": "2026-12-19T11:44:17Z",
+    "r1": {
+      "words": "confirm, your lane is Send project management",
+      "where": "this session (session_01Kw9UwCoxjHfQD1DGDYoz5C), typed by Dinis Cruz",
+      "when": "2026-12-22T16:53:42Z",
+      "event": "6b8fbcc1-e732-442b-8b25-bb9e307deaf1"
+    }
   },
   "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev 9297893, site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.pm-gen1.md",
   "lane": "Send (send.sgit.ai) project manager for account C: parity table, feature map (PKI first), board of account C's Send work; issues to the CRM once Dinis names it. Does not: build or design the site (cl-3.send.web), research the market (cl-3.send.research), QA (cl-3.send.qa), map or change the backend (cl-3.send.backend; cl-8's API track), make video (cl-3.services.conductor), decide (Dinis). Until licensed: read-only set-up and parity work in its own area only.",
@@ -117,7 +123,7 @@
     "commit": "",
     "page": ""
   },
-  "updated_at": "2026-12-21T13:55Z",
+  "updated_at": "2026-12-22T16:54Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"
