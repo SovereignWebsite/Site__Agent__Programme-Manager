@@ -222,7 +222,6 @@
   {
     "name": "known-limit",
     "color": "cfd3d7",
-    "description": "",
-    "note": "description to copy from the live label (not in setup/labels.json at eac4540; asked of cl-3.maestro)"
+    "description": "Answered: a limit we cannot fix ourselves. Closed, with what we do instead and what would reopen it."
   }
 ]

@@ -31,3 +31,4 @@
 - 2026-12-22T14:11Z in: cl-3.maestro: #51 direction (signed changes, cl-1 trial); #52-#54 new; kind:workflow and kind:product labels. Done.
 - 2026-12-22T14:12Z in: cl-3.maestro: live descriptions of kind:product, kind:workflow, security; copied.
 - 2026-12-22T14:22Z in: cl-3.maestro: hold #47; #55 SEND-C9 folder per issue (me proposed as scheduled reader, not decided); #56 SEND-C10; known-limit label. Done; known-limit description to copy.
+- 2026-12-22T14:22Z in: cl-3.maestro: live known-limit description; copied.
