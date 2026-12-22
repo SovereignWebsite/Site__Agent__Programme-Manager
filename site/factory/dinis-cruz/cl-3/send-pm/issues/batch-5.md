@@ -4,6 +4,8 @@ Batch 5 (T-063), by cl-3.send.pm@dinis gen 1, 22 Dec 2026: bodies for the rest o
 
 ## #2 SEND-P
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Make send.sgit.ai do at least everything SG/Send (send.sgraph.ai) does today.
 
@@ -41,6 +43,8 @@ parity.md; plan section 2
 
 ## #3 SEND-K
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Let people and agents share with public keys (PKI) directly in Send, mostly without changing the back end.
 
@@ -77,6 +81,8 @@ feature-map.md section 1
 
 ## #4 SEND-W
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Redesign the Send website so it looks good and explains itself, with several themes.
 
@@ -106,6 +112,8 @@ plan section 5
 ---
 
 ## #5 SEND-Q
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Check both Send sites as real users would, and compare them side by side.
@@ -144,6 +152,8 @@ plan section 12
 
 ## #6 SEND-M
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Research the market: who else does this, how they position it, and where Send differs.
 
@@ -173,6 +183,8 @@ plan section 6
 ---
 
 ## #7 SEND-D
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Documentation and video: explain how Send works, its flows and its use cases.
@@ -204,6 +216,8 @@ plan section 4
 
 ## #8 SEND-A
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 A public admin section: the work, the issues and the feature map, visible to anyone.
 
@@ -234,6 +248,8 @@ plan section 7
 
 ## #9 SEND-B
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Map Send's back end (keys, logging, token provisioning, billing) before anyone changes it.
 
@@ -263,6 +279,8 @@ plan sections 8 and 11
 ---
 
 ## #18 SEND-P08
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Let send.sgit.ai send large files (gigabytes), as SG/Send already does.
@@ -304,6 +322,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #19 SEND-P10
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Let send.sgit.ai share a text or secret once, with an expiry, as a one-time link.
 
@@ -337,6 +357,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #20 SEND-P18
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Let a buyer get an access token without a person in the loop.
@@ -378,6 +400,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #21 SEND-P09
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Let send.sgit.ai send a whole folder, as SG/Send does.
 
@@ -411,6 +435,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #22 SEND-P11
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Let the person receiving a file preview it (image, text, gallery) in the page.
@@ -446,6 +472,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #23 SEND-P35
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Make sure the browser loads exactly the reviewed encryption code on send.sgit.ai (Subresource Integrity).
 
@@ -479,6 +507,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #24 SEND-P20
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Offer send.sgit.ai in more languages than English.
@@ -514,6 +544,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #25 SEND-P13
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Small parity items: an email-the-link button, showing how many uses a token has left, an early-access sign-up.
 
@@ -548,6 +580,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #26 SEND-P29
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Say on send.sgit.ai what an agent can do with MCP and the sgit command line today, and what it cannot.
 
@@ -580,6 +614,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #27 SEND-K01
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Share a file or secret sealed to the recipient's public key, so no link key crosses a chat.
@@ -614,6 +650,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #28 SEND-K02
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Sign what you send, so the recipient's page shows who sent it (a verified fingerprint).
 
@@ -646,6 +684,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #29 SEND-K03
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Make and keep a key pair in the browser on send.sgit.ai, compatible with sgit.
@@ -680,6 +720,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #30 SEND-K04
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Lock the keyring in the browser with a passkey; today it is plain text.
 
@@ -711,6 +753,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #31 SEND-K05
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Find someone's public key by its fingerprint: from pki.sgit.ai, or the agents' key list.
@@ -744,6 +788,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #32 SEND-K06
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 A tested recipe for agents: publish a key, receive sealed drops, open them.
 
@@ -775,6 +821,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #33 SEND-K08
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Replace plain access tokens with keys sealed to each person, and signed requests.
@@ -809,6 +857,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #34 SEND-Q1
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Find out in a browser whether SG/Send's Secret option is live today.
 
@@ -840,6 +890,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #35 SEND-Q2
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Check that a link made on send.sgraph.ai opens on send.sgit.ai.
@@ -873,6 +925,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #36 SEND-Q3
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Walk both Send sites end to end, as a user, and record what works and what breaks.
 
@@ -904,6 +958,8 @@ plan section 12
 
 ## #37 SEND-Q4
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 A side-by-side comparison of the two sites for the website, checked by the first pass.
 
@@ -933,6 +989,8 @@ plan section 12
 ---
 
 ## #38 SEND-W1
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Find which site's themes Dinis means, and reuse its theme switcher.
@@ -966,6 +1024,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #39 SEND-W2
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Prototype new designs for Send on the cell's site.
 
@@ -997,6 +1057,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #40 SEND-M1
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Build a sourced list of competitors: positioning, and prices as their pages state them, dated.
@@ -1030,6 +1092,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #41 SEND-A1
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Build the public admin section: the issues, the board and the feature map.
 
@@ -1062,6 +1126,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #42 SEND-B1
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Map where Send's logs and metrics go today, and how the append lane plus cache could carry them.
 
@@ -1093,6 +1159,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 ---
 
 ## #43 SEND-B2
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Map how a purchase becomes an access token today, and what is counted for billing.
@@ -1127,6 +1195,8 @@ Ids: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the f
 
 ## #44 SEND-D1
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 One video brief per Send flow, made through account C's video studio.
 
@@ -1156,6 +1226,8 @@ plan section 4
 ---
 
 ## #45 SEND-C1
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Test: an agent files, updates and closes an issue here from its own session.
@@ -1187,6 +1259,8 @@ article test 3
 
 ## #46 SEND-C2
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 A workflow that adds every new issue to the hub project and fills its fields from labels.
 
@@ -1216,6 +1290,8 @@ article test 4
 ---
 
 ## #47 SEND-C3
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 A nightly copy of every issue to files (the Issues-FS twin), with a completeness check.
@@ -1247,6 +1323,8 @@ article test 6
 
 ## #48 SEND-Q5
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Debrief the synthetic users' runs: what works, the use cases, how it fits together.
 
@@ -1277,6 +1355,8 @@ Dinis 19 Dec 13:09:53Z (e4d5da36) and 13:15:15Z (4c3d609c), Site__Agent__Conduct
 ---
 
 ## #49 SEND-Q6
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Write the synthetic users model: personas, their briefs, and runs that replay the site.

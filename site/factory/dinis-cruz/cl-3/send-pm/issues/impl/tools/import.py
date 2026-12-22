@@ -49,6 +49,7 @@ def plan(draft_file="draft.json"):
         unknown = lab - label_names
         if unknown: sys.exit(f"{i['id']}: labels not in labels.json: {sorted(unknown)}")
         body = "\n".join([
+            "Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.", "",
             f"Draft id: {i['id']} (from cl-3.send.pm's {draft_file}).", "",
             *([f"### What this means", i["one_line"], ""] if i.get("one_line") else []),
             *([f"### Context", i["context"], ""] if i.get("context") else []),

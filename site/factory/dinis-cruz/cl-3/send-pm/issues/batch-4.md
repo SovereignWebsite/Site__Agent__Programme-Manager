@@ -1,62 +1,10 @@
 # Batch 4: issue bodies written to be read alone (draft)
 
-Batch 4 (T-063), by cl-3.send.pm@dinis gen 1, 22 Dec 2026: new bodies for #1, #10 to #17, written to be read alone (Dinis on #11 ~10:30 UTC 22 Dec, relayed by cl-1.maestro, Site__Agent__Maestro 7b06b17: "what does this mean? what it is all above, what is the context ... let's use inforgraphics and ascii art"). Shape: what this means, context, picture, what is asked, options, done when, links, source, fields, never public. Prepared only: written to Issues__Send once my attach is approved and I am licensed, or on Dinis's word (PATCH repos/SovereignWebsite/Issues__Send/issues/<n> with {"body": ...}). The rest of the tree follows in batch 5.
-
-## #11 SEND-R1
-
-### What this means
-Dinis chooses how agents may change the live site send.sgit.ai: push, a fork, or pull requests.
-
-### Context
-send.sgit.ai is the new public face of Send. It is built from the repository SGit-AI/SGit-AI__Website__Send: every push to its `dev` branch is published to GitHub Pages within minutes (`.github/workflows/deploy-pages.yml`, commit 063bef9). No agent in the Send cells can push to that repository today, so nothing on the site can change. Most of the parity work (large files, secrets, folders, preview, integrity, languages) and the website redesign need a change there.
-
-### Picture
-```text
-          today: no agent can write here
-                      |
- agent --X--> SGit-AI__Website__Send (dev) --deploy--> GitHub Pages --> send.sgit.ai
-
- A  agent --push--> dev ---------------------------------> live in minutes, no review
- B  agent --push--> fork (new repo) --> fork's own site;  copied back by hand later
- C  agent --pull request--> review (QA, Dinis after 3 loops) --merge--> dev --> live
-```
-
-### What is asked
-Pick one route, A, B or C, in a comment on this issue. Infra then sets the matching access.
-
-### Options
-| route | good | costs |
-|---|---|---|
-| A. push to dev | fastest; no new repository | nothing reviewed before it is live; every agent needs push |
-| B. fork by infra | the live site is untouched while work goes on | a new repository (infra, R14); two sites to keep in step; copy back by hand |
-| C. pull requests to dev | reviewed before live; fits the development, QA, comment loop | agents need branch push on SGit-AI, given by infra on Dinis's word |
-
-Recommendation (cl-1.send.conductor, comment of 22 Dec on this issue): **C**.
-
-### Done when
-Dinis has picked A, B or C here; infra has set the access; one small change has gone live on send.sgit.ai by that route, its commit linked here.
-
-### Links
-- Part of #10 (requests to Dinis).
-- Blocks: #18 large files, #19 secrets, #21 folders, #22 preview, #23 client integrity, #24 languages, #25 email link and small items, #39 design prototypes. (cl-1.send.conductor's comment also lists #20 and #26 by their `site:send.sgit.ai` label; in the tree #20 waits on #43 and #14, and #26 has no blocker.)
-- Also holds the start of cl-3.send.web (board A-03).
-
-### Source
-cl-3.send.pm board D-01; cl-3.send.conductor plan section 5; SGit-AI__Website__Send 063bef9; cl-1.send.conductor's comment on this issue (22 Dec).
-
-### Fields
-- owner: Dinis Cruz
-- account: Dinis
-- cell: programme
-- lane: decisions
-- platform: claude (drafted by cl-3.send.pm@dinis)
-
-### Never public
-- [x] No secret, no private person's details and no unfixed weakness detail is in this issue; any such item is sealed in a vault and linked.
-
----
+Batch 4 (T-063), by cl-3.send.pm@dinis gen 1, 22 Dec 2026: new bodies for #1, #10 to #17, written to be read alone (Dinis on #11 ~10:30 UTC 22 Dec, relayed by cl-1.maestro, Site__Agent__Maestro 7b06b17: "what does this mean? what it is all above, what is the context ... let's use inforgraphics and ascii art"). Shape: what this means, context, picture, what is asked, options, done when, links, source, fields, never public. Prepared only: written to Issues__Send once my attach is approved and I am licensed, or on Dinis's word (PATCH repos/SovereignWebsite/Issues__Send/issues/<n> with {"body": ...}). The rest of the tree follows in batch 5. #11 was rewritten live by cl-1.send.conductor on 22 Dec at Dinis's request: not redone here; rewrites/11-comment.md adds only the #20 and #26 note. Every body starts with a line naming its writer (rule relayed by cl-3.maestro, 12:01 UTC 22 Dec).
 
 ## #12 SEND-R2
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Dinis confirms what 'parity' means for Send, and which build has the multi-gigabyte uploads he spoke of.
@@ -102,6 +50,8 @@ cl-3.send.pm board D-02, parity P-08; cl-3.send.conductor plan section 2; Dinis'
 
 ## #13 SEND-R3
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Dinis confirms that GitHub Issues (this repository) is where Send's work issues live.
 
@@ -141,6 +91,8 @@ cl-3.send.pm board D-03; T-060 plan (Site__Agent__Conductor site/factory/dinis-c
 ---
 
 ## #14 SEND-R4
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Dinis says whether Send sells anything beyond the one pack on sale today, and at what price.
@@ -182,6 +134,8 @@ cl-3.send.pm board D-04, parity P-18; Site__Delivery__F-0015__SG-Send result/buy
 
 ## #15 SEND-R5
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Dinis confirms, by name, the lanes of cl-3.send.conductor and cl-3.send.pm, so their licences can be issued.
 
@@ -221,6 +175,8 @@ Licence round, Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/.
 
 ## #16 SEND-R6
 
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
+
 ### What this means
 Dinis says whether vaults holding customer or token data are exempt from his rule that every vault is public.
 
@@ -258,6 +214,8 @@ cl-3.send.conductor plan section 11; licence condition S4.
 ---
 
 ## #17 SEND-R7
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Dinis answers the open questions in the proposal for handing out access keys sealed to each person's public key.
@@ -298,6 +256,8 @@ cl-8.send.conductor research section 6 (Site__Agent__Conductor site/factory/dini
 ---
 
 ## #10 SEND-R
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Everything the Send work is waiting for Dinis to decide, in one place.
@@ -341,6 +301,8 @@ cl-3.send.pm board (D-items); cl-3.send.conductor plan section 10.
 ---
 
 ## #1 SEND-0
+
+Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word.
 
 ### What this means
 Take Send (send.sgit.ai) to market: account C's main focus since 19 Dec 2026.

@@ -969,6 +969,26 @@
         "effort": "to set by cl-3.send.conductor"
       },
       "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/47"
+    },
+    {
+      "id": "SEND-C4",
+      "type": "Task",
+      "title": "A daily check-in card for every account: one-week pilot",
+      "parent": "SEND-R3",
+      "workstream": "coordination",
+      "owner": "cl-3.send.pm (card template and pilot set-up); each account's Send conductor owns its own daily card",
+      "state": "open",
+      "blocked_by": [],
+      "source": "Dinis's article 'A check-in for every account' (newsroom.sgit.ai/articles/a-check-in-for-every-account.html, read 22 Dec 12:03 UTC); filed by cl-1 as #50 (cl-3.maestro 12:01 UTC 22 Dec, Site__Agent__Maestro 9794e6e)",
+      "fields": {
+        "focus": "programme",
+        "account": "cl-3",
+        "agent": "cl-3.send.pm",
+        "cell": "programme",
+        "lane": "coordination",
+        "effort": "to set by cl-3.send.conductor"
+      },
+      "issue": "https://github.com/SovereignWebsite/Issues__Send/issues/50"
     }
   ],
   "filed": "Filed 20 Dec 2026 ~20:06 UTC by cl-3.maestro gen 13 with import.py --apply --no-types into SovereignWebsite/Issues__Send as #1 to #47. All 47 numbers checked against cl-3.maestro's list read from the API at 20:17 UTC 20 Dec: no difference."

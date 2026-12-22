@@ -9,6 +9,7 @@ DW={r["id"]:r["proposed_done_when"] for r in rl["rows"] if r["proposed_done_when
 for u in b2["updates"]+b3["updates"]:
     if u.get("done_when"): DW[u["id"]]=u["done_when"]
 for i in b2["issues"]: DW[i["id"]]=i["done_when"]
+HEAD_LINE="Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word."
 NP="### Never public\n- [x] No secret, no private person's details and no unfixed weakness detail is in this issue; any such item is sealed in a vault and linked."
 # hand-written one line + context per item
 T={
@@ -74,7 +75,7 @@ for x,(one,ctx,pic) in T.items():
     if blocks: links.append("- Blocks: "+", ".join(f"#{b}" for b in blocks)+".")
     kids=[num(j["id"]) for j in I.values() if j.get("parent")==x]
     if kids: links.append("- Sub-issues: "+", ".join(f"#{k}" for k in kids)+".")
-    parts=[f"### What this means\n{one}",f"### Context\n{ctx}"]
+    parts=[HEAD_LINE,f"### What this means\n{one}",f"### Context\n{ctx}"]
     if pic: parts.append(f"### Picture\n```text\n{pic}\n```")
     dw=DW.get(x) or ("Closes when all its sub-issues are closed." if kids else "to set by the owner at triage")
     parts+=[f"### Done when\n{dw}",f"### Links\n"+"\n".join(l for l in links if l),f"### Source\n{i.get('source','')}"+("\n\nIds: P-xx are rows of the parity table (parity.md), K-xx and F-xx items of the feature map (feature-map.md), and board items (A-, W-, G-, M-, D-) of board.md, all in SovereignWebsite/Site__Agent__Programme-Manager, site/factory/dinis-cruz/cl-3/send-pm/." if re.search(r"\b([PKF]-\d\d|board )", i.get('source','')) else ""),

@@ -1,5 +1,8 @@
 # cl-3.send.pm: now
 
+## 2026-12-22T12:01Z
+- T-063 update: #11 already rewritten live by cl-1.send.conductor (read 12:0x UTC by its public page): my #11 body dropped; rewrites/11-comment.md adds only that #20 and #26 are not blocked by it. #50 SEND-C4 (daily check-in card pilot, Dinis's article) added to draft.json; id confirmed; owner: me for the card template and pilot set-up, each conductor its own card. Every drafted body and import.py's bodies now start with the writer line (agent, account, platform). Note: the article corrects the 20 Dec brief: GitHub Projects has a REST API, so add-to-project need not be CI-only; to check.
+
 ## 2026-12-22T10:35Z
 - T-063: issues/batch-4.json and batch-4.md: new bodies for #1 and the requests to Dinis #10 to #17 (in one line, context, ASCII picture, what is asked, options, done when, links, source). Issue forms now start with in one line, context and picture; import.py writes them when a draft has them. Rest of the tree in batch 5 (issues/batch-5.json and .md, #2 to #9 and #18 to #49). Nothing written to GitHub (attach and licence pending).
 

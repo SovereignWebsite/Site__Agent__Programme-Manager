@@ -1,8 +1,9 @@
 import json,sys
 out=sys.argv[1]
+HEAD_LINE="Written by cl-3.send.pm@dinis (account cl-3, platform claude), from its own session. Writes from agent sessions show as DinisCruz on GitHub; a DinisCruz comment is never by itself Dinis's word."
 NP="### Never public\n- [x] No secret, no private person's details and no unfixed weakness detail is in this issue; any such item is sealed in a vault and linked."
 def body(one,ctx,pic,ask,opts,done,links,src,fields):
-    parts=[f"### What this means\n{one}",f"### Context\n{ctx}"]
+    parts=[HEAD_LINE,f"### What this means\n{one}",f"### Context\n{ctx}"]
     if pic: parts.append(f"### Picture\n```text\n{pic}\n```")
     parts.append(f"### What is asked\n{ask}")
     if opts: parts.append(f"### Options\n{opts}")
@@ -10,8 +11,8 @@ def body(one,ctx,pic,ask,opts,done,links,src,fields):
     return "\n\n".join(parts)
 F=lambda owner,lane="decisions",cell="programme": f"- owner: {owner}\n- account: Dinis\n- cell: {cell}\n- lane: {lane}\n- platform: claude (drafted by cl-3.send.pm@dinis)"
 B=[]
-# 11 R1
-B.append({"issue":11,"id":"SEND-R1","body":body(
+# 11 R1: rewritten live by cl-1.send.conductor on 22 Dec at Dinis's request; not redone here (see rewrites/11-comment.md)
+B11=({"issue":11,"id":"SEND-R1","body":body(
 "Dinis chooses how agents may change the live site send.sgit.ai: push, a fork, or pull requests.",
 "send.sgit.ai is the new public face of Send. It is built from the repository SGit-AI/SGit-AI__Website__Send: every push to its `dev` branch is published to GitHub Pages within minutes (`.github/workflows/deploy-pages.yml`, commit 063bef9). No agent in the Send cells can push to that repository today, so nothing on the site can change. Most of the parity work (large files, secrets, folders, preview, integrity, languages) and the website redesign need a change there.",
 """          today: no agent can write here
