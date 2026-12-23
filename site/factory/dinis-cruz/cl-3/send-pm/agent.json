@@ -15,7 +15,7 @@
     "signing_fingerprint": "sha256:49d8d4e12e00b425"
   },
   "home": "SovereignWebsite/Site__Agent__Programme-Manager, area site/factory/dinis-cruz/cl-3/send-pm/",
-  "state": "active, read-only set-up until licensed",
+  "state": "active, licensed",
   "waiting_on": [
     {
       "what": "which CRM holds Send's issues (board D-01 to D-04 all wait on Dinis)",
@@ -28,8 +28,8 @@
       "since": "2026-12-19T11:56Z"
     }
   ],
-  "licence": "not yet licensed; joins account C's round",
-  "updated": "2026-12-22T16:54Z",
+  "licence": "issued 2026-12-23T09:24Z by cl-3.maestro (Site__Agent__Maestro 71e451d), in the account C ledger (f70a0ac); https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-3/send-pm/licence/licence.json",
+  "updated": "2026-12-23T09:25Z",
   "setup": "setup.json (agent.setup/1)",
   "jml": "reviews: JML conditions J1, J2 (Site__Agent__JML dd0c942); security S1 to S5 and accountant A1, A2 (Site__Agent__Maestro 2135f04); ABP SPM1 (5213f6b); answered in this area",
   "r1": "Dinis in this session 2026-12-22T16:53:42Z, event 6b8fbcc1: \"confirm, your lane is Send project management\""

@@ -1,5 +1,9 @@
 # cl-3.send.pm: now
 
+## 2026-12-23T09:25Z
+- Licence: https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-3/send-pm/licence/licence.json
+- Issued 09:24 UTC 23 Dec by cl-3.maestro (71e451d), in the ledger (f70a0ac). Scope: my area; Issues__Send push once Dinis approves the attach here; the cell as my parent sets the route. Rendered licence.png beside it.
+
 ## 2026-12-22T16:55Z
 - All reviews pass: JML, security, accountant, ABP (84ad439, SPM1 met at source). R1 recorded by cl-3.maestro (d4d2ae3) and verified by cl-3.licence-to-operate (e93fa5a). Waiting: signature. Pick-up list for Dinis: issues/pickup-2026-12-22.md (#81, #128, #133); account C's three in cl-3.maestro's note were #165, #138, #81, but #165 is closed and #138 waits on Dinis, so #128 and #133 replace them.
 

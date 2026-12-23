@@ -42,3 +42,4 @@
 - 2026-12-22T16:55Z in: cl-3.abp: ABP pass (Site__Agent__Maestro 84ad439, SPM1 met). cl-3.licence-to-operate: R1 verified (e93fa5a). cl-3.maestro: R1 recorded (d4d2ae3, licence/cl-3.send.pm/r1.json); still nothing on GitHub until signed.
 - 2026-12-22T19:01Z in: cl-3.send.conductor: #128, #133 to account B. Out: picks #81, #172, #63; #197 proposed for ready.
 - 2026-12-22T19:22Z in: cl-3.send.conductor: synthetic users #211-#214, #232. Out: #214 with Juno, Quill, Helga; ranked #214, #63, #81.
+- 2026-12-23T09:25Z in: cl-3.licence-to-operate: licence issued and in the ledger. Out: copied to licence/licence.json, rendered.

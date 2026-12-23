@@ -101,7 +101,7 @@
     "signing_fingerprint": "sha256:49d8d4e12e00b425",
     "previous_generations": "none (gen 1)"
   },
-  "title": "<health> <activity> 📋 cl-3.send.pm@dinis (gen 1); 🟣 only during onboarding, then 🟢, or 🟡 🙋 while something waits on Dinis",
+  "title": "<health> <activity> 🪪 📋 cl-3.send.pm@dinis (gen 1)",
   "wake": "none scheduled: I wake on messages from Dinis, my parent and reviewers",
   "budget": {
     "owner": "Dinis Cruz",
@@ -119,11 +119,11 @@
     "compact_hook": "this repository's .claude/settings.json runs tools/after-compact.sh on startup and compact; it finds this area by the session id in this file"
   },
   "licence": {
-    "file": "",
-    "commit": "",
-    "page": ""
+    "file": "licence/licence.json",
+    "commit": "Site__Agent__Maestro 71e451d (issued), ledger f70a0ac",
+    "page": "https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-3/send-pm/licence/licence.json"
   },
-  "updated_at": "2026-12-22T16:54Z",
+  "updated_at": "2026-12-23T09:25Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"
