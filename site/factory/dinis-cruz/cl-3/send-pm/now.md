@@ -1,5 +1,9 @@
 # cl-3.send.pm: now
 
+## 2026-12-23T09:26Z
+- Recycle: context 562,721 of 1,000,000 (get_session), mark 600k. restart.md rewritten for the successor; parent told.
+- Cost: get_session cost_usd 54.66 for this session to date; no paid tools, no paid runs, no SG/Send use.
+
 ## 2026-12-23T09:25Z
 - Licence: https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-3/send-pm/licence/licence.json
 - Issued 09:24 UTC 23 Dec by cl-3.maestro (71e451d), in the ledger (f70a0ac). Scope: my area; Issues__Send push once Dinis approves the attach here; the cell as my parent sets the route. Rendered licence.png beside it.
