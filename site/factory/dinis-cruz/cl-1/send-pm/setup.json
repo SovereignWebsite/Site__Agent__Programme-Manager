@@ -69,7 +69,7 @@
   "signing_fingerprint": "sha256:4335e89563560efd",
   "previous_generations": "none"
  },
- "title": "🟢 ⏳ 📊 cl-1.send.pm@dinis (gen 1)",
+ "title": "🟢 ⏳ 📊 🪪 cl-1.send.pm@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -88,9 +88,10 @@
   "successor_started_by": "cl-1.send.conductor@dinis"
  },
  "licence": {
-  "file": "",
-  "commit": "",
-  "state": "round open: re-check at 3606c77 closed PMA2, PMA3, S1, S2, S4, A1 to A3 (Site__Agent__Licence-to-Operate 92584b0); open: S3 (Dinis), the loop block, cl-1.jml re-check"
+  "file": "site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json",
+  "commit": "pending (this commit)",
+  "state": "issued, with conditions: cl-1.maestro, Site__Agent__Maestro__Claude__1 92ad4eb, sha256 ce81df9c248fcf64; ledger 13f3579",
+  "link": "https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json"
  },
  "credentials_used": {
   "used": [
@@ -110,7 +111,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-22T19:03Z",
+ "updated_at": "2026-12-24T10:27Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",
