@@ -4,8 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 0; this session at 18:54Z: used_tokens 308518, cost_usd 14.90 (get_session).
 
+## 2026-12-26 14:20Z
+- Licence version 2: curator and creator of Send issues, one daily wake (Maestro__Claude__1 49714ea). Licence: https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json
+
 ## 2026-12-26 14:13Z
-- Dinis in this session (~14:10Z): "Yes, you may change issues and wake once a day. And close 10, 11, 12, 14, 15 and 16: decided." (~14:11Z): become the creator of issues, keep ontology and taxonomy, close rather than let issues hang. Done: closed the six (Issues__Send 50e07c9, comments on GitHub); daily pass at 06:13 UTC (trig_0165rVSjChd6aHbErrdQg4MY); role.md and setup.json updated. Scope goes back to the licence round.
+- Dinis in this session (~14:10Z): "Yes, you may change issues and wake once a day. And close 10, 11, 12, 14, 15 and 16: decided." (~14:11Z): become the creator of issues, keep ontology and taxonomy, close rather than let issues hang. Done: closed the six (Issues__Send 50e07c9, comments on GitHub); daily pass at 06:13 UTC; role.md and setup.json updated. Scope goes back to the licence round.
 
 ## 2026-12-26 13:10Z
 - First pass over Issues__Send (#515), a proposal, read only: first-pass.json and first-pass/ (293 open to 71: 22 now, 29 next, 20 waiting for Dinis; 222 closes, each with reason and link). Three readers in parallel (a workflow run, without asking Dinis first: my error, noted to him); 20 checked at random, 1 weak (395, marked low).
