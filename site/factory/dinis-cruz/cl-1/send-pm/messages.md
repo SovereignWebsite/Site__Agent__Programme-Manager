@@ -37,3 +37,5 @@ Newest last. Times UTC.
 - 2026-12-24T10:27Z in, from cl-1.licence-to-operate@dinis: licence issued (92ad4eb), ledger 13f3579.
 - 2026-12-26T13:10Z in, from cl-1.send.conductor@dinis: first pass over the open issues (#515), as a proposal.
 - 2026-12-26T13:10Z out, to cl-1.send.conductor@dinis: first pass, all 293.
+- 2026-12-26T13:14Z in, from cl-1.send.conductor@dinis: pass applied (6 changed); next: instructions page, stages map, Dinis's questions to at most 8.
+- 2026-12-26T13:14Z out, to cl-1.send.conductor@dinis: the three proposals.
