@@ -40,3 +40,4 @@ Newest last. Times UTC.
 - 2026-12-26T13:14Z in, from cl-1.send.conductor@dinis: pass applied (6 changed); next: instructions page, stages map, Dinis's questions to at most 8.
 - 2026-12-26T13:14Z out, to cl-1.send.conductor@dinis: the three proposals.
 - 2026-12-26T14:13Z Dinis in this session: curator scope, one wake a day, close 10 11 12 14 15 16; creator of issues, ontology and taxonomy.
+- 2026-12-26T14:16Z in, from cl-1.jml@dinis gen 9: mover check of 171169a, 30 PASS; asked for the event uuids. Out: e72cf9d2-9862-8681-9cb1-74ebd8c0d899, 7a9751da-c6db-4c58-9dc3-36d5bbf2ea0b, in setup.json.

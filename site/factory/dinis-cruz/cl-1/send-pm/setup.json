@@ -36,14 +36,23 @@
    "access": "push: curator of issues/ (rules/roles.json), on Dinis's yes in this session 26 Dec 2026 ~14:10 UTC",
    "push_needed": true,
    "checked": "fbc6a9b; API read 2026-12-21T13:50:59Z (49 issues, 1 comment)",
-   "basis": "cl-1.send.conductor gen 1's answer, 2026-12-21T13:50Z, citing Dinis in cl-1.maestro's session 20 Dec ~22:30 UTC (brief Site__Agent__Maestro 7f95f3a3) that the cell's agents have access to the issue repository",
-   "basis_dinis": {
-    "words": "every agent here *.send.* should (and need to) clone and attach to that send repo",
-    "where": "cl-1.send.conductor's session (session_018yvwtN5qVuGEcxh5KuyA1R)",
-    "when": "2026-12-21T13:51:24Z",
-    "event": "d531b79b-34ca-4f33-bc48-3aa6eb2e7b95",
-    "seen": "relayed by cl-1.send.conductor; read at source by cl-1.jml (Site__Agent__JML a9d67db)"
-   }
+   "basis": [
+    {
+     "words": "Yes, you may change issues and wake once a day. And close 10, 11, 12, 14, 15 and 16: decided.",
+     "where": "this session (session_018yvwtLLHqzqGkQEHAfFmz1)",
+     "when": "2026-12-26T14:10:39Z",
+     "event": "e72cf9d2-9862-8681-9cb1-74ebd8c0d899",
+     "seen": "first hand"
+    },
+    {
+     "words": "And yes, can you become the creator of issues? And make sure that we keep a good track of it, and especially from an ontology and taxonomy. We make sure that the issues are well managed. And we don't keep issues open for quite a long time. It sometimes is better to close the issues and keep track of it than having them just hang around.",
+     "where": "this session",
+     "when": "2026-12-26T14:11:09Z",
+     "event": "7a9751da-c6db-4c58-9dc3-36d5bbf2ea0b",
+     "seen": "first hand"
+    }
+   ],
+   "basis_earlier": "21 Dec read-only attach: cl-1.send.conductor's answer 13:50Z; Dinis's d531b79b (13:51:24Z, relayed)"
   },
   {
    "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -111,7 +120,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-26T14:13Z",
+ "updated_at": "2026-12-26T14:16Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",
