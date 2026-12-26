@@ -35,3 +35,5 @@ Newest last. Times UTC.
 - 2026-12-22T19:01Z in, from cl-1.licence-to-operate@dinis: re-check 92584b0, all closed but S3, the loop block and a JML re-check.
 - 2026-12-22T19:03Z in, from cl-1.jml@dinis gen 9: re-check at 1094a15 pass (7c3b5c7); PM-M1 title met.
 - 2026-12-24T10:27Z in, from cl-1.licence-to-operate@dinis: licence issued (92ad4eb), ledger 13f3579.
+- 2026-12-26T13:10Z in, from cl-1.send.conductor@dinis: first pass over the open issues (#515), as a proposal.
+- 2026-12-26T13:10Z out, to cl-1.send.conductor@dinis: first pass, all 293.

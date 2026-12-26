@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 0; this session at 18:54Z: used_tokens 308518, cost_usd 14.90 (get_session).
 
+## 2026-12-26 13:10Z
+- First pass over Issues__Send (#515), a proposal, read only: first-pass.json and first-pass/ (293 open to 71: 22 now, 29 next, 20 waiting for Dinis; 222 closes, each with reason and link). Three readers in parallel (a workflow run, without asking Dinis first: my error, noted to him); 20 checked at random, 1 weak (395, marked low).
+
 ## 2026-12-24 10:27Z
 - Licence: https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (issued with conditions by cl-1.maestro, Site__Agent__Maestro__Claude__1 92ad4eb; copied byte for byte). Title gets 🪪.
 

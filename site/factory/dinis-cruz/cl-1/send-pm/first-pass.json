@@ -1,0 +1,3352 @@
+{
+ "about": "First pass over the open issues of SovereignWebsite/Issues__Send, a proposal by cl-1.send.pm@dinis for cl-1.send.conductor to apply (issue 515). Read only.",
+ "read_at": "2026-12-26T13:04Z",
+ "source": "Issues__Send dev c5e13b1, data/github-issues.json; send.sgit.ai/versions/ to v0.2.5",
+ "open_before": 293,
+ "least_sure": [
+  395,
+  67,
+  54,
+  135,
+  488,
+  194,
+  184,
+  100,
+  57,
+  211
+ ],
+ "items": [
+  {
+   "number": 1,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "The root epic for taking Send to market still groups much open work.",
+   "confidence": "medium"
+  },
+  {
+   "number": 2,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/18",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/286",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/288",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/12"
+   ],
+   "reason": "Parity epic still groups open gaps such as large files and the older server's code (18, 286, 288).",
+   "confidence": "medium"
+  },
+  {
+   "number": 3,
+   "action": "overtaken",
+   "version": null,
+   "into": 485,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/240",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/486",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/412",
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "Most PKI tasks were built (one person with their key, signing, sgit-compatible keys); what is left lives in the keys and contacts epic and Your Send.",
+   "confidence": "medium"
+  },
+  {
+   "number": 4,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/111",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/114",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/115"
+   ],
+   "reason": "Several designs and themes still group open tasks 111 to 115.",
+   "confidence": "medium"
+  },
+  {
+   "number": 5,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "QA parent still groups the synthetic users requests and the reviews.",
+   "confidence": "medium"
+  },
+  {
+   "number": 6,
+   "action": "join",
+   "version": null,
+   "into": 338,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/338"
+   ],
+   "reason": "Market research and positioning is carried by the later epic that compares Send with the others.",
+   "confidence": "medium"
+  },
+  {
+   "number": 7,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/184",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/291",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/492"
+   ],
+   "reason": "Documentation and video parent still groups open work (184, 291, 492).",
+   "confidence": "medium"
+  },
+  {
+   "number": 8,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/125",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/515",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/501"
+   ],
+   "reason": "Admin section parent still groups open work, including the issue pass in 515.",
+   "confidence": "medium"
+  },
+  {
+   "number": 9,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/42",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/43",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/286"
+   ],
+   "reason": "Mapping the back end was never started by its owner; kept as an idea with its two children.",
+   "confidence": "medium"
+  },
+  {
+   "number": 10,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   ],
+   "reason": "A request to Dinis; only he closes it.",
+   "confidence": "high"
+  },
+  {
+   "number": 11,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/10"
+   ],
+   "reason": "A request to Dinis; only he closes it.",
+   "confidence": "high"
+  },
+  {
+   "number": 12,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/10"
+   ],
+   "reason": "A request to Dinis; only he closes it.",
+   "confidence": "high"
+  },
+  {
+   "number": 14,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/10"
+   ],
+   "reason": "A request to Dinis; only he closes it.",
+   "confidence": "high"
+  },
+  {
+   "number": 15,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/10"
+   ],
+   "reason": "A request to Dinis; only he closes it.",
+   "confidence": "high"
+  },
+  {
+   "number": 16,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/10"
+   ],
+   "reason": "A request to Dinis; only he closes it.",
+   "confidence": "high"
+  },
+  {
+   "number": 17,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/10"
+   ],
+   "reason": "A request to Dinis; only he closes it.",
+   "confidence": "high"
+  },
+  {
+   "number": 18,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/2",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/183"
+   ],
+   "reason": "Large files through presigned multipart are still not on send.sgit.ai; wanted, not in the next versions.",
+   "confidence": "medium"
+  },
+  {
+   "number": 19,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/299"
+   ],
+   "reason": "Text and secret sharing is live on send.sgit.ai since v0.1.6, as a picture since v0.1.22.",
+   "confidence": "high"
+  },
+  {
+   "number": 20,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/82",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/14"
+   ],
+   "reason": "Dinis said to evolve into self-service tokens later; the top-up comes first.",
+   "confidence": "high"
+  },
+  {
+   "number": 21,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/399"
+   ],
+   "reason": "Folders go as one zip made in the browser since v0.1.45, and open as a tree since v0.1.78.",
+   "confidence": "high"
+  },
+  {
+   "number": 22,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/467"
+   ],
+   "reason": "The recipient sees previews since v0.1.46 and a gallery of a zip or folder since v0.1.76.",
+   "confidence": "high"
+  },
+  {
+   "number": 23,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/247",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Security hardening of how the client is loaded; check against what v0.1.11 built before closing.",
+   "confidence": "medium"
+  },
+  {
+   "number": 24,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/2"
+   ],
+   "reason": "Languages beyond en-GB: no work planned now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 25,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/490",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/2"
+   ],
+   "reason": "Email link and early access sign-up are not planned; uses left now belongs to Your Send 5.",
+   "confidence": "medium"
+  },
+  {
+   "number": 26,
+   "action": "overtaken",
+   "version": null,
+   "into": 289,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/289",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/512",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "The REST API page and openapi.json (v0.2.4) document the agent path; the command line is Your Send 12.",
+   "confidence": "medium"
+  },
+  {
+   "number": 27,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/410"
+   ],
+   "reason": "Sending to one person with their public key is live since v0.1.11, with swapped keys since v0.1.50.",
+   "confidence": "high"
+  },
+  {
+   "number": 28,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/410"
+   ],
+   "reason": "Sends to a swapped contact are signed and both sides compare the same number since v0.1.50 to v0.1.52.",
+   "confidence": "medium"
+  },
+  {
+   "number": 29,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Keys made in the browser and keys made by sgit work together since v0.1.11 (issue 238).",
+   "confidence": "medium"
+  },
+  {
+   "number": 30,
+   "action": "join",
+   "version": null,
+   "into": 486,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/486"
+   ],
+   "reason": "Your Send 1 says it is what this issue asks for: one encrypted file opened by passkeys.",
+   "confidence": "high"
+  },
+  {
+   "number": 31,
+   "action": "join",
+   "version": null,
+   "into": 412,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/412"
+   ],
+   "reason": "Finding a recipient's key is the later issue on registers, websites and agents.",
+   "confidence": "high"
+  },
+  {
+   "number": 32,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/245"
+   ],
+   "reason": "Test agents publish keys and open sealed drops with small programs since v0.1.12, and our agents are contacts since v0.1.20.",
+   "confidence": "medium"
+  },
+  {
+   "number": 33,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/17",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/343"
+   ],
+   "reason": "Sealed access keys wait on Dinis's five answers in 17; nobody builds them now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 34,
+   "action": "overtaken",
+   "version": null,
+   "into": 164,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/164",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/19"
+   ],
+   "reason": "Secrets are now shared on send.sgit.ai itself, so the old site's Secret tab no longer matters.",
+   "confidence": "medium"
+  },
+  {
+   "number": 35,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/286",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/5"
+   ],
+   "reason": "A live interop check with old send.sgraph.ai links is not planned now; it belongs with bringing the older code in.",
+   "confidence": "low"
+  },
+  {
+   "number": 36,
+   "action": "overtaken",
+   "version": null,
+   "into": 210,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/239"
+   ],
+   "reason": "The first pass at both sites was replaced by the requests for synthetic users.",
+   "confidence": "medium"
+  },
+  {
+   "number": 37,
+   "action": "overtaken",
+   "version": null,
+   "into": 338,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/338"
+   ],
+   "reason": "The side-by-side comparison moved to the epic that compares Send with the others.",
+   "confidence": "medium"
+  },
+  {
+   "number": 38,
+   "action": "overtaken",
+   "version": null,
+   "into": 114,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/113",
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/114"
+   ],
+   "reason": "Send has its own Theme and Designs menus since v0.1.32; themes per design are 113.",
+   "confidence": "medium"
+  },
+  {
+   "number": 39,
+   "action": "overtaken",
+   "version": null,
+   "into": 220,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/111",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/347",
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220"
+   ],
+   "reason": "Designs are now shown on send.sgit.ai in the Designs pop-up (v0.1.32, v0.1.35), under the design proposals.",
+   "confidence": "medium"
+  },
+  {
+   "number": 40,
+   "action": "join",
+   "version": null,
+   "into": 338,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/338"
+   ],
+   "reason": "The sourced competitor list belongs to the later comparison epic.",
+   "confidence": "medium"
+  },
+  {
+   "number": 41,
+   "action": "overtaken",
+   "version": null,
+   "into": 125,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/125",
+    "https://sovereignwebsite.github.io/Issues__Send/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/8"
+   ],
+   "reason": "The issues have their own public site, and the admin section is designed in 125.",
+   "confidence": "medium"
+  },
+  {
+   "number": 42,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/9"
+   ],
+   "reason": "Mapping logging and monitoring was not started; kept with the back end idea.",
+   "confidence": "medium"
+  },
+  {
+   "number": 43,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/9",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/20"
+   ],
+   "reason": "Mapping token provisioning waits for self-service tokens, which Dinis put off.",
+   "confidence": "medium"
+  },
+  {
+   "number": 44,
+   "action": "overtaken",
+   "version": null,
+   "into": 220,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/184",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/499",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220"
+   ],
+   "reason": "Video briefs per flow are now the films and carousels of the introduce-Send epic.",
+   "confidence": "medium"
+  },
+  {
+   "number": 45,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/515"
+   ],
+   "reason": "Agents file, update and close issues here from cloud sessions every day (515 itself was filed that way).",
+   "confidence": "medium"
+  },
+  {
+   "number": 46,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/13"
+   ],
+   "reason": "A CI workflow for the hub project is not being built; nobody uses the hub project now.",
+   "confidence": "low"
+  },
+  {
+   "number": 47,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/55",
+    "https://sovereignwebsite.github.io/Issues__Send/"
+   ],
+   "reason": "Every issue is a folder of files in Issues__Send, built into the issues site at every push.",
+   "confidence": "medium"
+  },
+  {
+   "number": 48,
+   "action": "overtaken",
+   "version": null,
+   "into": 210,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/5"
+   ],
+   "reason": "The synthetic users debrief is now asked through the requests for synthetic users.",
+   "confidence": "medium"
+  },
+  {
+   "number": 49,
+   "action": "overtaken",
+   "version": null,
+   "into": 210,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/5"
+   ],
+   "reason": "The synthetic users model is carried by the requests for synthetic users.",
+   "confidence": "medium"
+  },
+  {
+   "number": 50,
+   "action": "overtaken",
+   "version": null,
+   "into": 175,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/175",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/197"
+   ],
+   "reason": "The daily check-in card was replaced by how an agent takes a task and the end of day report.",
+   "confidence": "medium"
+  },
+  {
+   "number": 51,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/53",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/54"
+   ],
+   "reason": "Agent identity on GitHub is not yet solved; kept open.",
+   "confidence": "medium"
+  },
+  {
+   "number": 53,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/51"
+   ],
+   "reason": "Waits for Dinis at a computer to change a repository setting.",
+   "confidence": "high"
+  },
+  {
+   "number": 54,
+   "action": "join",
+   "version": null,
+   "into": 51,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/51"
+   ],
+   "reason": "The checker is the second half of 51, which stays open.",
+   "confidence": "low"
+  },
+  {
+   "number": 55,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/47",
+    "https://sovereignwebsite.github.io/Issues__Send/"
+   ],
+   "reason": "Each issue has its own folder of text, data and pictures in Issues__Send.",
+   "confidence": "high"
+  },
+  {
+   "number": 56,
+   "action": "overtaken",
+   "version": null,
+   "into": 515,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/515"
+   ],
+   "reason": "How to close what we cannot fix is now part of the rules for closing in 515, with the idea label.",
+   "confidence": "medium"
+  },
+  {
+   "number": 57,
+   "action": "overtaken",
+   "version": null,
+   "into": 515,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/515",
+    "https://github.com/SovereignWebsite/GitHub-Issues-FS"
+   ],
+   "reason": "GitHub-Issues-FS moved to its own repository; the agent instructions there are part of 515.",
+   "confidence": "low"
+  },
+  {
+   "number": 58,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/11"
+   ],
+   "reason": "Dinis said dev, QA and production sites come later; nobody does it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 60,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/61",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "send.sgit.ai and Issues__Send now raise the version at every push, and v0.2.0 came from a merge to main.",
+   "confidence": "medium"
+  },
+  {
+   "number": 61,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/60"
+   ],
+   "reason": "Issues__Send now raises a version tag at every push (its workflow came from this issue's version.yml).",
+   "confidence": "high"
+  },
+  {
+   "number": 62,
+   "action": "overtaken",
+   "version": null,
+   "into": 485,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/508"
+   ],
+   "reason": "The four modes became Your Send: two ways in and three places to keep things.",
+   "confidence": "high"
+  },
+  {
+   "number": 63,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "website/data/modes.json was added in v0.1.33.",
+   "confidence": "high"
+  },
+  {
+   "number": 64,
+   "action": "overtaken",
+   "version": null,
+   "into": 508,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/508",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/62"
+   ],
+   "reason": "One module for what each place can do is now Your Send 8.",
+   "confidence": "medium"
+  },
+  {
+   "number": 65,
+   "action": "overtaken",
+   "version": null,
+   "into": 509,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/509",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/507"
+   ],
+   "reason": "Choosing and showing where things are kept is now Your Send 7 and 9.",
+   "confidence": "medium"
+  },
+  {
+   "number": 66,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/514"
+   ],
+   "reason": "A page comparing the four modes is no longer planned since the modes became Your Send.",
+   "confidence": "medium"
+  },
+  {
+   "number": 67,
+   "action": "overtaken",
+   "version": null,
+   "into": 507,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/507",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/62"
+   ],
+   "reason": "A short session kept only in this browser is now the login of Your Send 7; a feature, not an open weakness.",
+   "confidence": "low"
+  },
+  {
+   "number": 69,
+   "action": "overtaken",
+   "version": null,
+   "into": 280,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/280",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Sending a file with no server is done as a file inside a picture since v0.1.48.",
+   "confidence": "medium"
+  },
+  {
+   "number": 70,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/487"
+   ],
+   "reason": "The page What you sent lists files from this browser with forget and stop since v0.1.64.",
+   "confidence": "high"
+  },
+  {
+   "number": 71,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "One button that removes everything of Send from this browser was added in v0.1.33.",
+   "confidence": "high"
+  },
+  {
+   "number": 72,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "send.sgit.ai was registered with Google (v0.1.19) and is in the v0.2.0 release.",
+   "confidence": "high"
+  },
+  {
+   "number": 73,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/182"
+   ],
+   "reason": "Signing in with Google in the browser works since v0.1.44, with Drive connected and Disconnect since v0.1.68.",
+   "confidence": "high"
+  },
+  {
+   "number": 74,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/486",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/508"
+   ],
+   "reason": "Owned by cl-1.send.dev and settled by Your Send 1; the Drive part of the user area.",
+   "confidence": "medium"
+  },
+  {
+   "number": 75,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/182"
+   ],
+   "reason": "An encrypted file goes to the person's own Drive since v0.1.44.",
+   "confidence": "high"
+  },
+  {
+   "number": 76,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "A Drive link opens for everybody with no Google account since v0.1.19.",
+   "confidence": "high"
+  },
+  {
+   "number": 77,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/75",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/182"
+   ],
+   "reason": "Sharing a Drive file with one named Google account is not planned now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 78,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "A link to a file in somebody's Drive opens for everybody since v0.1.19.",
+   "confidence": "high"
+  },
+  {
+   "number": 79,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Take it back stops the sharing and puts the file in the bin since v0.1.44.",
+   "confidence": "high"
+  },
+  {
+   "number": 80,
+   "action": "overtaken",
+   "version": null,
+   "into": 490,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/490",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "Access keys and what is left of them are now Your Send 5.",
+   "confidence": "medium"
+  },
+  {
+   "number": 82,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/83",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/14"
+   ],
+   "reason": "Pay after the value is wanted but not in the next versions; its small tasks are joined here.",
+   "confidence": "medium"
+  },
+  {
+   "number": 83,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/82"
+   ],
+   "reason": "Only Dinis sets the price of each action.",
+   "confidence": "high"
+  },
+  {
+   "number": 84,
+   "action": "join",
+   "version": null,
+   "into": 82,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/82"
+   ],
+   "reason": "The meter is one step of pay after the value, joined into its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 85,
+   "action": "join",
+   "version": null,
+   "into": 82,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/82"
+   ],
+   "reason": "Below zero is one step of pay after the value, joined into its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 86,
+   "action": "join",
+   "version": null,
+   "into": 82,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/82"
+   ],
+   "reason": "Top up by card is one step of pay after the value, joined into its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 87,
+   "action": "join",
+   "version": null,
+   "into": 82,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/82",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/490"
+   ],
+   "reason": "Where the balance is kept is one step of pay after the value, now with Your Send's places.",
+   "confidence": "medium"
+  },
+  {
+   "number": 88,
+   "action": "join",
+   "version": null,
+   "into": 82,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/82"
+   ],
+   "reason": "How we measure pay after the value belongs with its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 89,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/8",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/105"
+   ],
+   "reason": "Every page has its story still groups open tasks (105 to 108); page files are joined here.",
+   "confidence": "medium"
+  },
+  {
+   "number": 92,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "Journey maps per user type: nobody does it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 93,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "Wardley maps for Send: nobody does it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 94,
+   "action": "join",
+   "version": null,
+   "into": 89,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "The page file for the home page is one of the page files of its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 95,
+   "action": "join",
+   "version": null,
+   "into": 89,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "The page file for the open page is one of the page files of its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 96,
+   "action": "join",
+   "version": null,
+   "into": 89,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "The page file for keys is one of the page files of its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 97,
+   "action": "join",
+   "version": null,
+   "into": 89,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "The page file for vaults is one of the page files of its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 98,
+   "action": "join",
+   "version": null,
+   "into": 89,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "The page file for settings is one of the page files of its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 99,
+   "action": "join",
+   "version": null,
+   "into": 89,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "The page file for the pages that explain is one of the page files of its parent.",
+   "confidence": "medium"
+  },
+  {
+   "number": 100,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/4"
+   ],
+   "reason": "Visual guidelines page: ready since December but nobody took it.",
+   "confidence": "low"
+  },
+  {
+   "number": 101,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "Designer mode: nobody does it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 102,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/101",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "Debug information in designer mode: nobody does it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 103,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/101",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "Page use in designer mode: nobody does it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 104,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/101",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "Mock-ups and versions in designer mode: nobody does it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 105,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "Designer mode mock-ups of whole flows: nobody works on it now; kept under the page stories in 89.",
+   "confidence": "medium"
+  },
+  {
+   "number": 106,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "An admin list of page readiness: no work since 22 Dec; kept under 89.",
+   "confidence": "medium"
+  },
+  {
+   "number": 107,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210"
+   ],
+   "reason": "Story checks for synthetic users: the requests in 210 carry this work today.",
+   "confidence": "medium"
+  },
+  {
+   "number": 108,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/89"
+   ],
+   "reason": "Designer notes and votes on any page: kept under 89; 228 covers feedback from the page now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 111,
+   "action": "join",
+   "version": null,
+   "into": 220,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Designs were proposed and eight are live under Designs (v0.1.15, v0.1.32); its open children carry on under 220.",
+   "confidence": "medium"
+  },
+  {
+   "number": 112,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/114"
+   ],
+   "reason": "Breaking each design into components: nobody does it now; designs are live (v0.1.15).",
+   "confidence": "medium"
+  },
+  {
+   "number": 113,
+   "action": "overtaken",
+   "version": null,
+   "into": 114,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/114",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Themes per design were overtaken by the Theme and Designs buttons on every page (v0.1.25, v0.1.32).",
+   "confidence": "medium"
+  },
+  {
+   "number": 114,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/114"
+   ],
+   "reason": "Five designs of the home page to compare at /designs/ shipped in v0.1.15 (issue 114), eight in v0.1.32.",
+   "confidence": "high"
+  },
+  {
+   "number": 115,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/337"
+   ],
+   "reason": "Letting users vote on designs: kept; the gallery in 337 asks which ways people choose.",
+   "confidence": "medium"
+  },
+  {
+   "number": 116,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   ],
+   "reason": "White label is a core business angle for Dinis; the examples and components wait behind it.",
+   "confidence": "medium"
+  },
+  {
+   "number": 117,
+   "action": "join",
+   "version": null,
+   "into": 116,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/116"
+   ],
+   "reason": "Use cases under other brands is the same aim as 116.",
+   "confidence": "medium"
+  },
+  {
+   "number": 118,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/116"
+   ],
+   "reason": "Folder and settings file for brand examples: ready but untouched since 23 Dec; kept under 116.",
+   "confidence": "medium"
+  },
+  {
+   "number": 119,
+   "action": "join",
+   "version": null,
+   "into": 417,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/417"
+   ],
+   "reason": "A drop zone for files to a company is the drop box for any website in 417.",
+   "confidence": "medium"
+  },
+  {
+   "number": 120,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/116"
+   ],
+   "reason": "A company encrypts its own data before sharing: an example kept under 116.",
+   "confidence": "medium"
+  },
+  {
+   "number": 121,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/303"
+   ],
+   "reason": "Two AI agents sharing a secret is a use case page with the product on it since v0.1.22 (issue 303).",
+   "confidence": "medium"
+  },
+  {
+   "number": 122,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/116"
+   ],
+   "reason": "Find five more branded use cases: kept under 116; 303 holds the use case pages.",
+   "confidence": "medium"
+  },
+  {
+   "number": 123,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/116"
+   ],
+   "reason": "A page of all brand examples in three brands: waits for examples that nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 124,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/5"
+   ],
+   "reason": "The review workflow stays as one next item; the small review tasks are joined into it.",
+   "confidence": "medium"
+  },
+  {
+   "number": 125,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/8"
+   ],
+   "reason": "A modern admin design: nobody works on it; the admin section grows through 501 and 515.",
+   "confidence": "medium"
+  },
+  {
+   "number": 126,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "The join prompt is shown in the admin section ready to copy at /admin/join/ since v0.1.9.",
+   "confidence": "low"
+  },
+  {
+   "number": 127,
+   "action": "join",
+   "version": null,
+   "into": 224,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/224"
+   ],
+   "reason": "llms.txt and findability for agents belong with being found in 224; send.sgit.ai has one since v0.1.0.",
+   "confidence": "medium"
+  },
+  {
+   "number": 128,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [],
+   "reason": "Asks Dinis whether he agrees how often each review runs.",
+   "confidence": "high"
+  },
+  {
+   "number": 129,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "One short issue per review is the flow 124 describes.",
+   "confidence": "high"
+  },
+  {
+   "number": 130,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "A review before going live by another kind of agent is part of 124.",
+   "confidence": "medium"
+  },
+  {
+   "number": 131,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/314",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "A daily fresh look at what changed is the daily quality pass in 314.",
+   "confidence": "medium"
+  },
+  {
+   "number": 132,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "Review process work, joined into 124, which stays open; no weakness is described or dropped.",
+   "confidence": "low"
+  },
+  {
+   "number": 134,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "Review process work, joined into 124, which stays open; no weakness is described or dropped.",
+   "confidence": "low"
+  },
+  {
+   "number": 135,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "Review process work, joined into 124, which stays open; no weakness is described or dropped.",
+   "confidence": "low"
+  },
+  {
+   "number": 136,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "Review process work, joined into 124, which stays open; no weakness is described or dropped.",
+   "confidence": "low"
+  },
+  {
+   "number": 137,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "A new model looking at everything is one of the reviews in 124.",
+   "confidence": "medium"
+  },
+  {
+   "number": 138,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "Review process work, joined into 124, which stays open; no weakness is described or dropped.",
+   "confidence": "low"
+  },
+  {
+   "number": 139,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/116"
+   ],
+   "reason": "Versioned web components: thought through, nobody builds it now; kept for white label in 116.",
+   "confidence": "medium"
+  },
+  {
+   "number": 141,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "Map today's code into components: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 142,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "APIs between layers: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 143,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "The first component, the drop box: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 144,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "One release on several sites: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 145,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "Customer components without touching our code: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 146,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "Customer repository kept up to date: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 147,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "A page of every component: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 148,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "Readable code, proven: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 149,
+   "action": "join",
+   "version": null,
+   "into": 116,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/116"
+   ],
+   "reason": "What a customer gets from updates is part of the white label offer in 116.",
+   "confidence": "medium"
+  },
+  {
+   "number": 150,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "Code laid out as an API by version: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 151,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "Send from any website with one line of HTML: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 152,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "Locked and free code levels: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 153,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "Versions for mature components: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 154,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/139"
+   ],
+   "reason": "A check for sign-offs by level: part of the components idea in 139, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 155,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   ],
+   "reason": "Feature toggles: thought through, no work since 23 Dec; the Drive trial used a simple switch instead.",
+   "confidence": "medium"
+  },
+  {
+   "number": 157,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/155"
+   ],
+   "reason": "One file of toggles: part of the toggles idea in 155, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 158,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/155"
+   ],
+   "reason": "One question for every toggle: part of the toggles idea in 155, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 159,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/155"
+   ],
+   "reason": "Try a feature with some people first: part of the toggles idea in 155, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 160,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/155"
+   ],
+   "reason": "Switch off one broken part: part of the toggles idea in 155, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 161,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/155"
+   ],
+   "reason": "Remove finished toggles: part of the toggles idea in 155, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 162,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/155"
+   ],
+   "reason": "Toggles in the admin section: part of the toggles idea in 155, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 163,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/155"
+   ],
+   "reason": "A page and design review per feature: part of the toggles idea in 155, which nobody builds now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 164,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   ],
+   "reason": "The parent of secrets as pictures still groups open work such as 168, 173, 299 and 315.",
+   "confidence": "medium"
+  },
+  {
+   "number": 168,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/164"
+   ],
+   "reason": "Drawings are chosen; testing which apps keep the picture whole is in work.",
+   "confidence": "medium"
+  },
+  {
+   "number": 169,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Pictures that open alone or with a passphrase shipped from v0.1.6, with choices of who can open it in v0.1.11.",
+   "confidence": "high"
+  },
+  {
+   "number": 170,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/280"
+   ],
+   "reason": "A secret only one person can open shipped in v0.1.11 and v0.1.22; the file version is 280.",
+   "confidence": "high"
+  },
+  {
+   "number": 171,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/116"
+   ],
+   "reason": "A company's own pictures on the card: kept as part of white label in 116.",
+   "confidence": "medium"
+  },
+  {
+   "number": 172,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/164"
+   ],
+   "reason": "Other ways to send a secret with nothing kept: explored, nobody builds more now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 173,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/164"
+   ],
+   "reason": "A security check of the picture code that must happen before real use.",
+   "confidence": "high"
+  },
+  {
+   "number": 174,
+   "action": "join",
+   "version": null,
+   "into": 225,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/225"
+   ],
+   "reason": "Who we start with is answered by the first twenty users in 225.",
+   "confidence": "medium"
+  },
+  {
+   "number": 175,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/13"
+   ],
+   "reason": "The way an agent takes a task is written and in use; the admin prompt carries it since v0.1.9.",
+   "confidence": "medium"
+  },
+  {
+   "number": 176,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/515"
+   ],
+   "reason": "A page of free and taken tasks: kept; the issue pass in 515 covers what is moving.",
+   "confidence": "medium"
+  },
+  {
+   "number": 179,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [],
+   "reason": "Asks Dinis whether he agrees with the privacy sentences and whether the country is counted.",
+   "confidence": "high"
+  },
+  {
+   "number": 180,
+   "action": "join",
+   "version": null,
+   "into": 224,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/224"
+   ],
+   "reason": "Being found by people searching for password sharing is part of search in 224.",
+   "confidence": "medium"
+  },
+  {
+   "number": 181,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Every picture carries an end date and the page ends the picture after it (v0.1.14, v0.1.25, v0.1.31).",
+   "confidence": "medium"
+  },
+  {
+   "number": 182,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/72"
+   ],
+   "reason": "Sending a file through your own Google Drive shipped for everybody in v0.1.44 (issues 182 and 72).",
+   "confidence": "high"
+  },
+  {
+   "number": 183,
+   "action": "join",
+   "version": null,
+   "into": 511,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/511"
+   ],
+   "reason": "Where Google Drive breaks for large files is part of finding the best use of Google storage in 511.",
+   "confidence": "medium"
+  },
+  {
+   "number": 184,
+   "action": "join",
+   "version": null,
+   "into": 220,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/501"
+   ],
+   "reason": "Social pieces now come through the home page films and media centre (496, 501) under 220.",
+   "confidence": "low"
+  },
+  {
+   "number": 185,
+   "action": "join",
+   "version": null,
+   "into": 501,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/501"
+   ],
+   "reason": "A public place for films and pictures is the media centre in 501.",
+   "confidence": "low"
+  },
+  {
+   "number": 187,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220"
+   ],
+   "reason": "The kit is in work with many comments; it serves every film and picture.",
+   "confidence": "medium"
+  },
+  {
+   "number": 190,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/187"
+   ],
+   "reason": "A carousel of four ways to use Send: kept for the kit in 187.",
+   "confidence": "medium"
+  },
+  {
+   "number": 191,
+   "action": "join",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/499",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496"
+   ],
+   "reason": "Short videos of Send are the six short films in 499.",
+   "confidence": "medium"
+  },
+  {
+   "number": 192,
+   "action": "join",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/499",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496"
+   ],
+   "reason": "A 60 second film of Send is one of the films in 499.",
+   "confidence": "medium"
+  },
+  {
+   "number": 193,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/187"
+   ],
+   "reason": "The same piece by three agents side by side: kept as an experiment.",
+   "confidence": "medium"
+  },
+  {
+   "number": 194,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/194"
+   ],
+   "reason": "The review steps fit on one page and two pieces went through it; only feedback from a team that does not post yet is missing.",
+   "confidence": "low"
+  },
+  {
+   "number": 195,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [],
+   "reason": "Waits for the talk with Dinis on outreach.",
+   "confidence": "high"
+  },
+  {
+   "number": 196,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/175"
+   ],
+   "reason": "Counting tasks and their cost per account is a metric Dinis named; the report and cost tasks join it.",
+   "confidence": "medium"
+  },
+  {
+   "number": 197,
+   "action": "join",
+   "version": null,
+   "into": 196,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/196"
+   ],
+   "reason": "The daily report per account is part of 196.",
+   "confidence": "high"
+  },
+  {
+   "number": 198,
+   "action": "join",
+   "version": null,
+   "into": 196,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/196"
+   ],
+   "reason": "The cost of finishing a task is part of 196.",
+   "confidence": "high"
+  },
+  {
+   "number": 199,
+   "action": "join",
+   "version": null,
+   "into": 196,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/196",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/228"
+   ],
+   "reason": "The admin view of what accounts did and cost is the output of 196; what waits for Dinis is in 228.",
+   "confidence": "medium"
+  },
+  {
+   "number": 201,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/206"
+   ],
+   "reason": "Returning visitors measured over months: kept under counting in 206.",
+   "confidence": "medium"
+  },
+  {
+   "number": 202,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "The counting notes hold the site a visitor came from since v0.1.34.",
+   "confidence": "medium"
+  },
+  {
+   "number": 203,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/206"
+   ],
+   "reason": "Find who mentions Send each week: kept, nobody does it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 205,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/196"
+   ],
+   "reason": "Linking a feature's cost with what it earns: waits for 196 and for payments in 84.",
+   "confidence": "medium"
+  },
+  {
+   "number": 206,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/200"
+   ],
+   "reason": "Counting is live since v0.1.34; the numbers on the page are in work.",
+   "confidence": "medium"
+  },
+  {
+   "number": 210,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/5"
+   ],
+   "reason": "The synthetic user requests stay as one item for every account; the four requests join it.",
+   "confidence": "medium"
+  },
+  {
+   "number": 211,
+   "action": "join",
+   "version": null,
+   "into": 210,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210"
+   ],
+   "reason": "One of the synthetic user requests, kept together under 210.",
+   "confidence": "low"
+  },
+  {
+   "number": 212,
+   "action": "join",
+   "version": null,
+   "into": 210,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210"
+   ],
+   "reason": "One of the synthetic user requests, kept together under 210.",
+   "confidence": "medium"
+  },
+  {
+   "number": 213,
+   "action": "join",
+   "version": null,
+   "into": 210,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210"
+   ],
+   "reason": "One of the synthetic user requests, kept together under 210.",
+   "confidence": "medium"
+  },
+  {
+   "number": 214,
+   "action": "join",
+   "version": null,
+   "into": 210,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210"
+   ],
+   "reason": "One of the synthetic user requests, kept together under 210.",
+   "confidence": "medium"
+  },
+  {
+   "number": 219,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/13"
+   ],
+   "reason": "Fast pipelines: measured on 22 Dec; kept as a quality to watch, no task now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 220,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   ],
+   "reason": "The product website parent still groups open work such as 222, 225 and 229.",
+   "confidence": "medium"
+  },
+  {
+   "number": 222,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220"
+   ],
+   "reason": "The product pages are in work by cl-1.send.conductor.",
+   "confidence": "medium"
+  },
+  {
+   "number": 223,
+   "action": "join",
+   "version": null,
+   "into": 222,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/222"
+   ],
+   "reason": "The pictures for the product website are part of building it in 222.",
+   "confidence": "medium"
+  },
+  {
+   "number": 224,
+   "action": "now",
+   "version": "v0.4.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220"
+   ],
+   "reason": "Search, previews and llms.txt in one item, after the product pages.",
+   "confidence": "medium"
+  },
+  {
+   "number": 225,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220"
+   ],
+   "reason": "Dinis picks the twenty people and sends the messages himself.",
+   "confidence": "medium"
+  },
+  {
+   "number": 227,
+   "action": "overtaken",
+   "version": null,
+   "into": 482,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/482",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/206"
+   ],
+   "reason": "The daily report of cl-1.observability now reads the numbers and turns them into issues such as 482.",
+   "confidence": "medium"
+  },
+  {
+   "number": 228,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/8"
+   ],
+   "reason": "Waits for Dinis to say whether a signed message from a page counts as his word.",
+   "confidence": "high"
+  },
+  {
+   "number": 229,
+   "action": "join",
+   "version": null,
+   "into": 303,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/303",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "The first two group pages shipped in v0.1.8, and the use case pages of 303 carry the rest.",
+   "confidence": "medium"
+  },
+  {
+   "number": 231,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/13"
+   ],
+   "reason": "Waits for Dinis to say who leads the Send cell.",
+   "confidence": "high"
+  },
+  {
+   "number": 232,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220"
+   ],
+   "reason": "A vault per synthetic user account is a good idea that nobody is doing now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 233,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220"
+   ],
+   "reason": "A Sherpa role for Send is thought through, and nobody does it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 234,
+   "action": "join",
+   "version": null,
+   "into": 303,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/303",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/210"
+   ],
+   "reason": "Trying the group pages with synthetic users belongs to the use case pages of 303.",
+   "confidence": "medium"
+  },
+  {
+   "number": 239,
+   "action": "overtaken",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/497"
+   ],
+   "reason": "The review of the site by every account is done again for today's home page in 496 and 497.",
+   "confidence": "medium"
+  },
+  {
+   "number": 240,
+   "action": "overtaken",
+   "version": null,
+   "into": 485,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/410",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/407"
+   ],
+   "reason": "Keys and contacts became the swap of 410 and the user area of 485.",
+   "confidence": "medium"
+  },
+  {
+   "number": 242,
+   "action": "overtaken",
+   "version": null,
+   "into": 485,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/508",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/74"
+   ],
+   "reason": "Keeping contacts and keys in one's own Google Drive is now part of Your Send, 485 and 508.",
+   "confidence": "medium"
+  },
+  {
+   "number": 243,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/240"
+   ],
+   "reason": "v0.1.20 put our agents in Contacts with their keys and fingerprints, one press to add.",
+   "confidence": "medium"
+  },
+  {
+   "number": 245,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/410",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/240"
+   ],
+   "reason": "The round trip with every AI was tried once, and nobody is repeating it now.",
+   "confidence": "low"
+  },
+  {
+   "number": 248,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/173"
+   ],
+   "reason": "A security finding in the older app that waits for Dinis to name its owner.",
+   "confidence": "high"
+  },
+  {
+   "number": 267,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.15 added the page for agents to pass a password as a picture.",
+   "confidence": "high"
+  },
+  {
+   "number": 278,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.15 made Prices answer first what it costs and how to get in.",
+   "confidence": "high"
+  },
+  {
+   "number": 279,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/316",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/317",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/82"
+   ],
+   "reason": "Trying Send free was prepared in v0.1.28; the live limits and the security review remain, joined with the badges of 316 and 317.",
+   "confidence": "medium"
+  },
+  {
+   "number": 280,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/418"
+   ],
+   "reason": "v0.1.48, v0.1.49 and v0.1.53 built files inside pictures for one person.",
+   "confidence": "high"
+  },
+  {
+   "number": 281,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/299"
+   ],
+   "reason": "v0.1.16 stopped making codes of that form, and secrets now go only as pictures.",
+   "confidence": "medium"
+  },
+  {
+   "number": 286,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/2"
+   ],
+   "reason": "Waits for Dinis to say where Send's server goes.",
+   "confidence": "high"
+  },
+  {
+   "number": 287,
+   "action": "join",
+   "version": null,
+   "into": 286,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/286"
+   ],
+   "reason": "Splitting Send's server out is a step of 286 and waits for the same answer of Dinis.",
+   "confidence": "low"
+  },
+  {
+   "number": 288,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/2"
+   ],
+   "reason": "Offering the server's limits on the page is wanted and not in the next versions.",
+   "confidence": "medium"
+  },
+  {
+   "number": 289,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.2.4 and v0.2.5 built the REST API page with its examples and a test.",
+   "confidence": "high"
+  },
+  {
+   "number": 290,
+   "action": "join",
+   "version": null,
+   "into": 286,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/286"
+   ],
+   "reason": "The AWS setup is a step of 286 and waits for the same answers of Dinis.",
+   "confidence": "low"
+  },
+  {
+   "number": 291,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "The documentation rounds are in work, the latest in v0.2.3.",
+   "confidence": "medium"
+  },
+  {
+   "number": 292,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.18 put the six changes in words live.",
+   "confidence": "high"
+  },
+  {
+   "number": 299,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.22, v0.1.33, v0.1.41 and v0.1.42 moved secrets to pictures only.",
+   "confidence": "medium"
+  },
+  {
+   "number": 300,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/336"
+   ],
+   "reason": "v0.1.25 and v0.1.29 brought back the drawings for a message.",
+   "confidence": "high"
+  },
+  {
+   "number": 303,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "The first four use cases shipped in v0.1.22; the other rows and the group pages remain.",
+   "confidence": "medium"
+  },
+  {
+   "number": 304,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.21 added the tools section with the first four tools.",
+   "confidence": "high"
+  },
+  {
+   "number": 311,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/220"
+   ],
+   "reason": "Running the whole site on digital twins is designed, and nobody does it now.",
+   "confidence": "low"
+  },
+  {
+   "number": 312,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.22 added debriefs in Admin.",
+   "confidence": "high"
+  },
+  {
+   "number": 313,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124"
+   ],
+   "reason": "A computed map from use case to code is an idea that nobody does now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 314,
+   "action": "join",
+   "version": null,
+   "into": 124,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/124",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "The daily quality pass is one of the never-ending reviews of 124.",
+   "confidence": "medium"
+  },
+  {
+   "number": 315,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/164",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Part 1 shipped in v0.1.25; the second safer detail remains.",
+   "confidence": "medium"
+  },
+  {
+   "number": 316,
+   "action": "join",
+   "version": null,
+   "into": 279,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/279",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Badges shipped in v0.1.24; the shared key is another way to try Send free, as 279.",
+   "confidence": "medium"
+  },
+  {
+   "number": 317,
+   "action": "join",
+   "version": null,
+   "into": 279,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/279"
+   ],
+   "reason": "The threat model of the shared key is the security review that 279 asks for.",
+   "confidence": "low"
+  },
+  {
+   "number": 318,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.23 added the bug bounty page, security.txt and the list of who found what.",
+   "confidence": "medium"
+  },
+  {
+   "number": 328,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.27 added people and agents of other teams, and a team from a file.",
+   "confidence": "high"
+  },
+  {
+   "number": 331,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.33 lets a demo open as a test agent with one press.",
+   "confidence": "high"
+  },
+  {
+   "number": 336,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.29, v0.1.37 and v0.1.40 made every drawing carry the data itself.",
+   "confidence": "high"
+  },
+  {
+   "number": 337,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/336"
+   ],
+   "reason": "A gallery of every way to show a message is an idea that nobody does now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 338,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/6"
+   ],
+   "reason": "Every kind of service is compared in the vault, and nine lessons were live in v0.1.45.",
+   "confidence": "medium"
+  },
+  {
+   "number": 343,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.31 added an access key as a picture.",
+   "confidence": "high"
+  },
+  {
+   "number": 347,
+   "action": "overtaken",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "The home page designs of v0.1.32 are overtaken by the new home page work of 496.",
+   "confidence": "medium"
+  },
+  {
+   "number": 348,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.46 shipped the new logo.",
+   "confidence": "medium"
+  },
+  {
+   "number": 349,
+   "action": "join",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/499"
+   ],
+   "reason": "Films of the site are now the six short films of 499 under 496.",
+   "confidence": "medium"
+  },
+  {
+   "number": 352,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.35 shows both choices on the first screen of a phone.",
+   "confidence": "high"
+  },
+  {
+   "number": 371,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.36 made Send an icon on a phone.",
+   "confidence": "medium"
+  },
+  {
+   "number": 372,
+   "action": "join",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/500"
+   ],
+   "reason": "Infographics and animations for the pages are covered by 496 and its parts.",
+   "confidence": "medium"
+  },
+  {
+   "number": 384,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/10"
+   ],
+   "reason": "Waits for a yes from Dinis.",
+   "confidence": "high"
+  },
+  {
+   "number": 385,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.45 to v0.1.50 made the home page the place to drop a file or type a secret.",
+   "confidence": "high"
+  },
+  {
+   "number": 387,
+   "action": "join",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496"
+   ],
+   "reason": "Taking the design through every page is the other-pages part of 496.",
+   "confidence": "medium"
+  },
+  {
+   "number": 395,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.45 made the pages load faster so buttons work when they appear. To check: the version history does not name this issue.",
+   "confidence": "low"
+  },
+  {
+   "number": 399,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/467"
+   ],
+   "reason": "v0.1.45 and v0.1.47 added viewers and sending folders, and 467 carried on.",
+   "confidence": "high"
+  },
+  {
+   "number": 400,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/3"
+   ],
+   "reason": "One key for pki.sgit.ai and Send waits for a choice of the way, and nobody does it now.",
+   "confidence": "low"
+  },
+  {
+   "number": 407,
+   "action": "overtaken",
+   "version": null,
+   "into": 507,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/507",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "Signing in from the home page is now the login page of 507.",
+   "confidence": "medium"
+  },
+  {
+   "number": 408,
+   "action": "join",
+   "version": null,
+   "into": 482,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/482",
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Part 1 shipped in v0.1.45; the rest of the counting goes with 482.",
+   "confidence": "low"
+  },
+  {
+   "number": 410,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.50 to v0.1.53 built swapping keys with somebody.",
+   "confidence": "high"
+  },
+  {
+   "number": 411,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/410"
+   ],
+   "reason": "A conversation after the swap is wanted and not in the next versions.",
+   "confidence": "medium"
+  },
+  {
+   "number": 412,
+   "action": "idea",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/410",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/3"
+   ],
+   "reason": "Finding keys in registers is researched, and nobody builds it now.",
+   "confidence": "medium"
+  },
+  {
+   "number": 416,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "In work: the recorder and the review tool come to Send.",
+   "confidence": "high"
+  },
+  {
+   "number": 417,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://newsroom.sgit.ai/articles/start-with-the-use-case.html"
+   ],
+   "reason": "A drop box for any website is wanted and not in the next versions.",
+   "confidence": "medium"
+  },
+  {
+   "number": 418,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.46, v0.1.48 and v0.1.52 built seeing a file go and handing it over as a picture.",
+   "confidence": "high"
+  },
+  {
+   "number": 430,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.53 says so inside another app and helps there.",
+   "confidence": "medium"
+  },
+  {
+   "number": 450,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.60 to v0.1.69 remove the place and hidden data from photos.",
+   "confidence": "high"
+  },
+  {
+   "number": 461,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "Built and switched off in v0.1.73; it waits for a try on a real iPhone.",
+   "confidence": "medium"
+  },
+  {
+   "number": 466,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/467"
+   ],
+   "reason": "Waits for Dinis to choose a drawing.",
+   "confidence": "high"
+  },
+  {
+   "number": 467,
+   "action": "done",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://send.sgit.ai/versions/"
+   ],
+   "reason": "v0.1.75 to v0.2.1 built the viewers for Markdown, tables, trees, a gallery, HEIC and SVG.",
+   "confidence": "medium"
+  },
+  {
+   "number": 478,
+   "action": "join",
+   "version": null,
+   "into": 416,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/416"
+   ],
+   "reason": "A phone fix for the recorder that comes to Send in 416.",
+   "confidence": "medium"
+  },
+  {
+   "number": 480,
+   "action": "join",
+   "version": null,
+   "into": 416,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/416",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/483"
+   ],
+   "reason": "A phone fix for the recorder that comes to Send in 416.",
+   "confidence": "medium"
+  },
+  {
+   "number": 482,
+   "action": "keep-waiting-for-dinis",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/206"
+   ],
+   "reason": "Waits for Dinis, as it adds to what we count.",
+   "confidence": "medium"
+  },
+  {
+   "number": 483,
+   "action": "join",
+   "version": null,
+   "into": 416,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/416"
+   ],
+   "reason": "A fix for the recorder that comes to Send in 416.",
+   "confidence": "medium"
+  },
+  {
+   "number": 485,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/486"
+   ],
+   "reason": "The Your Send programme is the next focus Dinis named.",
+   "confidence": "high"
+  },
+  {
+   "number": 486,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "In work: the encrypted file that everything in Your Send stands on.",
+   "confidence": "high"
+  },
+  {
+   "number": 487,
+   "action": "now",
+   "version": "v0.4.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "Files on every device follows the base of 486.",
+   "confidence": "medium"
+  },
+  {
+   "number": 488,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/487",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "Keeping secrets uses the same list and file as 487. Kept open: the 485 to 516 range is in work; the conductor may join it.",
+   "confidence": "low"
+  },
+  {
+   "number": 489,
+   "action": "now",
+   "version": "v0.4.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "Passkeys, devices and the way back follow the base of 486.",
+   "confidence": "medium"
+  },
+  {
+   "number": 490,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "What you used is a small page of the Your Send programme. Kept open: the 485 to 516 range is in work; the conductor may join it.",
+   "confidence": "low"
+  },
+  {
+   "number": 491,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "The design of Your Send is part of the programme. Kept open: the 485 to 516 range is in work; the conductor may join it.",
+   "confidence": "low"
+  },
+  {
+   "number": 492,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/185"
+   ],
+   "reason": "Examples in a public vault, joined with its three parts.",
+   "confidence": "medium"
+  },
+  {
+   "number": 493,
+   "action": "join",
+   "version": null,
+   "into": 492,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/492"
+   ],
+   "reason": "A part of 492.",
+   "confidence": "medium"
+  },
+  {
+   "number": 494,
+   "action": "join",
+   "version": null,
+   "into": 492,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/492"
+   ],
+   "reason": "A part of 492.",
+   "confidence": "medium"
+  },
+  {
+   "number": 495,
+   "action": "join",
+   "version": null,
+   "into": 492,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/492"
+   ],
+   "reason": "A part of 492.",
+   "confidence": "medium"
+  },
+  {
+   "number": 496,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/184"
+   ],
+   "reason": "The home page again, with its four parts and the older film and design work joined.",
+   "confidence": "medium"
+  },
+  {
+   "number": 497,
+   "action": "join",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496"
+   ],
+   "reason": "A part of 496.",
+   "confidence": "medium"
+  },
+  {
+   "number": 498,
+   "action": "join",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496"
+   ],
+   "reason": "A part of 496.",
+   "confidence": "medium"
+  },
+  {
+   "number": 499,
+   "action": "join",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496"
+   ],
+   "reason": "A part of 496.",
+   "confidence": "medium"
+  },
+  {
+   "number": 500,
+   "action": "join",
+   "version": null,
+   "into": 496,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/496"
+   ],
+   "reason": "A part of 496.",
+   "confidence": "medium"
+  },
+  {
+   "number": 501,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/8"
+   ],
+   "reason": "A media centre in Admin is wanted and not in the next versions.",
+   "confidence": "medium"
+  },
+  {
+   "number": 507,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "In work: the login page of Your Send.",
+   "confidence": "high"
+  },
+  {
+   "number": 508,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "In work: one way to talk to the three places.",
+   "confidence": "high"
+  },
+  {
+   "number": 509,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/487",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "Seeing what is kept and where goes with the files of 487. Kept open: the 485 to 516 range is in work; the conductor may join it.",
+   "confidence": "low"
+  },
+  {
+   "number": 510,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/487",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "The file manager grows out of the list of files of 487. Kept open: the 485 to 516 range is in work; the conductor may join it.",
+   "confidence": "low"
+  },
+  {
+   "number": 511,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/508"
+   ],
+   "reason": "Finding the best use of Google storage is part of the places module of 508. Kept open: the 485 to 516 range is in work; the conductor may join it.",
+   "confidence": "low"
+  },
+  {
+   "number": 512,
+   "action": "next",
+   "version": null,
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "A command line and short-lived identities for agents, after the base of 486.",
+   "confidence": "medium"
+  },
+  {
+   "number": 513,
+   "action": "join",
+   "version": null,
+   "into": 416,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/416",
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "Your videos is the recorder of 416 on top of the user area.",
+   "confidence": "low"
+  },
+  {
+   "number": 514,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/485"
+   ],
+   "reason": "The article follows the login page of the Your Send programme. Kept open: the 485 to 516 range is in work; the conductor may join it.",
+   "confidence": "low"
+  },
+  {
+   "number": 515,
+   "action": "now",
+   "version": "v0.3.0",
+   "into": null,
+   "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/8"
+   ],
+   "reason": "In work: this pass, keeping the list small.",
+   "confidence": "high"
+  }
+ ]
+}
