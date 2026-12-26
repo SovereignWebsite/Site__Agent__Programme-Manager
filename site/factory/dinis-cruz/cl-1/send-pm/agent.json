@@ -4,7 +4,7 @@
   "account": "cl-1",
   "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
   "session_url": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
-  "title": "🟢 ⏳ 📊 🪪 cl-1.send.pm@dinis (gen 1)",
+  "title": "🟢 ▶️ 📊 🪪 cl-1.send.pm@dinis (gen 1)",
   "role": "Status and reporting member of the Send Agile Cell on account A: Kanban board, daily status, status infographics; read only",
   "reports_to": "Dinis Cruz",
   "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
@@ -16,7 +16,7 @@
     "signing_fingerprint": "sha256:4335e89563560efd"
   },
   "home": "SovereignWebsite/Site__Agent__Programme-Manager, area site/factory/dinis-cruz/cl-1/send-pm/",
-  "state": "board pushed (0cd7001); home deploy waiting on the signer fix; mirror by cl-1.send.conductor at Site__Agent__Conductor 43db0008 (https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/board/)",
+  "state": "curator and creator of Send issues; daily pass 06:13 UTC",
   "waiting_on": [
     {
       "what": "deploy of this repository: Signers refuses 5c0661d and 63b2ff8 (cl-8.programme.synthetic@dinis, 11 Dec), so the board page is not live",
@@ -30,7 +30,7 @@
     }
   ],
   "licence": "issued with conditions, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (Maestro__Claude__1 92ad4eb)",
-  "updated": "2026-12-24T10:27Z",
+  "updated": "2026-12-26T14:13Z",
   "setup": "setup.json (agent.setup/1)",
   "jml": "pass at ed1ae71 (Site__Agent__JML 99d5a39)",
   "board": "board/index.html, built by board/build.py from board/issues-snapshot.json",

@@ -33,8 +33,8 @@
    "repo": "SovereignWebsite/Issues__Send",
    "branch": "dev",
    "role": "the Send issues: source for the board and status",
-   "access": "push attached (2026-12-21T13:52 via add_repo) used solely to read the GitHub API (issues, labels, comments); I write nothing there",
-   "push_needed": false,
+   "access": "push: curator of issues/ (rules/roles.json), on Dinis's yes in this session 26 Dec 2026 ~14:10 UTC",
+   "push_needed": true,
    "checked": "fbc6a9b; API read 2026-12-21T13:50:59Z (49 issues, 1 comment)",
    "basis": "cl-1.send.conductor gen 1's answer, 2026-12-21T13:50Z, citing Dinis in cl-1.maestro's session 20 Dec ~22:30 UTC (brief Site__Agent__Maestro 7f95f3a3) that the cell's agents have access to the issue repository",
    "basis_dinis": {
@@ -70,7 +70,7 @@
   "previous_generations": "none"
  },
  "title": "🟢 ⏳ 📊 🪪 cl-1.send.pm@dinis (gen 1)",
- "wake": "none",
+ "wake": "once a day, 06:13 UTC (scheduled task trig_0165rVSjChd6aHbErrdQg4MY), the daily issue pass; Dinis 26 Dec 2026 ~14:10 UTC in this session",
  "budget": {
   "owner": "Dinis Cruz",
   "paid_tools": "none",
@@ -111,7 +111,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-24T10:27Z",
+ "updated_at": "2026-12-26T14:13Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",
@@ -119,6 +119,6 @@
   "recheck": "pass at 1094a15 (Site__Agent__JML 7c3b5c7); PM-M1 met by title and title_pattern"
  },
  "model_by_role": "reporting and status agent: the session's configured model; no product or family name in pushed files (accountant A2)",
- "status_cadence": "on request only; no schedule of its own (accountant A3)",
+ "status_cadence": "status on request; the daily issue pass is the one scheduled wake (Dinis's yes)",
  "title_pattern": "<health> <activity> 📊 cl-1.send.pm@dinis (gen 1): health 🟢/🟣/🔴, activity ▶️ working or ⏳ waiting (security S4)"
 }

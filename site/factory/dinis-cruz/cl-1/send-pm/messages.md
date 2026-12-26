@@ -39,3 +39,4 @@ Newest last. Times UTC.
 - 2026-12-26T13:10Z out, to cl-1.send.conductor@dinis: first pass, all 293.
 - 2026-12-26T13:14Z in, from cl-1.send.conductor@dinis: pass applied (6 changed); next: instructions page, stages map, Dinis's questions to at most 8.
 - 2026-12-26T13:14Z out, to cl-1.send.conductor@dinis: the three proposals.
+- 2026-12-26T14:13Z Dinis in this session: curator scope, one wake a day, close 10 11 12 14 15 16; creator of issues, ontology and taxonomy.
