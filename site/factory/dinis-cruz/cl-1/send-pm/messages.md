@@ -45,3 +45,4 @@ Newest last. Times UTC.
 - 2026-12-26T14:19Z Issues__Send cbb1d61: maturity on 57 open issues; taxonomy proposal taken in by the conductor (d9dc2df).
 - 2026-12-26T14:20Z in, from cl-1.licence-to-operate@dinis: licence v2 issued (49714ea); no task ids in public files.
 - 2026-12-27T06:17Z daily pass; out, to cl-1.send.conductor@dinis: counts.
+- 2026-12-27T17:00Z in, from cl-1.send.conductor@dinis: at the next pass, check open issues against PRINCIPLES.md (486 first).

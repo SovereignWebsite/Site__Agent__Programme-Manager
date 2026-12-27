@@ -5,8 +5,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Set-up: key 0f4c345 pushed; area and index.json entry in the next push; JML joiner review (cl-1.jml gen 9) and licence (cl-1.licence-to-operate gen 4) to ask.
-- First product: the Kanban board page in this area, from SovereignWebsite/Issues__Send (read only), styled on cl-1.send.conductor's workflow/index.html.
+- Role: curator and creator of Send issues in SovereignWebsite/Issues__Send (issues/ only), daily pass 06:13 UTC; licence v2 in licence/licence.json.
+- Next daily pass (28 Dec): read https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md and list open issues that go against it (one account, words to remember, a passkey, recovery), #486 and its sub-issues first; tell cl-1.send.conductor which to close or change (asked 27 Dec 17:00Z).
+- Asked of the conductor: filers to add now or next when they file.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
