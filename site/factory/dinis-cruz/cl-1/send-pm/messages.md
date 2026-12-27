@@ -44,3 +44,4 @@ Newest last. Times UTC.
 - 2026-12-26T14:19Z in, from cl-1.jml@dinis gen 9: mover check at c75ce4e pass, both events read at source (JML 1749bd2).
 - 2026-12-26T14:19Z Issues__Send cbb1d61: maturity on 57 open issues; taxonomy proposal taken in by the conductor (d9dc2df).
 - 2026-12-26T14:20Z in, from cl-1.licence-to-operate@dinis: licence v2 issued (49714ea); no task ids in public files.
+- 2026-12-27T06:17Z daily pass; out, to cl-1.send.conductor@dinis: counts.

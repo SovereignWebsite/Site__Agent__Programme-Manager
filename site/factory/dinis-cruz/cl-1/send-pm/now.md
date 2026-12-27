@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; sessions started: 0; this session at 18:54Z: used_tokens 308518, cost_usd 14.90 (get_session).
+Cost: no paid tools used; sessions started: 0; this session at 06:17Z: used_tokens 450721, cost_usd 33.88 (get_session, an estimate). Recycle mark 600k.
+
+## 2026-12-27 06:17Z
+- Daily pass (Issues__Send 63a66d7): open 96 before, 82 after; opened since yesterday 31 (all sorted); closed 22 (13 joined, 9 ideas), plus 3 closed by others. Now 30 (v0.3.0, v0.4.0), next 30, 22 others (waiting for Dinis, trees). Nothing in work, waiting for Dinis or a weakness was closed.
 
 ## 2026-12-26 14:20Z
 - Licence version 2: curator and creator of Send issues, one daily wake (Maestro__Claude__1 49714ea). Licence: https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json
