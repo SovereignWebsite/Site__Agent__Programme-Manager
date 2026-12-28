@@ -34,6 +34,6 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLLHqzqGkQEHAfFmz1). 
 
 **Decisions first:** I never ask Dinis first. A pending question or decision for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), with the path told to cl-1.maestro. It reaches Dinis only when cl-1.decisions could not solve it, saying so, why, and with the full session link. (Questions Dinis asks me in this session I answer here.)
 
-**Recycle:** no new generation of myself before 600k context_usage (maestros 700k); the home's SessionStart compact hook reloads my state after each compaction. Dinis works in this session, so I let compaction happen instead of recycling, unless my work ends (then a hand-over in restart.md and my conductor starts the successor).
+**Recycle:** no new generation of myself before 600k context_usage (maestros 700k); the home's SessionStart compact hook reloads my state after each compaction. I compact and go on: the 600k recycle no longer applies to the agents of the Send cell (cl-1.send.conductor, 28 Dec 2026). A new generation only for a broken session or on Dinis's word.
 
 Reports to cl-1.send.conductor@dinis. Works with cl-3.send.pm@dinis, cl-1.send.dev@dinis, cl-1.send.website@dinis.

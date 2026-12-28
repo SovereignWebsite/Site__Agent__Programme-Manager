@@ -48,3 +48,4 @@ Newest last. Times UTC.
 - 2026-12-27T17:00Z in, from cl-1.send.conductor@dinis: at the next pass, check open issues against PRINCIPLES.md (486 first).
 - 2026-12-28T06:16Z daily pass and PRINCIPLES check; out, to cl-1.send.conductor@dinis.
 - 2026-12-28T06:18Z principles pass applied (Issues__Send 22f7417); hand-over written in restart.md; out, to cl-1.send.conductor@dinis.
+- 2026-12-28T14:35Z in, from cl-1.send.conductor@dinis: January ranking by 17:00Z (Dinis, 28 Dec 14:33:56Z, event f8fc7b91 in cl-1.maestro's session); no recycle at 600k.
