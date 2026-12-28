@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; sessions started: 0; this session at 06:16Z: used_tokens 473921, cost_usd 42.00 (get_session, an estimate). Recycle mark 600k: hand-over before then.
+Cost: no paid tools used; sessions started: 0; this session at 15:03Z: used_tokens 540044, cost_usd 57.69 (get_session, an estimate). Per pass: 27 Dec and 28 Dec each about 8 to 9 USD by the change between readings (A1, weekly to the conductor). Compact and go on.
+
+## 2026-12-28 15:03Z
+- Re-parenting done on GitHub (12 issues to 1, 173, 222, 521). Account C's licence conditions PM1 to PM4, PMA4 to PMA6 answered (7b6dfb8); A1 cost line here.
 
 ## 2026-12-28 14:41Z
 - January ranking for the conductor: january.md (94 open at d9c4c6f; 20 tasks to start with no question; what only Dinis can answer; close or park). Read by a sub-agent, spot-checked: one claim corrected (549).
