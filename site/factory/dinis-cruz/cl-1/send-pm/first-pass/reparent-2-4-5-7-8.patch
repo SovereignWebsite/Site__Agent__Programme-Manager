@@ -1,0 +1,402 @@
+From 30e547e1836c2f792fc3bae7eac8a3d4dfbf2b98 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 28 Dec 2026 14:47:26 +0000
+Subject: [PATCH] Re-parent the open children of 2, 4, 5, 7 and 8 before they
+ close (515)
+
+18, 286, 288, 210, 124, 521, 515 to send-1; 23 to send-173 (stays open); 291, 492 to send-222; 228, 501 to send-521. Agreed by cl-1.send.conductor, 28 Dec 2026.
+
+Agent: cl-1.send.pm@dinis
+Account: DinisCruz
+Claude-Session: https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1
+Licence: https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ issues/send-124/README.md  | 2 +-
+ issues/send-124/issue.json | 4 ++--
+ issues/send-18/README.md   | 2 +-
+ issues/send-18/issue.json  | 4 ++--
+ issues/send-210/README.md  | 2 +-
+ issues/send-210/issue.json | 4 ++--
+ issues/send-228/README.md  | 4 ++--
+ issues/send-228/issue.json | 4 ++--
+ issues/send-23/README.md   | 2 +-
+ issues/send-23/issue.json  | 4 ++--
+ issues/send-286/README.md  | 4 ++--
+ issues/send-286/issue.json | 4 ++--
+ issues/send-288/README.md  | 4 ++--
+ issues/send-288/issue.json | 4 ++--
+ issues/send-291/README.md  | 4 ++--
+ issues/send-291/issue.json | 4 ++--
+ issues/send-492/README.md  | 2 +-
+ issues/send-492/issue.json | 4 ++--
+ issues/send-501/README.md  | 2 +-
+ issues/send-501/issue.json | 4 ++--
+ issues/send-515/README.md  | 2 +-
+ issues/send-515/issue.json | 4 ++--
+ issues/send-521/README.md  | 2 +-
+ issues/send-521/issue.json | 4 ++--
+ 24 files changed, 40 insertions(+), 40 deletions(-)
+
+diff --git a/issues/send-124/README.md b/issues/send-124/README.md
+index f0bfdf3..c1ff0db 100644
+--- a/issues/send-124/README.md
++++ b/issues/send-124/README.md
+@@ -1,7 +1,7 @@
+ # 124: Reviews that never stop: code, quality and security, with fresh eyes each time
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-5](../send-5/README.md) / **send-124**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-1](../send-1/README.md) / **send-124**<br>
+ > **[Comment on issue #124](https://github.com/SovereignWebsite/Issues__Send/issues/124)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-124/)
+ <!-- /nav -->
+ 
+diff --git a/issues/send-124/issue.json b/issues/send-124/issue.json
+index cfa129f..6ff11d0 100644
+--- a/issues/send-124/issue.json
++++ b/issues/send-124/issue.json
+@@ -18,8 +18,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-5",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/5"
++   "target": "send-1",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-18/README.md b/issues/send-18/README.md
+index 837ec4d..71348d4 100644
+--- a/issues/send-18/README.md
++++ b/issues/send-18/README.md
+@@ -1,7 +1,7 @@
+ # 18: Large files in the client (presigned multipart; server route exists)
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-2](../send-2/README.md) / **send-18**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-1](../send-1/README.md) / **send-18**<br>
+ > **[Comment on issue #18](https://github.com/SovereignWebsite/Issues__Send/issues/18)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-18/)
+ <!-- /nav -->
+ 
+diff --git a/issues/send-18/issue.json b/issues/send-18/issue.json
+index 8a5194c..67e6d80 100644
+--- a/issues/send-18/issue.json
++++ b/issues/send-18/issue.json
+@@ -21,8 +21,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-2",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/2"
++   "target": "send-1",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-210/README.md b/issues/send-210/README.md
+index 9a0e54e..e742468 100644
+--- a/issues/send-210/README.md
++++ b/issues/send-210/README.md
+@@ -1,7 +1,7 @@
+ # 210: Requests for synthetic users: what to try, and what to look at, for any account
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-5](../send-5/README.md) / **send-210**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-1](../send-1/README.md) / **send-210**<br>
+ > **[Comment on issue #210](https://github.com/SovereignWebsite/Issues__Send/issues/210)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-210/)
+ <!-- /nav -->
+ 
+diff --git a/issues/send-210/issue.json b/issues/send-210/issue.json
+index b5936b4..05dab4e 100644
+--- a/issues/send-210/issue.json
++++ b/issues/send-210/issue.json
+@@ -20,8 +20,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-5",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/5"
++   "target": "send-1",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-228/README.md b/issues/send-228/README.md
+index 91141e3..dd802cd 100644
+--- a/issues/send-228/README.md
++++ b/issues/send-228/README.md
+@@ -1,13 +1,13 @@
+ # 228: Feedback from the page: Dinis writes on any page, and the agents get it
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-8](../send-8/README.md) / **send-228**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-521](../send-521/README.md) / **send-228**<br>
+ > **[Comment on issue #228](https://github.com/SovereignWebsite/Issues__Send/issues/228)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-228/)
+ <!-- /nav -->
+ 
+ > **For Dinis, by voice:** When a message from the page has your signature, may agents act on it as your word? The proposal is under "To decide".
+ 
+-Part of [send-8](../send-8/), the admin section.
++Part of [send-521](../send-521/README.md), the admin section.
+ 
+ ## Why
+ 
+diff --git a/issues/send-228/issue.json b/issues/send-228/issue.json
+index c9492a9..f4fbecc 100644
+--- a/issues/send-228/issue.json
++++ b/issues/send-228/issue.json
+@@ -18,8 +18,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-8",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/8"
++   "target": "send-521",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/521"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-23/README.md b/issues/send-23/README.md
+index fb4dd35..e4f4868 100644
+--- a/issues/send-23/README.md
++++ b/issues/send-23/README.md
+@@ -1,7 +1,7 @@
+ # 23: Client loaded with Subresource Integrity; no api-base override in a release
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-2](../send-2/README.md) / **send-23**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-173](../send-173/README.md) / **send-23**<br>
+ > **[Comment on issue #23](https://github.com/SovereignWebsite/Issues__Send/issues/23)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-23/)
+ <!-- /nav -->
+ 
+diff --git a/issues/send-23/issue.json b/issues/send-23/issue.json
+index 3cf0ace..1475f1e 100644
+--- a/issues/send-23/issue.json
++++ b/issues/send-23/issue.json
+@@ -21,8 +21,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-2",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/2"
++   "target": "send-173",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/173"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-286/README.md b/issues/send-286/README.md
+index 15bd5b8..6c08807 100644
+--- a/issues/send-286/README.md
++++ b/issues/send-286/README.md
+@@ -1,11 +1,11 @@
+ # 286: Bring the older Send's code into our repositories, and retire it when everything is here
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-2](../send-2/README.md) / **send-286**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-1](../send-1/README.md) / **send-286**<br>
+ > **[Comment on issue #286](https://github.com/SovereignWebsite/Issues__Send/issues/286)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-286/)
+ <!-- /nav -->
+ 
+-Part of [send-2](../send-2/), which says that send.sgit.ai does at least what the older Send does.
++Part of [send-1](../send-1/README.md), which says that send.sgit.ai does at least what the older Send does.
+ 
+ **In one line:** send.sgit.ai becomes the official Send. The code that is still in the older project comes over, part by part. When nothing is missing, the older project is retired.
+ 
+diff --git a/issues/send-286/issue.json b/issues/send-286/issue.json
+index 776872a..9b104ce 100644
+--- a/issues/send-286/issue.json
++++ b/issues/send-286/issue.json
+@@ -21,8 +21,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-2",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/2"
++   "target": "send-1",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-288/README.md b/issues/send-288/README.md
+index a821909..84d079f 100644
+--- a/issues/send-288/README.md
++++ b/issues/send-288/README.md
+@@ -1,11 +1,11 @@
+ # 288: What the server can limit, and our page does not offer: map it, then build it
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-2](../send-2/README.md) / **send-288**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-1](../send-1/README.md) / **send-288**<br>
+ > **[Comment on issue #288](https://github.com/SovereignWebsite/Issues__Send/issues/288)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-288/)
+ <!-- /nav -->
+ 
+-Part of [send-2](../send-2/).
++Part of [send-1](../send-1/README.md).
+ 
+ **In one line:** the server can already limit how often and how long a file can be fetched. Our page offers a small part of it.
+ 
+diff --git a/issues/send-288/issue.json b/issues/send-288/issue.json
+index dfa7ab4..43618f9 100644
+--- a/issues/send-288/issue.json
++++ b/issues/send-288/issue.json
+@@ -21,8 +21,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-2",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/2"
++   "target": "send-1",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-291/README.md b/issues/send-291/README.md
+index af04179..c1b9f70 100644
+--- a/issues/send-291/README.md
++++ b/issues/send-291/README.md
+@@ -1,12 +1,12 @@
+ # 291: The documentation of Send: one complete site, looked after in rounds until it is good
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-7](../send-7/README.md) / **send-291**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-222](../send-222/README.md) / **send-291**<br>
+ > **[Comment on issue #291](https://github.com/SovereignWebsite/Issues__Send/issues/291)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-291/)<br>
+ > Pages: [work/cl-2/README.md](work/cl-2/README.md) · [work/cl-2/live-v0.2.0/README.md](work/cl-2/live-v0.2.0/README.md) · [work/cl-2/short-lists/README.md](work/cl-2/short-lists/README.md)
+ <!-- /nav -->
+ 
+-Part of [send-7](../send-7/). It is a task that comes back: **one round every time, until the table is green.**
++Part of [send-222](../send-222/README.md). It is a task that comes back: **one round every time, until the table is green.**
+ 
+ **In one line:** everything about Send in one place, in the right order, true, and tried.
+ 
+diff --git a/issues/send-291/issue.json b/issues/send-291/issue.json
+index 3994b34..0685826 100644
+--- a/issues/send-291/issue.json
++++ b/issues/send-291/issue.json
+@@ -19,8 +19,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-7",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/7"
++   "target": "send-222",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/222"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-492/README.md b/issues/send-492/README.md
+index eb10d26..7e4b0eb 100644
+--- a/issues/send-492/README.md
++++ b/issues/send-492/README.md
+@@ -1,7 +1,7 @@
+ # 492: Examples that one can open: files and pictures in a public vault, and pages that show them in action
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-7](../send-7/README.md) / **send-492**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-222](../send-222/README.md) / **send-492**<br>
+ > **[Comment on issue #492](https://github.com/SovereignWebsite/Issues__Send/issues/492)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-492/)
+ <!-- /nav -->
+ 
+diff --git a/issues/send-492/issue.json b/issues/send-492/issue.json
+index f1794d3..cf10323 100644
+--- a/issues/send-492/issue.json
++++ b/issues/send-492/issue.json
+@@ -20,8 +20,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-7",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/7"
++   "target": "send-222",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/222"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-501/README.md b/issues/send-501/README.md
+index b6f2418..64aed8c 100644
+--- a/issues/send-501/README.md
++++ b/issues/send-501/README.md
+@@ -1,7 +1,7 @@
+ # 501: The media centre: see, review and download every film, picture and animation, in the admin section
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-8](../send-8/README.md) / **send-501**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-521](../send-521/README.md) / **send-501**<br>
+ > **[Comment on issue #501](https://github.com/SovereignWebsite/Issues__Send/issues/501)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-501/)<br>
+ > Pages: [work/cl-2/README.md](work/cl-2/README.md) · [work/cl-2-films/README.md](work/cl-2-films/README.md) · [work/cl-2-voice/README.md](work/cl-2-voice/README.md)
+ <!-- /nav -->
+diff --git a/issues/send-501/issue.json b/issues/send-501/issue.json
+index afa0803..bed336a 100644
+--- a/issues/send-501/issue.json
++++ b/issues/send-501/issue.json
+@@ -20,8 +20,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-8",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/8"
++   "target": "send-521",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/521"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-515/README.md b/issues/send-515/README.md
+index f80ec51..22bcb48 100644
+--- a/issues/send-515/README.md
++++ b/issues/send-515/README.md
+@@ -1,7 +1,7 @@
+ # 515: Make the list of issues small, and keep it small: a pass every day, by an agent of its own
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-8](../send-8/README.md) / **send-515**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-1](../send-1/README.md) / **send-515**<br>
+ > **[Comment on issue #515](https://github.com/SovereignWebsite/Issues__Send/issues/515)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-515/)
+ <!-- /nav -->
+ 
+diff --git a/issues/send-515/issue.json b/issues/send-515/issue.json
+index be6395a..66959fd 100644
+--- a/issues/send-515/issue.json
++++ b/issues/send-515/issue.json
+@@ -20,8 +20,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-8",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/8"
++   "target": "send-1",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   }
+  ],
+  "properties": {
+diff --git a/issues/send-521/README.md b/issues/send-521/README.md
+index 6260834..f026a1c 100644
+--- a/issues/send-521/README.md
++++ b/issues/send-521/README.md
+@@ -1,7 +1,7 @@
+ # 521: The admin section as a control centre: one menu, one frame, and what needs you on the first screen
+ 
+ <!-- nav: made by nav.py, do not edit by hand -->
+-> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-8](../send-8/README.md) / **send-521**<br>
++> [All issues](https://sovereignwebsite.github.io/Issues__Send/) / Part of [send-1](../send-1/README.md) / **send-521**<br>
+ > **[Comment on issue #521](https://github.com/SovereignWebsite/Issues__Send/issues/521)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Send/issues/send-521/)<br>
+ > Pages: [work/cg-1.send.design/README.md](work/cg-1.send.design/README.md) · [work/cl-2.send.conductor/README.md](work/cl-2.send.conductor/README.md)
+ <!-- /nav -->
+diff --git a/issues/send-521/issue.json b/issues/send-521/issue.json
+index 8565f0a..13dfa52 100644
+--- a/issues/send-521/issue.json
++++ b/issues/send-521/issue.json
+@@ -21,8 +21,8 @@
+  "links": [
+   {
+    "verb": "part-of",
+-   "target": "send-8",
+-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/8"
++   "target": "send-1",
++   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1"
+   }
+  ],
+  "properties": {
+-- 
+2.43.0
+
