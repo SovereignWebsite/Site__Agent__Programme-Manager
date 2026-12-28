@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 0; this session at 06:16Z: used_tokens 473921, cost_usd 42.00 (get_session, an estimate). Recycle mark 600k: hand-over before then.
 
+## 2026-12-28 14:41Z
+- January ranking for the conductor: january.md (94 open at d9c4c6f; 20 tasks to start with no question; what only Dinis can answer; close or park). Read by a sub-agent, spot-checked: one claim corrected (549).
+
 ## 2026-12-28 06:16Z
 - Daily pass (Issues__Send 16b10e4): open 92 before, 82 after; opened since yesterday 15 (all sorted); closed 10 by me (9 joined, 1 idea) and 5 by others. Now 30 (605 added), next 30 plus 6 trees. PRINCIPLES.md check: 489 to close (overtaken by 605), 486, 507, 485, 488, 74, 164, 315, 512 to change; sent to the conductor.
 
