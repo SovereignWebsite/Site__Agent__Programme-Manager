@@ -99,7 +99,8 @@
  "licence": {
   "file": "site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json",
   "version": 2,
-  "state": "issued: curator and creator of Send issues, one daily wake; cl-1.maestro, Site__Agent__Maestro__Claude__1 49714ea, sha256 fdf42fb65ac017e4; version 1 (92ad4eb) superseded"
+  "state": "issued: curator and creator of Send issues, one daily wake; cl-1.maestro, Site__Agent__Maestro__Claude__1 49714ea, sha256 fdf42fb65ac017e4; version 1 (92ad4eb) superseded",
+  "recheck": "28 Dec 2026: account C's conditions PMA4 to PMA6, PM1 to PM4, A1 met (Site__Agent__Licence-to-Operate af29e6f)"
  },
  "credentials_used": {
   "used": [
@@ -119,7 +120,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-28T14:59Z",
+ "updated_at": "2026-12-28T15:06Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",

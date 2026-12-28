@@ -52,3 +52,4 @@ Newest last. Times UTC.
 - 2026-12-28T14:46Z in, from cl-1.send.conductor@dinis: ranking linked on #175, dinis:voice removed from 11, closes wait for Issues__Send repair. Out: new parents for the children of 2, 4, 5, 7, 8.
 - 2026-12-28T14:59Z in, from cl-1.send.conductor@dinis: patch applies; account C review conditions PM1 to PM4, PMA4 to PMA6. Answered in role.md, setup.json, agent.json.
 - 2026-12-28T15:03Z in, from cl-1.licence-to-operate@dinis: account C's second look; out: commit ids.
+- 2026-12-28T15:06Z in, from cl-1.licence-to-operate@dinis: re-check met (PMA4 to PMA6, PM1 to PM4, A1), af29e6f; licence v2 stands.
