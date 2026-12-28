@@ -6,7 +6,8 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - Role: curator and creator of Send issues in SovereignWebsite/Issues__Send (issues/ only), daily pass 06:13 UTC; licence v2 in licence/licence.json.
-- Next daily pass (28 Dec): read https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md and list open issues that go against it (one account, words to remember, a passkey, recovery), #486 and its sub-issues first; tell cl-1.send.conductor which to close or change (asked 27 Dec 17:00Z).
+- PRINCIPLES.md check done 28 Dec (sent to the conductor): 489 overtaken by 605; 486, 507, 485, 488, 74, 164, 315, 512 to change. Apply what the conductor agrees.
+- Recycle near: 474k of 600k on 28 Dec; write the hand-over below before 600k and tell cl-1.send.conductor.
 - Asked of the conductor: filers to add now or next when they file.
 
 ## After every compaction

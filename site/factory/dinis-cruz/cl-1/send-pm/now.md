@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; sessions started: 0; this session at 06:17Z: used_tokens 450721, cost_usd 33.88 (get_session, an estimate). Recycle mark 600k.
+Cost: no paid tools used; sessions started: 0; this session at 06:16Z: used_tokens 473921, cost_usd 42.00 (get_session, an estimate). Recycle mark 600k: hand-over before then.
+
+## 2026-12-28 06:16Z
+- Daily pass (Issues__Send 16b10e4): open 92 before, 82 after; opened since yesterday 15 (all sorted); closed 10 by me (9 joined, 1 idea) and 5 by others. Now 30 (605 added), next 30 plus 6 trees. PRINCIPLES.md check: 489 to close (overtaken by 605), 486, 507, 485, 488, 74, 164, 315, 512 to change; sent to the conductor.
 
 ## 2026-12-27 06:17Z
 - Daily pass (Issues__Send 63a66d7): open 96 before, 82 after; opened since yesterday 31 (all sorted); closed 22 (13 joined, 9 ideas), plus 3 closed by others. Now 30 (v0.3.0, v0.4.0), next 30, 22 others (waiting for Dinis, trees). Nothing in work, waiting for Dinis or a weakness was closed.
