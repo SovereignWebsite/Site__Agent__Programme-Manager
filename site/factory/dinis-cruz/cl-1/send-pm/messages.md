@@ -47,3 +47,4 @@ Newest last. Times UTC.
 - 2026-12-27T06:17Z daily pass; out, to cl-1.send.conductor@dinis: counts.
 - 2026-12-27T17:00Z in, from cl-1.send.conductor@dinis: at the next pass, check open issues against PRINCIPLES.md (486 first).
 - 2026-12-28T06:16Z daily pass and PRINCIPLES check; out, to cl-1.send.conductor@dinis.
+- 2026-12-28T06:18Z principles pass applied (Issues__Send 22f7417); hand-over written in restart.md; out, to cl-1.send.conductor@dinis.
