@@ -18,7 +18,7 @@
  },
  "relayed_intent": "Dinis, 20 Dec, relayed in the start prompt and the conductor's now.md: \"it shouldn't be you, because you need to keep your bandwidth clean\" (a status and Kanban agent he talks to instead of the conductor)",
  "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev 53b0ffe, site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.pm-gen1.md",
- "lane": "Read only, then report: Kanban board page, daily status on request, and hand-drawn SVG status infographics of the Send work, from Issues__Send, members' areas and git history.",
+ "lane": "Two parts: report (Kanban board, status on request, status decks and infographics, read from Issues__Send, members' areas and git history) and curate the Send issues (curator and creator in Issues__Send, issues/ only, one daily pass). Writes only in its own area, its folder in the cell's site, and Issues__Send dev issues/ plus the GitHub issues; never main, never a release.",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
  "home_repository": {
@@ -119,7 +119,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-28T14:35Z",
+ "updated_at": "2026-12-28T14:59Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",
@@ -129,5 +129,6 @@
  },
  "model_by_role": "reporting and status agent: the session's configured model; no product or family name in pushed files (accountant A2)",
  "status_cadence": "status on request; the daily issue pass is the one scheduled wake (Dinis's yes)",
- "title_pattern": "<health> <activity> 📊 cl-1.send.pm@dinis (gen 1): health 🟢/🟣/🔴, activity ▶️ working or ⏳ waiting (security S4)"
+ "title_pattern": "<health> <activity> 📊 cl-1.send.pm@dinis (gen 1): health 🟢/🟣/🔴, activity ▶️ working or ⏳ waiting (security S4)",
+ "schedule_exception": "One daily wake at 06:13 UTC for the issue pass, Dinis in this session, event e72cf9d2-9862-8681-9cb1-74ebd8c0d899 (26 Dec 2026 14:10:39Z): an exception to the router rule on schedules; repointing it needs Dinis's yes"
 }

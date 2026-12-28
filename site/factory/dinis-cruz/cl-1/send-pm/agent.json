@@ -5,7 +5,7 @@
   "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
   "session_url": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
   "title": "🟢 ▶️ 📊 🪪 cl-1.send.pm@dinis (gen 1)",
-  "role": "Status and reporting member of the Send Agile Cell on account A: Kanban board, daily status, status infographics; read only",
+  "role": "Status and reporting member of the Send Agile Cell on account A, and curator and creator of the Send issues (Issues__Send issues/ only, one daily pass)",
   "reports_to": "Dinis Cruz",
   "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
   "twin": "cl-3.send.pm@dinis (curates the issue tree; I report)",
@@ -30,7 +30,7 @@
     }
   ],
   "licence": "issued with conditions, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (Maestro__Claude__1 92ad4eb)",
-  "updated": "2026-12-26T14:13Z",
+  "updated": "2026-12-28T14:59Z",
   "setup": "setup.json (agent.setup/1)",
   "jml": "pass at ed1ae71 (Site__Agent__JML 99d5a39)",
   "board": "board/index.html, built by board/build.py from board/issues-snapshot.json",

@@ -50,3 +50,4 @@ Newest last. Times UTC.
 - 2026-12-28T06:18Z principles pass applied (Issues__Send 22f7417); hand-over written in restart.md; out, to cl-1.send.conductor@dinis.
 - 2026-12-28T14:35Z in, from cl-1.send.conductor@dinis: January ranking by 17:00Z (Dinis, 28 Dec 14:33:56Z, event f8fc7b91 in cl-1.maestro's session); no recycle at 600k.
 - 2026-12-28T14:46Z in, from cl-1.send.conductor@dinis: ranking linked on #175, dinis:voice removed from 11, closes wait for Issues__Send repair. Out: new parents for the children of 2, 4, 5, 7, 8.
+- 2026-12-28T14:59Z in, from cl-1.send.conductor@dinis: patch applies; account C review conditions PM1 to PM4, PMA4 to PMA6. Answered in role.md, setup.json, agent.json.
