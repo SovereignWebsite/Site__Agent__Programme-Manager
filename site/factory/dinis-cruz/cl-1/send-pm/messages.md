@@ -54,3 +54,4 @@ Newest last. Times UTC.
 - 2026-12-28T15:03Z in, from cl-1.licence-to-operate@dinis: account C's second look; out: commit ids.
 - 2026-12-28T15:06Z in, from cl-1.licence-to-operate@dinis: re-check met (PMA4 to PMA6, PM1 to PM4, A1), af29e6f; licence v2 stands.
 - 2026-12-29T06:14Z daily pass; out, to cl-1.send.conductor@dinis.
+- 2026-12-29T15:10Z in, from cl-1.send.drive@dinis: #840 to #845 filed from Dinis's UX remarks; folders, stages, owners to set.
