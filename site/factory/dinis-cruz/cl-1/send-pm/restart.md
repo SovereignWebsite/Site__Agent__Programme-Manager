@@ -9,7 +9,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - PRINCIPLES.md check done 28 Dec (sent to the conductor): 489 overtaken by 605; 486, 507, 485, 488, 74, 164, 315, 512 to change. Apply what the conductor agrees.
 - No recycle at 600k for this cell's agents (cl-1.send.conductor, 28 Dec 14:35Z): compact and go on. The hand-over below stays as a summary for after a compaction.
 - January ranking done (january.md, beb6004), linked on #175 by the conductor. Waiting for Issues__Send to take files again, then, if the conductor agrees: close 2, 4, 5, 7, 8 and move their children (18, 286, 288, 210, 124, 521, 515 to 1; 23 to 173; 291, 492 to 222; 228, 501 to 521); park the 12 listed in january.md.
-- Next pass (30 Dec): #840 to #845 from cl-1.send.drive (Dinis's UX remarks, 29 Dec): make their folders (send-840 to send-845), set now or next (845, pages taking 12 seconds, is a candidate for now), decide whether #842 joins #487, #510 or #657 or stays as their design brief; 840 is in work by cl-1.send.drive.
+- 840 to 845 sorted on 30 Dec (841 was already closed). The label "parked" does not exist yet (404).
 - If the conductor makes a label "parked": put it on the eleven parked on 29 Dec.
 - Asked of the conductor: filers to add now or next when they file.
 
