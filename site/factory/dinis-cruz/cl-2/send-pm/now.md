@@ -2,6 +2,12 @@
 
 Newest first. Times UTC, from date -u.
 
+## 2026-12-31 17:48Z
+- Compaction at 17:48Z (tokens before and after not known: get_session showed 0 used).
+- The report is sent to cl-2.send.conductor. Not yet ready to say taken over.
+- Signers and Pages are red on every push here. Signers accepts my commits; it refuses 5c0661d and 63b2ff8 (cl-8.programme.synthetic). So nothing new reaches the live site.
+- Waiting: my key in rules/roles.json (not there at 17:48Z), my licence, and who wakes me.
+
 ## 2026-12-31 17:46Z
 - The first pass is on paper: first-pass.md (15 folders tried on a local branch, both checkers clean; 5 closes, each with a question first).
 - The hand-overs against the issues: handover-check.md (30 tasks with no issue; usage not checked, its hand-overs are sealed).
