@@ -99,7 +99,7 @@
  "licence": {
   "file": "site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json",
   "version": 2,
-  "state": "issued: curator and creator of Send issues, one daily wake; wording amended 31 Dec 2026 (cl-1.maestro, Site__Agent__Maestro__Claude__1 31d259c, sha256 874fe927078fd69d)",
+  "state": "issued: curator and creator of Send issues, one daily wake; wording amended 31 Dec 2026 (31d259c); repositories condition added 31 Dec 2026 (cl-1.maestro, Site__Agent__Maestro__Claude__1 cc30af6, sha256 eb9b363926c83c9a)",
   "recheck": "28 Dec 2026: account C's conditions PMA4 to PMA6, PM1 to PM4, A1 met (Site__Agent__Licence-to-Operate af29e6f)"
  },
  "credentials_used": {
