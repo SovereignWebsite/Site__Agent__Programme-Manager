@@ -2,7 +2,10 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at 19:58 UTC, 31 December 2026: 7.03 USD since 17:39 UTC (an estimate of the platform, not a bill), 216,113 tokens of context. Pushes today: 8 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at 19:58 UTC, 31 December 2026: 7.03 USD since 17:39 UTC (an estimate of the platform, not a bill), 216,113 tokens of context. Pushes today: 9 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2026-12-31 20:00Z
+- The conditions of cl-2.abp answered: the lane in role.md, secrets_incidents in setup.json (none: looked through my commits and this session's record for the usual forms of keys and tokens).
 
 ## 2026-12-31 19:59Z
 - The licence is drafted (Site__Agent__Licence-to-Operate 4145b60). Conditions of cl-2.jml (J1 to J3) and cl-2.accountant (C1 to C3) answered in setup.json, role.md and here.

@@ -64,7 +64,7 @@
   "cost_line": "now.md, at the top, from get_session, with the time, the tokens and the pushes"
  },
  "licence": {
-  "state": "draft, not issued: Site__Agent__Licence-to-Operate 4145b60; reviews by cl-2.jml and cl-2.accountant with conditions, answered in the commit of this change"
+  "state": "draft, not issued: Site__Agent__Licence-to-Operate 4145b60; conditions of cl-2.jml and cl-2.accountant answered in 16fd53b, of cl-2.abp (Site__Agent__ABP e5d7a76) in the commit after it"
  },
  "credentials_used": {
   "used": [
@@ -73,11 +73,12 @@
   "rule": "by name only; nothing else that is present is used"
  },
  "memory": "never Claude's memory; my state lives in this area",
- "updated_at": "2026-12-31T19:59Z",
+ "updated_at": "2026-12-31T20:00Z",
  "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
  "wake_cost": {
   "per_wake": "not measured yet: no pass has run. The first one is measured with get_session before and after, and written in now.md",
   "per_day": "at most one pass a day, so the same",
   "basis": "Dinis said yes to 'one pass a day' as my job (b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20, point 2, the page licences.md in Site__Agent__Conductor 2f7602d6). That page names no price, so this is not a yes to a timed wake with its price"
- }
+ },
+ "secrets_incidents": []
 }
