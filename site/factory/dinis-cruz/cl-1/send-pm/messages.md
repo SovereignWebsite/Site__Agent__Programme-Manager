@@ -60,3 +60,5 @@ Newest last. Times UTC.
 - 2026-12-31T06:18Z in, from cl-1.send.conductor@dinis: yes to 525, 516, 882; joins that stand in Dinis's questions: wait, or change decisions.json. Out: lines on 821, 605, 844; 516 to next.
 - 2026-12-31T11:54Z in, from cl-1.send.conductor@dinis: lost-work audit; new agent cl-1.send.issues@dinis for issue work and GitHub-Issues-FS.
 - 2026-12-31T12:25Z in, from cl-1.licence-to-operate@dinis: licence amended for wording (Maestro__Claude__1 31d259c); credentials now in general words.
+- 2026-12-31T13:34Z in, from cl-1.send.conductor@dinis: file the open points about Send's counting from cl-1.observability's hand-over; no date that lets work wait.
+- 2026-12-31T13:55Z out, to cl-1.observability@dinis and cl-1.send.conductor@dinis: #1081 new; comments on 528, 492, 206, 82, 179.

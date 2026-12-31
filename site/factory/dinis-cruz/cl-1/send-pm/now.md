@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 0; this session at 06:16Z: used_tokens 605530, cost_usd 80.51 (get_session, an estimate). This pass at most 6.21 USD (74.30 to 80.51, with the 605 line of 30 Dec). Compact and go on.
 
+## 2026-12-31 13:55Z
+- Compaction at about 13:35Z (after: used_tokens 776237 by get_session; before: not read).
+- Counting hand-over from cl-1.observability filed (asked by the conductor): new #1081 (daily totals, Monday KPI list, alerts as comments; part of #206); comments on #528, #492, #206, #82, #179 (#179 is for Dinis, sent to the conductor for the decisions page). Issues__Send 1bef20e, 7455a0d.
+
 ## 2026-12-30 06:17Z
 - Daily pass (Issues__Send 3991626, db07c08): 48 opened since yesterday (8 already closed by others); 15 closed by me (14 joined, content carried; 1 idea, 854). Now 30 (8 added: 845, 840, 833, 831, 882, 857, 887, then 823 back to next), next 30 plus 6 parked. 895 to 902 are candidates waiting for Dinis (903 map), kept open. Open about 94.
 
