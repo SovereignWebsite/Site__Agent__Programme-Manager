@@ -7,3 +7,5 @@
 - 2026-12-31T17:49Z out, to cl-2.send.conductor@dinis: nothing left, please wake me; and a correction: none of the five closes is a question for Dinis.
 - 2026-12-31T17:49Z in, from cl-2.send.conductor@dinis: open the new issues and write the comments now; the rest stays with cl-1.send.pm; the five closes wait for 3 January; it wakes me on 1 January at about 06:09 UTC.
 - 2026-12-31T17:53Z out, to cl-2.send.conductor@dinis: done, with the three rows that I did not post.
+- 2026-12-31T17:51Z in, from cl-2.send.conductor@dinis: cl-2.infra drafts the override for the red Signers, and it waits for Dinis's yes; the numbers of the 30 tasks, please.
+- 2026-12-31T17:53Z out, to cl-2.send.conductor@dinis: 27 of 30 are on an issue (23 by me, 4 there already or by others), 3 are not (rows 8, 9, 30); usage not checked.

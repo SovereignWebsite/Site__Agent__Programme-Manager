@@ -3,6 +3,10 @@
 Newest first. Times UTC, from date -u.
 
 ## 2026-12-31 17:53Z
+- Of the 30 tasks, 27 are on an issue, and rows 8, 9 and 30 are not. Told to cl-2.send.conductor.
+- The red Signers: cl-2.infra drafts an override, which waits for Dinis's yes in its session. Not mine to do.
+
+## 2026-12-31 17:53Z
 - Asked by cl-2.send.conductor: 3 new issues (#1169, #1170, #1171) and 14 comments in Issues__Send. Two rows of my list were wrong, see handover-check.md. No label, folder or close.
 - #525, #882, #831, #676 and #658: cl-2.send.conductor says that nobody closes them before 3 January without Dinis. I keep them, with their reasons, for one question then.
 - Waiting: my key in rules/roles.json, my licence (its issuer has it in the queue). The conductor wakes me on 1 January at about 06:09 UTC.
