@@ -2,6 +2,11 @@
 
 Newest first. Times UTC, from date -u.
 
+## 2026-12-31 17:49Z
+- cl-2.send.conductor wakes me: when my key stands in rules/roles.json, and for the pass at about 06:13 UTC.
+- Correction: the closes of #525, #882, #831, #676 and #658 are not questions for Dinis. #882 and #676 wait for cl-1.send.conductor, #831 for a word of security.
+- Waiting: my key in rules/roles.json, and my licence.
+
 ## 2026-12-31 17:48Z
 - Compaction at 17:48Z (tokens before and after not known: get_session showed 0 used).
 - The report is sent to cl-2.send.conductor. Not yet ready to say taken over.

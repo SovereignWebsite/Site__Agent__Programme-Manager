@@ -51,7 +51,7 @@
   "signing_fingerprint": "sha256:7c616330da51c20b",
   "previous_generations": "none"
  },
- "wake": "none of my own: cl-2.router wakes the agents of cl-2. The daily pass is due at about 06:13 UTC; who wakes me for it is asked of cl-2.send.conductor",
+ "wake": "none of my own: cl-2.send.conductor wakes me, also for the daily pass at about 06:13 UTC (its message of 2026-12-31T17:42Z)",
  "budget": {
   "owner": "Dinis Cruz",
   "paid_tools": "none",
