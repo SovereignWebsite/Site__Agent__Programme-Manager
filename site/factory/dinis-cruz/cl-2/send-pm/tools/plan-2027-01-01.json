@@ -1,0 +1,166 @@
+{
+ "1149": {
+  "parent": 521,
+  "stage": "next",
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "next"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1151": {
+  "parent": 821,
+  "stage": null,
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "dinis:voice"
+  ],
+  "maker": "unknown"
+ },
+ "1152": {
+  "parent": 1109,
+  "stage": "next",
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "next",
+   "dinis:computer"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1153": {
+  "parent": 1109,
+  "stage": null,
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1154": {
+  "parent": 1109,
+  "stage": "next",
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "next"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1155": {
+  "parent": 1109,
+  "stage": null,
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1156": {
+  "parent": 1108,
+  "stage": null,
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "dinis:voice"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1157": {
+  "parent": 1109,
+  "stage": "next",
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "next"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1158": {
+  "parent": 1077,
+  "stage": null,
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "dinis:computer"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1159": {
+  "parent": 1109,
+  "stage": null,
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1160": {
+  "parent": 1109,
+  "stage": "next",
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "next"
+  ],
+  "maker": "cl-1.send.issues@dinis"
+ },
+ "1162": {
+  "parent": 511,
+  "stage": "next",
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "next",
+   "dinis:computer"
+  ],
+  "maker": "cl-1.send.drive@dinis"
+ },
+ "1163": {
+  "parent": 605,
+  "stage": "next",
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "next"
+  ],
+  "maker": "cl-1.send.drive@dinis"
+ },
+ "1164": {
+  "parent": 936,
+  "stage": "next",
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "next"
+  ],
+  "maker": "unknown"
+ },
+ "1165": {
+  "parent": 222,
+  "stage": "next",
+  "labels": [
+   "area:site",
+   "kind:product",
+   "platform:any",
+   "next"
+  ],
+  "maker": "unknown"
+ }
+}

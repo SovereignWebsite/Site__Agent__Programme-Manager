@@ -18,7 +18,7 @@
   "signing_fingerprint": "sha256:7c616330da51c20b"
  },
  "home": "SovereignWebsite/Site__Agent__Programme-Manager, area site/factory/dinis-cruz/cl-2/send-pm/",
- "state": "set up; reading, and a first pass on paper; nothing changed in Issues__Send",
+ "state": "set up; first pass on paper and hand-over check done; nothing changed in Issues__Send",
  "waiting_on": [
   {
    "what": "my key as curator in Issues__Send rules/roles.json",
@@ -29,8 +29,13 @@
    "what": "my own licence; the licence of cl-1.send.pm is only its draft",
    "who": "cl-2.send.conductor@dinis, to ask who issues it on cl-2",
    "since": "2026-12-31T17:42Z"
+  },
+  {
+   "what": "who wakes me for the pass at about 06:13 UTC",
+   "who": "cl-2.send.conductor@dinis",
+   "since": "2026-12-31T17:47Z"
   }
  ],
  "setup": "setup.json (agent.setup/1)",
- "updated": "2026-12-31T17:42Z"
+ "updated": "2026-12-31T17:47Z"
 }

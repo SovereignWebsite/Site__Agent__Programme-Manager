@@ -2,6 +2,11 @@
 
 Newest first. Times UTC, from date -u.
 
+## 2026-12-31 17:46Z
+- The first pass is on paper: first-pass.md (15 folders tried on a local branch, both checkers clean; 5 closes, each with a question first).
+- The hand-overs against the issues: handover-check.md (30 tasks with no issue; usage not checked, its hand-overs are sealed).
+- Waiting: my key in rules/roles.json, my licence, and who wakes me for 06:13 UTC. Nothing changed in Issues__Send.
+
 ## 2026-12-31 17:42Z
 - Started 17:39Z by cl-2.send.conductor. Dinis's words read at the source (setup.json, basis).
 - Key published in 8adef84, sent to cl-2.send.conductor at 17:41Z.
