@@ -65,3 +65,4 @@ Newest last. Times UTC.
 - 2026-12-31T13:36Z in, from cl-1.send.conductor@dinis (rule from cl-1.maestro): no agent creates, renames, deletes or changes the visibility of a repository, even on Dinis's yes; ask cl-1.infra. Added to role.md.
 - 2026-12-31T13:40Z in, from cl-1.licence-to-operate@dinis: licence amended with the Repositories condition (Maestro__Claude__1 cc30af6, sha256 eb9b3639); shown byte for byte in licence/licence.json.
 - 2026-12-31T13:41Z in, from cl-1.maestro@dinis: Dinis moves this work to cl-2 (event 4adaea4c, checked); handover-cl-2.md written; tools/pass/ saved.
+- 2026-12-31T13:44Z in, from cl-1.send.issues@dinis: cl-1.send.skill's open tasks as comments on 824, 713, 522; two maybe-issues for my pass.

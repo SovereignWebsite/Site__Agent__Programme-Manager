@@ -97,6 +97,7 @@ Written 31 Dec 2026 by cl-1.send.pm@dinis (gen 1, session_018yvwtLLHqzqGkQEHAfFm
 - **Re-parenting from january.md:** waits for the conductor. Close 2, 4, 5, 7 and 8 and move their children as listed there.
 - **The "parked" label** does not exist. If the conductor makes it, put it on the parked issues.
 - **PRINCIPLES.md changes** (28 Dec): apply what the conductor agrees.
+- **From cl-1.send.skill's hand-over** (filed by cl-1.send.issues on #824, #713, #522): decide whether the kit's first push (was #826) and "Kind 9, an answer of RiskMandate as a picture" need issues of their own again (#824 comment 8255640331).
 
 ## Where the rest is
 

@@ -6,6 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - Moving to cl-2 (Dinis, 31 Dec 13:40:55Z, in cl-1.maestro's session): handover-cl-2.md. The 06:13Z pass stays on until cl-2.send.pm's first good pass; archived after it writes "taken over".
+- Next pass: decide whether the kit's first push (was #826) and "Kind 9, an answer of RiskMandate as a picture" get issues of their own again; both in #824 comment 8255640331 (cl-1.send.issues, 31 Dec, from cl-1.send.skill's hand-over; comments on 824, 713, 522).
 - Role: curator and creator of Send issues in SovereignWebsite/Issues__Send (issues/ only), daily pass 06:13 UTC; licence v2 in licence/licence.json (repositories condition, cc30af6, sha256 eb9b3639).
 - PRINCIPLES.md check done 28 Dec (sent to the conductor): 489 overtaken by 605; 486, 507, 485, 488, 74, 164, 315, 512 to change. Apply what the conductor agrees.
 - No recycle at 600k for this cell's agents (cl-1.send.conductor, 28 Dec 14:35Z): compact and go on. The hand-over below stays as a summary for after a compaction.
