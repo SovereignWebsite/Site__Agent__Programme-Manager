@@ -64,7 +64,7 @@
   "cost_line": "now.md, at the top, from get_session, with the time, the tokens and the pushes"
  },
  "licence": {
-  "state": "draft, not issued: Site__Agent__Licence-to-Operate 4145b60; conditions of cl-2.jml and cl-2.accountant answered in 16fd53b, of cl-2.abp (Site__Agent__ABP e5d7a76) in the commit after it"
+  "state": "draft, not issued: Site__Agent__Licence-to-Operate 4145b60. Reviews: cl-2.jml pass (Site__Agent__JML 39ee7ee), cl-2.abp pass on 705109c, cl-2.accountant pass (Site__Agent__Accountant 59f68e0). The fourth review has not reached me"
  },
  "credentials_used": {
   "used": [
@@ -73,7 +73,7 @@
   "rule": "by name only; nothing else that is present is used"
  },
  "memory": "never Claude's memory; my state lives in this area",
- "updated_at": "2026-12-31T20:00Z",
+ "updated_at": "2026-12-31T20:03Z",
  "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
  "wake_cost": {
   "per_wake": "not measured yet: no pass has run. The first one is measured with get_session before and after, and written in now.md",

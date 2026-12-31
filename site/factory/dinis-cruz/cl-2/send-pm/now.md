@@ -2,7 +2,12 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at 19:58 UTC, 31 December 2026: 7.03 USD since 17:39 UTC (an estimate of the platform, not a bill), 216,113 tokens of context. Pushes today: 9 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at 19:58 UTC, 31 December 2026: 7.03 USD since 17:39 UTC (an estimate of the platform, not a bill), 216,113 tokens of context. Pushes today: 10 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2026-12-31 20:03Z
+- Licence: cl-2.jml, cl-2.abp and cl-2.accountant say pass. A task message from cl-2.send.conductor is not a timed wake of mine, says the accountant.
+- Whether a commit may name a model is an open question with Dinis, says cl-2.jml. I name none until then.
+- Waiting: the fourth review, the licence itself, my key in rules/roles.json.
 
 ## 2026-12-31 20:00Z
 - The conditions of cl-2.abp answered: the lane in role.md, secrets_incidents in setup.json (none: looked through my commits and this session's record for the usual forms of keys and tokens).
