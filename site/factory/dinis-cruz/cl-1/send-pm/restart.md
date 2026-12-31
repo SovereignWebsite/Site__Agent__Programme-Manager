@@ -13,6 +13,8 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - If the conductor makes a label "parked": put it on the eleven parked on 29 Dec.
 - Close 525 after 31 Dec (its deadline), and 882 when its reviews are in (agreed with the conductor 31 Dec).
 - Rule: an issue that stands in an open question to Dinis (decisions page, decisions/decisions.json in the conductor's area) is not joined until the answer is there, or the conductor changes the link in the same pass. A joined issue that waits for Dinis is named at the top of its target with "waits for Dinis".
+- New agent cl-1.send.issues@dinis (31 Dec, Dinis's wish for focused issue work): it has the way of working with issues and GitHub-Issues-FS (the curator tool); I keep the daily pass, the order of what comes first and the reports. It writes to settle the border; tell it what the lost-work audit finds.
+- Lost work: audit of PRs taken in since 20 Dec with a site patch, for the conductor before 18:42Z (31 Dec).
 - Asked of the conductor: filers to add now or next when they file.
 
 ## After every compaction
