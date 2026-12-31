@@ -11,6 +11,8 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - January ranking done (january.md, beb6004), linked on #175 by the conductor. Waiting for Issues__Send to take files again, then, if the conductor agrees: close 2, 4, 5, 7, 8 and move their children (18, 286, 288, 210, 124, 521, 515 to 1; 23 to 173; 291, 492 to 222; 228, 501 to 521); park the 12 listed in january.md.
 - 840 to 845 sorted on 30 Dec (841 was already closed). The label "parked" does not exist yet (404).
 - If the conductor makes a label "parked": put it on the eleven parked on 29 Dec.
+- Close 525 after 31 Dec (its deadline), and 882 when its reviews are in (agreed with the conductor 31 Dec).
+- Rule: an issue that stands in an open question to Dinis (decisions page, decisions/decisions.json in the conductor's area) is not joined until the answer is there, or the conductor changes the link in the same pass. A joined issue that waits for Dinis is named at the top of its target with "waits for Dinis".
 - Asked of the conductor: filers to add now or next when they file.
 
 ## After every compaction

@@ -57,3 +57,4 @@ Newest last. Times UTC.
 - 2026-12-29T15:10Z in, from cl-1.send.drive@dinis: #840 to #845 filed from Dinis's UX remarks; folders, stages, owners to set.
 - 2026-12-30T06:17Z daily pass 30 Dec; out, to cl-1.send.conductor@dinis.
 - 2026-12-31T06:16Z daily pass 31 Dec; out, to cl-1.send.conductor@dinis.
+- 2026-12-31T06:18Z in, from cl-1.send.conductor@dinis: yes to 525, 516, 882; joins that stand in Dinis's questions: wait, or change decisions.json. Out: lines on 821, 605, 844; 516 to next.
