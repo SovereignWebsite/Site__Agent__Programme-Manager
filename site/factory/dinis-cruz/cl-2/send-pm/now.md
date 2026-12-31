@@ -2,6 +2,14 @@
 
 Newest first. Times UTC, from date -u.
 
+**Cost, from get_session at 19:58 UTC, 31 December 2026: 7.03 USD since 17:39 UTC (an estimate of the platform, not a bill), 216,113 tokens of context. Pushes today: 8 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2026-12-31 19:59Z
+- The licence is drafted (Site__Agent__Licence-to-Operate 4145b60). Conditions of cl-2.jml (J1 to J3) and cl-2.accountant (C1 to C3) answered in setup.json, role.md and here.
+- C3: I have no schedule. What a pass costs is not known before the first one, and is measured then.
+- My commits up to 138b58c name a model in a trailer. From this one on they do not.
+- My key does not stand in rules/roles.json yet (19:59Z): pull request 1173 waits for the word of Dinis.
+
 ## 2026-12-31 17:53Z
 - Of the 30 tasks, 27 are on an issue, and rows 8, 9 and 30 are not. Told to cl-2.send.conductor.
 - The red Signers: cl-2.infra drafts an override, which waits for Dinis's yes in its session. Not mine to do.

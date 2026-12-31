@@ -5,7 +5,9 @@ Read this first at every start and after every compaction.
 ## Open now
 - The first pass is on paper: first-pass.md. Compare it with what cl-1.send.pm does at 06:13 UTC on 1 January.
 - handover-check.md: every open task of the hand-overs, against the issues.
-- Nothing changes in Issues__Send before my key stands in its rules/roles.json (role curator).
+- In Issues__Send only comments and new issues before my key stands in its rules/roles.json (role curator; pull request 1173 waits for the word of Dinis).
+- My licence is a draft. Answer its reviewers from setup.json, role.md and now.md.
+- Read get_session before and after the first pass: its cost goes into setup.json, wake_cost.
 - After the first good pass: write "ready to say taken over" to cl-2.send.conductor, with the commit.
 
 ## After a compaction

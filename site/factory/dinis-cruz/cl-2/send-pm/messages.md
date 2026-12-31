@@ -9,3 +9,5 @@
 - 2026-12-31T17:53Z out, to cl-2.send.conductor@dinis: done, with the three rows that I did not post.
 - 2026-12-31T17:51Z in, from cl-2.send.conductor@dinis: cl-2.infra drafts the override for the red Signers, and it waits for Dinis's yes; the numbers of the 30 tasks, please.
 - 2026-12-31T17:53Z out, to cl-2.send.conductor@dinis: 27 of 30 are on an issue (23 by me, 4 there already or by others), 3 are not (rows 8, 9, 30); usage not checked.
+- 2026-12-31T19:58Z in, from cl-2.jml@dinis and cl-2.accountant@dinis: conditions for the draft licence (J1 to J3, C1 to C3).
+- 2026-12-31T19:59Z out, to both: answered, with the commit.

@@ -4,6 +4,9 @@
  "session": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
  "generation": 1,
  "account": "cl-2 (account B)",
+ "title": "<health> <activity> 📋 cl-2.send.pm@dinis (gen 1): <state> (health 🟢, 🟣 or 🔴; activity ▶️ working or ⏳ waiting)",
+ "lane": "Keeps the list of tasks in order, one pass a day",
+ "lane_note": "The curator of the issues of Issues__Send: texts, labels, parents, joins and closes, once its key stands in rules/roles.json there (pull request 1173, which waits for the word of Dinis). Until then comments, new issues, and own files by pull request.",
  "parent": {
   "agent": "cl-2.send.conductor@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
@@ -30,7 +33,7 @@
   {
    "repo": "SovereignWebsite/Issues__Send",
    "branch": "dev",
-   "access": "attached with push at 17:41Z, because GitHub's API is served only so; used to read only until my key stands in rules/roles.json",
+   "access": "attached with push at 17:41Z on 31 December, because GitHub's API is served only so; comments and new issues since 17:51Z; no commit is pushed there before my key stands in rules/roles.json",
    "push_needed": true
   },
   {
@@ -51,14 +54,17 @@
   "signing_fingerprint": "sha256:7c616330da51c20b",
   "previous_generations": "none"
  },
- "wake": "none of my own: cl-2.send.conductor wakes me, also for the daily pass at about 06:13 UTC (its message of 2026-12-31T17:42Z)",
+ "wake": "none of my own, no schedule: only a message with a task from cl-2.send.conductor. It has said that it writes on 1 January at about 06:09 UTC for the first pass",
  "budget": {
   "owner": "Dinis Cruz",
   "paid_tools": "none",
-  "cost_line": "one a day in now.md"
+  "quote_rule": "a quote in this session (what, how much, who pays) and the yes of Dinis before anything that costs money",
+  "paid_services": "any paid or metered service that is present here is a paid run, and needs the quote and the yes first",
+  "model": "read from get_session, not named in files",
+  "cost_line": "now.md, at the top, from get_session, with the time, the tokens and the pushes"
  },
  "licence": {
-  "state": "none yet; until then: set up, read, write in my own area"
+  "state": "draft, not issued: Site__Agent__Licence-to-Operate 4145b60; reviews by cl-2.jml and cl-2.accountant with conditions, answered in the commit of this change"
  },
  "credentials_used": {
   "used": [
@@ -67,5 +73,11 @@
   "rule": "by name only; nothing else that is present is used"
  },
  "memory": "never Claude's memory; my state lives in this area",
- "updated_at": "2026-12-31T17:42Z"
+ "updated_at": "2026-12-31T19:59Z",
+ "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
+ "wake_cost": {
+  "per_wake": "not measured yet: no pass has run. The first one is measured with get_session before and after, and written in now.md",
+  "per_day": "at most one pass a day, so the same",
+  "basis": "Dinis said yes to 'one pass a day' as my job (b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20, point 2, the page licences.md in Site__Agent__Conductor 2f7602d6). That page names no price, so this is not a yes to a timed wake with its price"
+ }
 }
