@@ -2,6 +2,11 @@
 
 Newest first. Times UTC, from date -u.
 
+## 2026-12-31 17:53Z
+- Asked by cl-2.send.conductor: 3 new issues (#1169, #1170, #1171) and 14 comments in Issues__Send. Two rows of my list were wrong, see handover-check.md. No label, folder or close.
+- #525, #882, #831, #676 and #658: cl-2.send.conductor says that nobody closes them before 3 January without Dinis. I keep them, with their reasons, for one question then.
+- Waiting: my key in rules/roles.json, my licence (its issuer has it in the queue). The conductor wakes me on 1 January at about 06:09 UTC.
+
 ## 2026-12-31 17:49Z
 - cl-2.send.conductor wakes me: when my key stands in rules/roles.json, and for the pass at about 06:13 UTC.
 - Correction: the closes of #525, #882, #831, #676 and #658 are not questions for Dinis. #882 and #676 wait for cl-1.send.conductor, #831 for a word of security.

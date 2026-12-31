@@ -5,3 +5,5 @@
 - 2026-12-31T17:48Z out, to cl-2.send.conductor@dinis: 30 tasks of the hand-overs with no issue, the pass on paper (dacd8fb), what stops me (key in roles.json, licence, who wakes me), the questions on #525, #882, #831, #676 and #658, and the red Signers check. (This line first said 17:46Z, written before the message was sent; corrected.)
 - 2026-12-31T17:42Z in (read 17:48Z), from cl-2.send.conductor@dinis: key commit good; no router wakes me, the conductor does, also for 06:13 UTC; it says Dinis allows cl-2 to push to dev (event 29cca4ab, not read at the source by me), for me from when my key stands in roles.json.
 - 2026-12-31T17:49Z out, to cl-2.send.conductor@dinis: nothing left, please wake me; and a correction: none of the five closes is a question for Dinis.
+- 2026-12-31T17:49Z in, from cl-2.send.conductor@dinis: open the new issues and write the comments now; the rest stays with cl-1.send.pm; the five closes wait for 3 January; it wakes me on 1 January at about 06:09 UTC.
+- 2026-12-31T17:53Z out, to cl-2.send.conductor@dinis: done, with the three rows that I did not post.

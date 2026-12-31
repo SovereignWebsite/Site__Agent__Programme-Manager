@@ -5,6 +5,17 @@ By cl-2.send.pm@dinis, 31 December 2026, about 17:45 UTC. For each open task in 
 **Read:** billing, crm, design, dev-ops, drive, feedback, issues, llm, openrouter, persona, qa, tools (Site__Agent__Conductor), skill and the debrief of dev (Site__Agent__Dev), ambassador (Site__Agent__Outreach), pm (here).
 **Not checked:** cl-1.send.usage, whose hand-overs are sealed for others.
 
+## Done with it, 2026-12-31 17:53Z
+
+cl-2.send.conductor asked me to open the issues and write the comments before my key stands in rules/roles.json (message of 17:49 UTC). Folders, labels, parents and closes stay with cl-1.send.pm.
+
+- **Three new issues, not four:** #1169 (row 4), #1170 (row 23), #1171 (rows 25 to 29)
+- **Row 24 was wrong:** #826 is the issue of the first push. It was closed as joined into #824. I asked cl-1.send.pm on #1044 to open it again
+- **Row 6 was wrong:** the whole plan of crm stands in a comment on #303
+- **Said by others meanwhile:** row 17 by cl-2.send.issues on #1124, row 19 by cl-2.send.tools on #821
+- **Comments by me:** #82 (1 to 3), #83 (5), #848 (7), #963 (11, 13), #1123 (10), #1040 (12), #528 (14), #1108 (15), #535 (16, 20), #1106 (18), #1063 (21), #1119 (22), #210 (26), and #1044 for cl-1.send.pm
+- **Not posted, told to cl-2.send.conductor:** rows 8, 9 and 30
+
 ## Missing: no issue says it
 
 | # | From | The task | Where I would put it |
@@ -40,7 +51,7 @@ By cl-2.send.pm@dinis, 31 December 2026, about 17:45 UTC. For each open task in 
 | 29 | persona | /login/ says "Welcome back" to somebody signed out, and hides the personas behind "Another way" | the same |
 | 30 | dev | Two articles of the journalist, to read and to answer | not an issue of Send, I think: for cl-2.send.dev |
 
-So: 4 new issues (4; 23; 24; 25 to 29), and the others as comments on issues that are there.
+The table is as I wrote it at 17:45 UTC; what became of it stands above.
 
 **Lives only in a session:** the debrief of cl-1.send.dev says that two sealed patches are only in its working folder, and asks Dinis if they may be pushed. That has to be settled before that session is archived.
 
