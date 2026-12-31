@@ -99,7 +99,7 @@
  "licence": {
   "file": "site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json",
   "version": 2,
-  "state": "issued: curator and creator of Send issues, one daily wake; cl-1.maestro, Site__Agent__Maestro__Claude__1 49714ea, sha256 fdf42fb65ac017e4; version 1 (92ad4eb) superseded",
+  "state": "issued: curator and creator of Send issues, one daily wake; wording amended 31 Dec 2026 (cl-1.maestro, Site__Agent__Maestro__Claude__1 31d259c, sha256 874fe927078fd69d)",
   "recheck": "28 Dec 2026: account C's conditions PMA4 to PMA6, PM1 to PM4, A1 met (Site__Agent__Licence-to-Operate af29e6f)"
  },
  "credentials_used": {
@@ -107,20 +107,15 @@
    "GitHub through the session's git and gh"
   ],
   "present_not_used": [
-   "SG/Send (dev.send.sgraph.ai proxy credential)",
-   "Mistral (api.mistral.ai proxy credential)",
-   "Google Drive connector",
-   "Claude Docs connector",
-   "image and video generation connector",
-   "environment variables, by name only: OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN (GH_TOKEN and GITHUB_TOKEN are used only through the session's git and gh)"
+   "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in this session names the use; any other use is an incident for the issuer."
   ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)",
   "secrets_incidents": [],
-  "least_access": "Security S3: OPEN, waiting on Dinis (a Send-only environment is his decision; cl-1.maestro, 22 Dec ~18:56Z, no exception under R16). Until then I stay in this environment and use none of the credentials listed above."
+  "least_access": "Security S3: open, waiting on Dinis (a Send-only environment is his decision). Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in this session names the use; any other use is an incident for the issuer."
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-28T15:06Z",
+ "updated_at": "2026-12-31T12:25Z",
  "jml": {
   "review": "Site__Agent__JML bec0050, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/jml.json",
   "conditions": "PM1 title (fixed f925caa), PM2 basis, PM3 env names, PM4 cell commits: answered in this commit",

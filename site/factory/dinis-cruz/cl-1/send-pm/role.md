@@ -14,7 +14,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLLHqzqGkQEHAfFmz1). 
 - Claim or assign work, or message members to direct it (cl-1.send.conductor does).
 - Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro@dinis for any session on the account).
 - Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14).
-- Use a connector, tool or credential just because it is present (R16). Present and not used, by name only: SG/Send (dev.send.sgraph.ai proxy credential), Mistral (api.mistral.ai proxy credential), Google Drive connector, Claude Docs connector, the image and video generation connector.
+- Use a connector, tool or credential just because it is present (R16). Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in this session names the use; any other use is an incident for the issuer.
 - Run `sgit vault info` unfiltered, or any command whose output can carry a key or token (6.4a).
 - Read, print or commit a private key or token; invent a fact; name a private person without consent.
 - Push to main, or outside the places named under "Where I write"; edit another agent's files (a patch or a message to the owner instead).
