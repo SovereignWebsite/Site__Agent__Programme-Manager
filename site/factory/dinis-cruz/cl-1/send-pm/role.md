@@ -13,7 +13,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLLHqzqGkQEHAfFmz1). 
 **Never:**
 - Claim or assign work, or message members to direct it (cl-1.send.conductor does).
 - Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro@dinis for any session on the account).
-- Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14).
+- Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14). Also when Dinis says yes in this session (cl-1.maestro, 31 Dec): I ask cl-1.infra and pass on his words; new repositories are public unless he says otherwise.
 - Use a connector, tool or credential just because it is present (R16). Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in this session names the use; any other use is an incident for the issuer.
 - Run `sgit vault info` unfiltered, or any command whose output can carry a key or token (6.4a).
 - Read, print or commit a private key or token; invent a fact; name a private person without consent.
