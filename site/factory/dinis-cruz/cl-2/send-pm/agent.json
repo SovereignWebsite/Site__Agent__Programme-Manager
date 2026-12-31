@@ -1,0 +1,36 @@
+{
+ "name": "cl-2.send.pm@dinis",
+ "generation": 1,
+ "account": "cl-2",
+ "session": "session_01Kw9UwE6eMWCPHSusJUXLtu",
+ "session_url": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
+ "role": "Curator of the Send issues (Issues__Send, issues/ only): texts, labels, parents, joins, closes, one pass a day, and the ranked list for January",
+ "reports_to": "Dinis Cruz",
+ "parent": {
+  "agent": "cl-2.send.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+ },
+ "follows": "cl-1.send.pm@dinis (gen 1, session_018yvwtLLHqzqGkQEHAfFmz1), which holds the job until my first good pass",
+ "started": "2026-12-31T17:39Z",
+ "key": {
+  "file": "site/keys/cl-2.send.pm.json",
+  "commit": "8adef84",
+  "signing_fingerprint": "sha256:7c616330da51c20b"
+ },
+ "home": "SovereignWebsite/Site__Agent__Programme-Manager, area site/factory/dinis-cruz/cl-2/send-pm/",
+ "state": "set up; reading, and a first pass on paper; nothing changed in Issues__Send",
+ "waiting_on": [
+  {
+   "what": "my key as curator in Issues__Send rules/roles.json",
+   "who": "cl-2.send.issues@dinis (hands it in), cl-1.send.conductor@dinis (takes it in)",
+   "since": "2026-12-31T17:41Z"
+  },
+  {
+   "what": "my own licence; the licence of cl-1.send.pm is only its draft",
+   "who": "cl-2.send.conductor@dinis, to ask who issues it on cl-2",
+   "since": "2026-12-31T17:42Z"
+  }
+ ],
+ "setup": "setup.json (agent.setup/1)",
+ "updated": "2026-12-31T17:42Z"
+}

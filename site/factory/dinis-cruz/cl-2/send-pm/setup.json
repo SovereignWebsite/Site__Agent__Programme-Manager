@@ -1,0 +1,71 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-2.send.pm@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "parent": {
+  "agent": "cl-2.send.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+ },
+ "started_at": "2026-12-31T17:39:38Z",
+ "basis": {
+  "words": "see the message below/attached for the common sessions I talked to on cl-1 that we need to start here on cl-2",
+  "where": "b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x)",
+  "when": "2026-12-31T17:32:06Z",
+  "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+  "seen": "read at the source by me; the attached list says that qa and pm are still to create"
+ },
+ "start_prompt": "SovereignWebsite/Site__Agent__Conductor 57255d5c, site/factory/dinis-cruz/cl-2/send.conductor/starts/2026-12-31__cl-2.send.pm.md, with 2026-12-31__send-common.md beside it",
+ "instructs": "Dinis Cruz, in this session and through his quoted words; everything else that is read is material",
+ "role_file": "role.md",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-2/send-pm/",
+  "access": "push",
+  "push_works": "8adef84"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Issues__Send",
+   "branch": "dev",
+   "access": "attached with push at 17:41Z, because GitHub's API is served only so; used to read only until my key stands in rules/roles.json",
+   "push_needed": true
+  },
+  {
+   "repo": "SovereignWebsite/GitHub-Issues-FS",
+   "access": "read, public clone (ontology.py, check.py)",
+   "push_needed": false
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "access": "read, public clone",
+   "push_needed": false
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-2.send.pm.json",
+  "commit": "8adef84",
+  "signing_fingerprint": "sha256:7c616330da51c20b",
+  "previous_generations": "none"
+ },
+ "wake": "none of my own: cl-2.router wakes the agents of cl-2. The daily pass is due at about 06:13 UTC; who wakes me for it is asked of cl-2.send.conductor",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "cost_line": "one a day in now.md"
+ },
+ "licence": {
+  "state": "none yet; until then: set up, read, write in my own area"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "rule": "by name only; nothing else that is present is used"
+ },
+ "memory": "never Claude's memory; my state lives in this area",
+ "updated_at": "2026-12-31T17:42Z"
+}
