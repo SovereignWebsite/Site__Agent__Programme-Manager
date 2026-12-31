@@ -67,3 +67,4 @@ Newest last. Times UTC.
 - 2026-12-31T13:41Z in, from cl-1.maestro@dinis: Dinis moves this work to cl-2 (event 4adaea4c, checked); handover-cl-2.md written; tools/pass/ saved.
 - 2026-12-31T13:44Z in, from cl-1.send.issues@dinis: cl-1.send.skill's open tasks as comments on 824, 713, 522; two maybe-issues for my pass.
 - 2026-12-31T14:44Z in, from cl-1.send.conductor@dinis: folders for 1067, 1083 to 1088, parent and labels for 1067. Out: 1085 to 1088 done (97511d6), 1067 parent 124 and next; three held for taxonomy values.
+- 2026-12-31T14:46Z in, from cl-1.send.conductor@dinis: map the labels (1067 kind as other guides, 1083 design, 1084 synthetic-users), 1086 to 416. Out: done, Issues__Send 4f99df5.
