@@ -2,10 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; sessions started: 0; this session at 06:17Z: used_tokens 583983, cost_usd 74.30 (get_session, an estimate). Since the last reading (58.90, 29 Dec 06:2xZ): at most 15.40 USD, which holds this pass, the 29 Dec repairs and the #882 review. Compact and go on.
+Cost: no paid tools used; sessions started: 0; this session at 06:16Z: used_tokens 605530, cost_usd 80.51 (get_session, an estimate). This pass at most 6.21 USD (74.30 to 80.51, with the 605 line of 30 Dec). Compact and go on.
 
 ## 2026-12-30 06:17Z
 - Daily pass (Issues__Send 3991626, db07c08): 48 opened since yesterday (8 already closed by others); 15 closed by me (14 joined, content carried; 1 idea, 854). Now 30 (8 added: 845, 840, 833, 831, 882, 857, 887, then 823 back to next), next 30 plus 6 parked. 895 to 902 are candidates waiting for Dinis (903 map), kept open. Open about 94.
+
+## 2026-12-31 06:16Z
+- Daily pass (Issues__Send 884f299, b2de4f4): 20 opened since yesterday, all open; 12 closed by me (11 joined, content carried; 493 done). Now 33 (951, 963, 935, 936 added; over by 3: yesterday's count from the list API was low), next 31 plus 6 parked (941, 965, 967, 978 added). Open about 97.
 
 ## 2026-12-29 06:14Z
 - Daily pass (Issues__Send fd20edd): open 91 before, 87 after; opened since yesterday 8 (7 open, all sorted); closed 4 by me (3 joined, content carried; 1 idea) and 4 by others. Now 30 (749, 722 added), next 30 (683 added).
