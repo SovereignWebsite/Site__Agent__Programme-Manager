@@ -5,6 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
+- Moving to cl-2 (Dinis, 31 Dec 13:40:55Z, in cl-1.maestro's session): handover-cl-2.md. The 06:13Z pass stays on until cl-2.send.pm's first good pass; archived after it writes "taken over".
 - Role: curator and creator of Send issues in SovereignWebsite/Issues__Send (issues/ only), daily pass 06:13 UTC; licence v2 in licence/licence.json (repositories condition, cc30af6, sha256 eb9b3639).
 - PRINCIPLES.md check done 28 Dec (sent to the conductor): 489 overtaken by 605; 486, 507, 485, 488, 74, 164, 315, 512 to change. Apply what the conductor agrees.
 - No recycle at 600k for this cell's agents (cl-1.send.conductor, 28 Dec 14:35Z): compact and go on. The hand-over below stays as a summary for after a compaction.
