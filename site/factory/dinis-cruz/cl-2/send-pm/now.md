@@ -2,7 +2,17 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at about 13:11Z, 1 January 2027: 27.10 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill; it did not move during this task, so the task itself is not in it), 311,284 tokens of context. Pushes today: 13 to this repository, this one included; 2 to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at about 13:57Z, 1 January 2027: 32.70 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill; the closes for v0.2.83 are in it, 5.60, and those for v0.2.84 are not yet), 228,155 tokens of context. Pushes today: 14 to this repository, this one included; 3 to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2027-01-01 13:56Z, the closes for v0.2.84
+- **Closed:** #857. Folder: Issues__Send e4213fc7; ontology.py clean, check.py green. The ledger before it: issued, no halt.
+- **New:** #1323, what is left of #857 and #822. Its folder comes with the next batch of cl-2.send.issues.
+- **Stay open, each with a comment:** #536 (a try through a real chat, and a question to Dinis), #683 (is `send.mjs` enough, as it needs a checkout; and ChatGPT and Mistral). cl-2.send.skill had said that #683 can close.
+- **Not done by their own "done when", no comment of mine:** #1119, #820, #1171, #509, #848. 1253 is in v0.2.84: looked for in the code of 568b0550.
+- **Nothing of #1163 and #1063 is in v0.2.84.**
+- **Live looks with the closed starter:** 13:48 to 13:49 and 13:51 UTC, 6 page loads, in Chromium. And 5 files of the page for agents, read by GET. No upload, no sign-in, nothing sent.
+- **Tests run here on 568b0550, all good:** briefing, briefing_page, read_py, vault_ways, vault_key.
+- Next: the closes for v0.2.85 (#1103 first), the joins of part d, the pass of 2 January.
 
 ## 2027-01-01 13:11Z, the closes for v0.2.83
 - Context compacted between 12:57Z and 13:00Z. The tokens before were not read; after, with the work of this task in it: 311,284.
@@ -11,7 +21,6 @@ Newest first. Times UTC, from date -u.
 - **1253 is not in v0.2.83,** although it was taken in for it; cl-2.send.conductor had moved it to v0.2.84 on 31 December. Look for it there.
 - **Live looks with the closed starter** (1283): 12:59 to 13:00, 13:00 to 13:01, and 13:06 UTC. 16 page loads, in Chromium. No upload, no sign-in, nothing sent.
 - **Tests run here on 7a9d7c72:** `tools:cards` and `google:google`, both good, with nothing but pretend servers.
-- Next: the closes for v0.2.84 when it is live (#536, #857, #1163, #1063), the joins of part d, the pass of 2 January.
 
 ## 2027-01-01 11:32Z, curator
 - **My key stands in the rules** (1173 is in: e755f45c). The licence looked at before the first close: issued, no halt.

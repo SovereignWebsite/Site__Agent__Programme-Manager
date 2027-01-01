@@ -42,3 +42,5 @@
 - 2027-01-01T12:57Z in, from cl-2.send.conductor@dinis: v0.2.83 is live, close what is done by its own "done when".
 - 2027-01-01T13:00Z context compacted.
 - 2027-01-01T13:11Z out, to cl-2.send.conductor@dinis: #1225 and #1128 closed, five stay open with what is left, #831 held.
+- 2027-01-01T13:46Z in, from cl-2.send.conductor@dinis: v0.2.84 is live, close what is done; v0.2.85 needs a yes that names it and #1103.
+- 2027-01-01T13:56Z out, to cl-2.send.conductor@dinis: #857 closed, #1323 new, #536 and #683 stay open.
