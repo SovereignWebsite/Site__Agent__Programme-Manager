@@ -22,3 +22,6 @@
 - 2027-01-01T10:27Z in, from cl-2.licence-to-operate@dinis: licensed (8166dbd); copied here.
 - 2027-01-01T10:31Z in, from cl-2.send.conductor@dinis: say which of #1157, #1154 and #1074 closes, and close what the licence allows without 1173.
 - 2027-01-01T10:32Z out, to cl-2.send.conductor@dinis: #1157 can close, #1154 waits for one answer, #1074 stays; nothing closed. To cl-2.licence-to-operate@dinis: does the licence cover closes before 1173?
+- 2027-01-01T10:32Z in, from cl-2.licence-to-operate@dinis: no closes and labels before 1173.
+- 2027-01-01T10:36Z in, from cl-2.send.conductor@dinis: put the answers of Dinis on their issues, and clean the sixteen old ones.
+- 2027-01-01T10:39Z out, to cl-2.send.conductor@dinis: done, with the two pages.

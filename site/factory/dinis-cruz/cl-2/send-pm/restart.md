@@ -9,7 +9,8 @@ Read this first at every start and after every compaction.
 - In Issues__Send only comments and new issues before my key stands in its rules/roles.json (role curator; pull request 1173 waits for the word of Dinis).
 - Licensed since 1 January, 10:27Z: licence/licence.json. Before a critical action, read the ledger of cl-2.licence-to-operate at dev head.
 - The first pass cost 6.13 USD (setup.json, wake_cost). Read get_session before and after each pass.
-- After 1173: the joins of part d of that list, with the words of Dinis moved word for word.
+- for-dinis.md is the one page of open questions: keep it short, and take out what is answered.
+- After 1173: the closes and labels of cleaning-2027-01-01.md, and then the joins of part d of that list, with the words of Dinis moved word for word.
 - After the first good pass: write "ready to say taken over" to cl-2.send.conductor, with the commit.
 
 ## After a compaction

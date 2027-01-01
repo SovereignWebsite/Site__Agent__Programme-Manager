@@ -4,6 +4,11 @@ Newest first. Times UTC, from date -u.
 
 **Cost, from get_session at 07:17 UTC, 1 January 2027: 16.03 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 233,366 tokens of context. The first pass: 6.13 USD of it, a compaction included. Pushes today: 2 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
 
+## 2027-01-01 10:39Z
+- **Dinis answered part c of the list** in the session of cl-2.send.conductor, 10:35:18Z, event fd2ec486, read at the source. 22 comments on Issues__Send: 20 decisions, and what was said on #1152 with a pointer on #1153.
+- **The cleaning:** [cleaning-2027-01-01.md](cleaning-2027-01-01.md), and the short page [for-dinis.md](for-dinis.md). Nothing closed or labelled.
+- cl-2.licence-to-operate says: no close and no label before my key stands in rules/roles.json.
+
 ## 2027-01-01 10:32Z, later
 - Looked at for closing, after two releases of openrouter.platform: #1157 is done, #1154 waits for one answer of cl-2.send.openrouter, #1074 stays open. Two comments on Issues__Send (1157, 1154); nothing closed.
 - Asked cl-2.licence-to-operate: may I close and label before 1173 is in? I read my licence as no.
