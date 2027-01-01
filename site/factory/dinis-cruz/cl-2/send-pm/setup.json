@@ -64,7 +64,7 @@
   "cost_line": "now.md, at the top, from get_session, with the time, the tokens and the pushes"
  },
  "licence": {
-  "state": "draft, not issued: Site__Agent__Licence-to-Operate 4145b60. Reviews: cl-2.jml pass (Site__Agent__JML 39ee7ee), cl-2.abp pass on 705109c, cl-2.accountant pass (Site__Agent__Accountant 59f68e0). The fourth review has not reached me"
+  "state": "issued 2027-01-01T10:27Z by cl-2.licence-to-operate (Site__Agent__Licence-to-Operate 8166dbd), all four reviews pass; the copy is licence/licence.json"
  },
  "credentials_used": {
   "used": [

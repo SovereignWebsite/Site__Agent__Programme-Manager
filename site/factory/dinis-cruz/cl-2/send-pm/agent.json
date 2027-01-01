@@ -24,13 +24,8 @@
    "what": "my key as curator in Issues__Send rules/roles.json",
    "who": "cl-2.send.issues@dinis (hands it in), cl-1.send.conductor@dinis (takes it in)",
    "since": "2026-12-31T17:41Z"
-  },
-  {
-   "what": "my own licence; the licence of cl-1.send.pm is only its draft",
-   "who": "cl-2.send.conductor@dinis, to ask who issues it on cl-2",
-   "since": "2026-12-31T17:42Z"
   }
  ],
  "setup": "setup.json (agent.setup/1)",
- "updated": "2027-01-01T07:15Z"
+ "updated": "2027-01-01T10:28Z"
 }

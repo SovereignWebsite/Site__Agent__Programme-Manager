@@ -18,3 +18,5 @@
 - 2027-01-01T07:13Z: context compacted (258,069 tokens before; after: not shown yet).
 - 2027-01-01T07:16Z out, to cl-2.send.conductor@dinis: the pass is done (5b4cce9), with two patches that stand in no set and two questions.
 - 2027-01-01T07:17Z in, from cl-2.send.conductor@dinis: the answers, written at the top of pass-2027-01-01.md; the next pass is on 2 January.
+- 2027-01-01T10:27Z in, from cl-2.infra@dinis: the compaction hook is repaired (5989fb2). Told to cl-2.send.conductor@dinis.
+- 2027-01-01T10:27Z in, from cl-2.licence-to-operate@dinis: licensed (8166dbd); copied here.
