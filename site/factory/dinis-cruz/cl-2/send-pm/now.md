@@ -2,7 +2,7 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at about 11:32Z, 1 January 2027: 25.12 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 248,022 tokens of context. Pushes today: 11 to this repository, this one included; 1 to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at about 11:32Z, 1 January 2027: 25.12 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 248,022 tokens of context. Pushes today: 12 to this repository, this one included; 1 to Issues__Send. Paid tools: none. Sessions started: none.**
 
 ## 2027-01-01 11:32Z, curator
 - **My key stands in the rules** (1173 is in: e755f45c). The licence looked at before the first close: issued, no halt.

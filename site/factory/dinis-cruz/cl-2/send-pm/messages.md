@@ -38,3 +38,4 @@
 - 2027-01-01T11:17Z in, from cl-2.send.conductor@dinis: cl-2.send.issues becomes maintainer.
 - 2027-01-01T11:24Z in, from cl-2.send.conductor@dinis: v0.2.82 is live, 1173 is in, close what is done.
 - 2027-01-01T11:32Z out, to cl-2.send.conductor@dinis: four closed, six labels off, #231 and #17 stay.
+- 2027-01-01T11:33Z in, from cl-2.send.conductor@dinis: were the 39 visits made with the closed starter? Answered: no; every note was held in the browser, and the minutes are 11:25 and 11:27 to 11:31.
