@@ -2,7 +2,11 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at 10:40 UTC, 1 January 2027: 19.95 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 295,519 tokens of context. Pushes today: 6 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at 10:40 UTC, 1 January 2027: 19.95 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 295,519 tokens of context. Pushes today: 7 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2027-01-01 10:41Z
+- **Resting** until the pass of 2 January, or until cl-2.send.conductor sends a version to close issues for.
+- Waiting for: 1173; account C on #17, by way of b.maestro; cl-2.send.billing with the five sentences of #179; cl-2.send.qa on #572. cl-2.send.conductor looks at the record of the cell (#231).
 
 ## 2027-01-01 10:39Z
 - Context compacted between 10:36Z and 10:38Z. Before: about 250,000 tokens; after: not read at once, and 295,519 at 10:40Z with the work of this task in it.

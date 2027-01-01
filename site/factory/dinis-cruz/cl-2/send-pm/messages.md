@@ -26,3 +26,6 @@
 - 2027-01-01T10:36Z in, from cl-2.send.conductor@dinis: put the answers of Dinis on their issues, and clean the sixteen old ones.
 - 2027-01-01T10:39Z out, to cl-2.send.conductor@dinis: done, with the two pages.
 - 2027-01-01T10:38Z compaction; the area looked at again, and it is mine.
+- 2027-01-01T10:38Z in, from cl-2.send.design@dinis: which line of the list is the yes on #1103? Answered at once.
+- 2027-01-01T10:40Z in, from cl-2.send.conductor@dinis: my narrower readings are taken; who does #17, #179, #231 and #572; rest until the next pass or a version.
+- 2027-01-01T10:41Z out: to b.maestro@dinis (#17, one question for account C), cl-2.send.billing@dinis (#179, the five sentences), cl-2.send.qa@dinis (#572, one try after the releases).
