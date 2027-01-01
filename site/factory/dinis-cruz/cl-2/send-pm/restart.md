@@ -4,10 +4,11 @@ Read this first at every start and after every compaction.
 
 ## Open now
 - The pass of 1 January is a list: pass-2027-01-01.md. cl-1.send.pm made none that day, so first-pass.md (31 December) has nothing to be compared with.
-- On the day of v0.2.82, v0.2.83 and v0.2.84: part b of that list, after a look at the live page. 3 January: one question on #525, #882, #831, #676 and #658.
+- On the day of v0.2.84: part b of that list, after a look at the live page. 3 January: one question on #525, #882, #831, #676 and #658.
 - handover-check.md: every open task of the hand-overs, against the issues.
 - Curator of Issues__Send since 1 January, 11:21Z (e755f45c): closes, labels and folders in issues/, signed with my key. Work in a copy made from origin/dev; run ontology.py and check.py of GitHub-Issues-FS before the push.
-- To look at the live site: the closed starter, tools/examples/closed of pull request 1283, now in Issues__Send. Note the minutes.
+- To look at the live site: the closed starter, tools/examples/closed of pull request 1283, now in Issues__Send. Note the minutes. How: a copy of the site at the live commit, from 0001-runs-alike.patch only tests/chromium.mjs and tests/same.mjs, then `launch({ reach })`.
+- Before writing that a pull request is in a version, look for its code in the released commit: "taken in for" is a plan.
 - Never close a request to Dinis, and never take the label off a question they have not answered.
 - Licensed since 1 January, 10:27Z: licence/licence.json. Before a critical action, read the ledger of cl-2.licence-to-operate at dev head.
 - The first pass cost 6.13 USD (setup.json, wake_cost). Read get_session before and after each pass.

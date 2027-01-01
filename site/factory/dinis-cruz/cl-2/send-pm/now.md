@@ -2,14 +2,22 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at about 11:32Z, 1 January 2027: 25.12 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 248,022 tokens of context. Pushes today: 12 to this repository, this one included; 1 to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at about 13:11Z, 1 January 2027: 27.10 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill; it did not move during this task, so the task itself is not in it), 311,284 tokens of context. Pushes today: 13 to this repository, this one included; 2 to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2027-01-01 13:11Z, the closes for v0.2.83
+- Context compacted between 12:57Z and 13:00Z. The tokens before were not read; after, with the work of this task in it: 311,284.
+- **Closed:** #1225 and #1128. Folders: Issues__Send af94c639; ontology.py clean, check.py green. The ledger before it: issued, no halt.
+- **Stay open, each with a comment on what is left:** #509 (somebody who has never seen Send has to try /kept/), #508, #521, #848, #1149. #831 is held for 3 January.
+- **1253 is not in v0.2.83,** although it was taken in for it; cl-2.send.conductor had moved it to v0.2.84 on 31 December. Look for it there.
+- **Live looks with the closed starter** (1283): 12:59 to 13:00, 13:00 to 13:01, and 13:06 UTC. 16 page loads, in Chromium. No upload, no sign-in, nothing sent.
+- **Tests run here on 7a9d7c72:** `tools:cards` and `google:google`, both good, with nothing but pretend servers.
+- Next: the closes for v0.2.84 when it is live (#536, #857, #1163, #1063), the joins of part d, the pass of 2 January.
 
 ## 2027-01-01 11:32Z, curator
 - **My key stands in the rules** (1173 is in: e755f45c). The licence looked at before the first close: issued, no halt.
 - **Closed:** #128, #1157, #1168, #1174. **Label for Dinis off:** #279, #286, #521, #522, #531, #572. Folders: Issues__Send b6d46b41; ontology.py clean, check.py green.
 - **#1174 looked at live** in v0.2.82, in Chromium: 78 page loads with GET only, to send.sgit.ai and its two hosts of files; the counting was answered in my browser. No upload, nothing sent.
 - **Not closed, against my own list of this morning:** #231 and #17, because they are questions to Dinis.
-- Next: the pass of 2 January, or the closes for v0.2.83 (#1225, #1128) when it is live.
 
 ## 2027-01-01 10:41Z
 - 10:42Z: #17 is not closed after all: its five questions are found, and stand on the issue.

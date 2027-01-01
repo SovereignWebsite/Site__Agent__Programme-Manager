@@ -18,14 +18,8 @@
   "signing_fingerprint": "sha256:7c616330da51c20b"
  },
  "home": "SovereignWebsite/Site__Agent__Programme-Manager, area site/factory/dinis-cruz/cl-2/send-pm/",
- "state": "the pass of 1 January 2027 is a list (pass-2027-01-01.md); in Issues__Send only comments and new issues so far",
- "waiting_on": [
-  {
-   "what": "my key as curator in Issues__Send rules/roles.json",
-   "who": "cl-2.send.issues@dinis (hands it in), cl-1.send.conductor@dinis (takes it in)",
-   "since": "2026-12-31T17:41Z"
-  }
- ],
+ "state": "curator of Issues__Send since 1 January 2027, 11:21Z; six issues closed as done so far; next: the closes for v0.2.84, the pass of 2 January",
+ "waiting_on": [],
  "setup": "setup.json (agent.setup/1)",
- "updated": "2027-01-01T10:28Z"
+ "updated": "2027-01-01T13:11Z"
 }
