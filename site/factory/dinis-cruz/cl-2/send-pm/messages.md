@@ -14,3 +14,5 @@
 - 2026-12-31T19:58Z in, from cl-2.abp@dinis: conditions for the draft licence.
 - 2026-12-31T20:00Z out, to cl-2.abp@dinis: answered, with the commit.
 - 2026-12-31T20:00Z to 20:02Z in, from cl-2.jml, cl-2.abp and cl-2.accountant: pass. The accountant asks for the cost of the first pass, sent to cl-2.licence-to-operate.
+- 2027-01-01T07:10Z in, from cl-2.send.conductor@dinis: the first pass as a list in my area; nothing is closed, labelled or joined before the licence. One message when it is done, by 08:55Z if possible.
+- 2027-01-01T07:13Z: context compacted (258,069 tokens before; after: not shown yet).

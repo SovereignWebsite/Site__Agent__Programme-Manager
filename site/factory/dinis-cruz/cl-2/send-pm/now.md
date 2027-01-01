@@ -2,7 +2,13 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at 19:58 UTC, 31 December 2026: 7.03 USD since 17:39 UTC (an estimate of the platform, not a bill), 216,113 tokens of context. Pushes today: 10 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at 07:10 UTC, 1 January 2027, before the pass: 9.90 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 258,069 tokens of context. The cost of the pass is unknown until the meter moves at my next turn. Pushes today: 1 to this repository, this one; none to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2027-01-01 07:15Z
+- **The first pass of the day is a list:** [pass-2027-01-01.md](pass-2027-01-01.md). Nothing closed, labelled, joined or posted.
+- Context compacted at about 07:13Z. Before: 258,069 tokens; after: not shown by get_session yet.
+- Waiting: the licence, which waits for the repaired hook in this repository; my key in rules/roles.json (1173).
+- 3 January: one question to Dinis on #525, #882, #831, #676 and #658, by way of cl-2.send.conductor.
 
 ## 2026-12-31 20:03Z
 - Licence: cl-2.jml, cl-2.abp and cl-2.accountant say pass. A task message from cl-2.send.conductor is not a timed wake of mine, says the accountant.

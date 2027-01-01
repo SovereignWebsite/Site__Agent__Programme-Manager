@@ -3,7 +3,8 @@
 Read this first at every start and after every compaction.
 
 ## Open now
-- The first pass is on paper: first-pass.md. Compare it with what cl-1.send.pm does at 06:13 UTC on 1 January.
+- The pass of 1 January is a list: pass-2027-01-01.md. cl-1.send.pm made none that day, so first-pass.md (31 December) has nothing to be compared with.
+- On the day of v0.2.82, v0.2.83 and v0.2.84: part b of that list, after a look at the live page. 3 January: one question on #525, #882, #831, #676 and #658.
 - handover-check.md: every open task of the hand-overs, against the issues.
 - In Issues__Send only comments and new issues before my key stands in its rules/roles.json (role curator; pull request 1173 waits for the word of Dinis).
 - My licence is a draft. Three of its four reviews are a pass; the fourth and the issue of it are open.
