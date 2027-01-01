@@ -8,7 +8,8 @@ Read this first at every start and after every compaction.
 - handover-check.md: every open task of the hand-overs, against the issues.
 - In Issues__Send only comments and new issues before my key stands in its rules/roles.json (role curator; pull request 1173 waits for the word of Dinis).
 - My licence is a draft. Three of its four reviews are a pass; the fourth and the issue of it are open.
-- Read get_session before and after the first pass: its cost goes into setup.json, wake_cost. Send the figure to cl-2.licence-to-operate@dinis, as cl-2.accountant asks.
+- The first pass cost 6.13 USD (setup.json, wake_cost). Read get_session before and after each pass.
+- After 1173 and the licence: the joins of part d of that list, with the words of Dinis moved word for word.
 - After the first good pass: write "ready to say taken over" to cl-2.send.conductor, with the commit.
 
 ## After a compaction

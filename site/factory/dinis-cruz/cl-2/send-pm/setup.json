@@ -76,7 +76,7 @@
  "updated_at": "2026-12-31T20:03Z",
  "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
  "wake_cost": {
-  "per_wake": "not measured yet: no pass has run. The first one is measured with get_session before and after, and written in now.md",
+  "per_wake": "the first pass, 1 January 2027: 6.13 USD (9.90 before, 16.03 after; get_session at 07:10Z and 07:17Z; an estimate of the platform, not a bill). It was a list only, and a compaction of the context is in the figure",
   "per_day": "at most one pass a day, so the same",
   "basis": "Dinis said yes to 'one pass a day' as my job (b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20, point 2, the page licences.md in Site__Agent__Conductor 2f7602d6). That page names no price, so this is not a yes to a timed wake with its price"
  },

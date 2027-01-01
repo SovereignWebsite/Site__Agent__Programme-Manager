@@ -2,7 +2,11 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at 07:10 UTC, 1 January 2027, before the pass: 9.90 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 258,069 tokens of context. The cost of the pass is unknown until the meter moves at my next turn. Pushes today: 1 to this repository, this one; none to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at 07:17 UTC, 1 January 2027: 16.03 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 233,366 tokens of context. The first pass: 6.13 USD of it, a compaction included. Pushes today: 2 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2027-01-01 07:17Z
+- cl-2.send.conductor has read the pass and answered (in the file, at the top). It tells b.maestro that the seat of the pm is taken over. Closes, labels and joins still wait for my licence and for 1173.
+- Next: the pass of 2 January, when it wakes me; on the day of a release it sends the version, and I say what closes.
 
 ## 2027-01-01 07:15Z
 - **The first pass of the day is a list:** [pass-2027-01-01.md](pass-2027-01-01.md). Nothing closed, labelled, joined or posted.
