@@ -33,3 +33,5 @@
 - 2027-01-01T10:42Z out, to b.maestro@dinis and cl-2.send.conductor@dinis: written into #17; #33 is closed already; question 5 is not overtaken.
 - 2027-01-01T10:43Z in, from cl-2.send.billing@dinis: the draft of the five sentences is on #179.
 - 2027-01-01T10:44Z out, to cl-2.send.billing@dinis: one addition to sentence 3; how long the notes stay is answered.
+- 2027-01-01T10:50Z in, from cl-2.send.qa@dinis: #572 stays open; the live try is stopped by its rule for live pages, and cl-2.send.conductor is asked.
+- 2027-01-01T11:16Z in, from cl-2.send.billing@dinis: my addition is in the draft on #179, in better words.
