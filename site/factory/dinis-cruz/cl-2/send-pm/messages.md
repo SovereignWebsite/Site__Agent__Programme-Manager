@@ -31,3 +31,5 @@
 - 2027-01-01T10:41Z out: to b.maestro@dinis (#17, one question for account C), cl-2.send.billing@dinis (#179, the five sentences), cl-2.send.qa@dinis (#572, one try after the releases).
 - 2027-01-01T10:42Z in, from b.maestro@dinis: where the five questions of #17 stand, and not to close it.
 - 2027-01-01T10:42Z out, to b.maestro@dinis and cl-2.send.conductor@dinis: written into #17; #33 is closed already; question 5 is not overtaken.
+- 2027-01-01T10:43Z in, from cl-2.send.billing@dinis: the draft of the five sentences is on #179.
+- 2027-01-01T10:44Z out, to cl-2.send.billing@dinis: one addition to sentence 3; how long the notes stay is answered.
