@@ -6,11 +6,12 @@ Read this first at every start and after every compaction.
 - The pass of 1 January is a list: pass-2027-01-01.md. cl-1.send.pm made none that day, so first-pass.md (31 December) has nothing to be compared with.
 - On the day of v0.2.82, v0.2.83 and v0.2.84: part b of that list, after a look at the live page. 3 January: one question on #525, #882, #831, #676 and #658.
 - handover-check.md: every open task of the hand-overs, against the issues.
-- In Issues__Send only comments and new issues before my key stands in its rules/roles.json (role curator; pull request 1173 waits for the word of Dinis).
+- Curator of Issues__Send since 1 January, 11:21Z (e755f45c): closes, labels and folders in issues/, signed with my key. Work in a copy made from origin/dev; run ontology.py and check.py of GitHub-Issues-FS before the push.
+- Never close a request to Dinis, and never take the label off a question they have not answered.
 - Licensed since 1 January, 10:27Z: licence/licence.json. Before a critical action, read the ledger of cl-2.licence-to-operate at dev head.
 - The first pass cost 6.13 USD (setup.json, wake_cost). Read get_session before and after each pass.
 - for-dinis.md is the one page of open questions: keep it short, and take out what is answered.
-- After 1173: the closes and labels of cleaning-2027-01-01.md, and then the joins of part d of that list, with the words of Dinis moved word for word.
+- Next: the joins of part d of pass-2027-01-01.md, with the words of Dinis moved word for word.
 - After the first good pass: write "ready to say taken over" to cl-2.send.conductor, with the commit.
 
 ## After a compaction

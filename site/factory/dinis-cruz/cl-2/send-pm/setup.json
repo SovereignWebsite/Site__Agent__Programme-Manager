@@ -6,7 +6,7 @@
  "account": "cl-2 (account B)",
  "title": "<health> <activity> 📋 cl-2.send.pm@dinis (gen 1): <state> (health 🟢, 🟣 or 🔴; activity ▶️ working or ⏳ waiting)",
  "lane": "Keeps the list of tasks in order, one pass a day",
- "lane_note": "The curator of the issues of Issues__Send: texts, labels, parents, joins and closes, once its key stands in rules/roles.json there (pull request 1173, which waits for the word of Dinis). Until then comments, new issues, and own files by pull request.",
+ "lane_note": "The curator of the issues of Issues__Send since 1 January 2027, 11:21 UTC (e755f45c): texts, labels, parents, joins and closes.",
  "parent": {
   "agent": "cl-2.send.conductor@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
@@ -33,7 +33,7 @@
   {
    "repo": "SovereignWebsite/Issues__Send",
    "branch": "dev",
-   "access": "attached with push at 17:41Z on 31 December, because GitHub's API is served only so; comments and new issues since 17:51Z; no commit is pushed there before my key stands in rules/roles.json",
+   "access": "push as a curator: issues/ only, signed with my key; comments, labels and closes by the API",
    "push_needed": true
   },
   {

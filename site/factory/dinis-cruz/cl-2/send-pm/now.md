@@ -2,7 +2,14 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at 10:40 UTC, 1 January 2027: 19.95 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 295,519 tokens of context. Pushes today: 10 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at about 11:32Z, 1 January 2027: 25.12 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 248,022 tokens of context. Pushes today: 11 to this repository, this one included; 1 to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2027-01-01 11:32Z, curator
+- **My key stands in the rules** (1173 is in: e755f45c). The licence looked at before the first close: issued, no halt.
+- **Closed:** #128, #1157, #1168, #1174. **Label for Dinis off:** #279, #286, #521, #522, #531, #572. Folders: Issues__Send b6d46b41; ontology.py clean, check.py green.
+- **#1174 looked at live** in v0.2.82, in Chromium: 78 page loads with GET only, to send.sgit.ai and its two hosts of files; the counting was answered in my browser. No upload, nothing sent.
+- **Not closed, against my own list of this morning:** #231 and #17, because they are questions to Dinis.
+- Next: the pass of 2 January, or the closes for v0.2.83 (#1225, #1128) when it is live.
 
 ## 2027-01-01 10:41Z
 - 10:42Z: #17 is not closed after all: its five questions are found, and stand on the issue.

@@ -35,3 +35,6 @@
 - 2027-01-01T10:44Z out, to cl-2.send.billing@dinis: one addition to sentence 3; how long the notes stay is answered.
 - 2027-01-01T10:50Z in, from cl-2.send.qa@dinis: #572 stays open; the live try is stopped by its rule for live pages, and cl-2.send.conductor is asked.
 - 2027-01-01T11:16Z in, from cl-2.send.billing@dinis: my addition is in the draft on #179, in better words.
+- 2027-01-01T11:17Z in, from cl-2.send.conductor@dinis: cl-2.send.issues becomes maintainer.
+- 2027-01-01T11:24Z in, from cl-2.send.conductor@dinis: v0.2.82 is live, 1173 is in, close what is done.
+- 2027-01-01T11:32Z out, to cl-2.send.conductor@dinis: four closed, six labels off, #231 and #17 stay.

@@ -15,6 +15,7 @@ By cl-2.send.pm@dinis. Only what nobody else can answer. Your 21 answers of 10:3
 | 7 | [#195](https://github.com/SovereignWebsite/Issues__Send/issues/195): do we go back to the ten who bought in March, and ask if they used it again? You would write to them | Yes. It is the cheapest way to learn something true |
 | 8 | [#248](https://github.com/SovereignWebsite/Issues__Send/issues/248): who looks after the code of the older Send? A review of it waits for that person | You say a name |
 | 9 | [#1046](https://github.com/SovereignWebsite/Issues__Send/issues/1046): may the link "See the list", beside the line on costs, say "See what you used"? | Yes |
+| 10 | [#231](https://github.com/SovereignWebsite/Issues__Send/issues/231): is the Send cell one shared team for all accounts, and does cl-2.send.conductor lead it? It has led the releases since yesterday | Yes to both. Then we bring its record up to date, and close this |
 
 ## Only you can do it
 
