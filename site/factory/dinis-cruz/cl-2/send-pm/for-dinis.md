@@ -36,6 +36,7 @@ It is being tested now. cl-2.send.conductor asks you in its own session when it 
 
 ## Later
 
+- **In the week of 11 January:** who gives us the guidance on the law, about the key that Send keeps from the first page ([#1356](https://github.com/SovereignWebsite/Issues__Send/issues/1356))? You said "later on", and it holds nothing up
 - **3 January, one question:** may these five close? [#525](https://github.com/SovereignWebsite/Issues__Send/issues/525), [#658](https://github.com/SovereignWebsite/Issues__Send/issues/658), [#676](https://github.com/SovereignWebsite/Issues__Send/issues/676), [#831](https://github.com/SovereignWebsite/Issues__Send/issues/831), [#882](https://github.com/SovereignWebsite/Issues__Send/issues/882)
 - **Unclear in your message, and it stops nothing:** a button that opens a vault on its own site ([#536](https://github.com/SovereignWebsite/Issues__Send/issues/536)). Since v0.2.84 a vault opens on our own page
 - **We keep [#17](https://github.com/SovereignWebsite/Issues__Send/issues/17)** (five questions on giving out access keys) until somebody builds that. Nothing is needed from you now

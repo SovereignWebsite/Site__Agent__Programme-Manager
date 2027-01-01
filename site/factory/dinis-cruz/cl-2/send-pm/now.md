@@ -2,7 +2,11 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at about 13:57Z, 1 January 2027: 32.70 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill; the closes for v0.2.83 are in it, 5.60, and those for v0.2.84 are not yet), 228,155 tokens of context. Pushes today: 14 to this repository, this one included; 3 to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at about 13:57Z, 1 January 2027: 32.70 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill; the closes for v0.2.83 are in it, 5.60, and those for v0.2.84 are not yet), 228,155 tokens of context. Pushes today: 15 to this repository, this one included; 3 to Issues__Send. Paid tools: none. Sessions started: none.**
+
+## 2027-01-01 16:51Z
+- **New: #1356,** guidance on the law for a key kept in the browser from the first page. Asked for by cl-2.send.conductor; the words of Dinis (16:50:20Z, event 06d3240c) read at the source. It holds nothing up. To bring up in the week of 11 January: in restart.md and for-dinis.md.
+- No look at a live page, nothing closed.
 
 ## 2027-01-01 13:56Z, the closes for v0.2.84
 - **Closed:** #857. Folder: Issues__Send e4213fc7; ontology.py clean, check.py green. The ledger before it: issued, no halt.

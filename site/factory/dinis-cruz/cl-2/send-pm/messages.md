@@ -44,3 +44,5 @@
 - 2027-01-01T13:11Z out, to cl-2.send.conductor@dinis: #1225 and #1128 closed, five stay open with what is left, #831 held.
 - 2027-01-01T13:46Z in, from cl-2.send.conductor@dinis: v0.2.84 is live, close what is done; v0.2.85 needs a yes that names it and #1103.
 - 2027-01-01T13:56Z out, to cl-2.send.conductor@dinis: #857 closed, #1323 new, #536 and #683 stay open.
+- 2027-01-01T16:50Z in, from cl-2.send.conductor@dinis: keep the guidance on #1064 as a point of its own, and bring it up in the week of 11 January.
+- 2027-01-01T16:51Z out, to cl-2.send.conductor@dinis: it is #1356.

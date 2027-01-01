@@ -4,6 +4,7 @@ Read this first at every start and after every compaction.
 
 ## Open now
 - The pass of 1 January is a list: pass-2027-01-01.md. cl-1.send.pm made none that day, so first-pass.md (31 December) has nothing to be compared with.
+- **In the week of 11 January 2027:** bring #1356 up with Dinis (guidance on the law, for the key kept from the first page), at the end of a turn and by way of cl-2.send.conductor. I have no schedule of my own, so look here at every wake.
 - On the day of v0.2.85: #1103, and what the release names, after a look at the live page. 3 January: one question on #525, #882, #831, #676 and #658.
 - handover-check.md: every open task of the hand-overs, against the issues.
 - Curator of Issues__Send since 1 January, 11:21Z (e755f45c): closes, labels and folders in issues/, signed with my key. Work in a copy made from origin/dev; run ontology.py and check.py of GitHub-Issues-FS before the push.
