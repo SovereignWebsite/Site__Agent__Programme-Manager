@@ -25,3 +25,4 @@
 - 2027-01-01T10:32Z in, from cl-2.licence-to-operate@dinis: no closes and labels before 1173.
 - 2027-01-01T10:36Z in, from cl-2.send.conductor@dinis: put the answers of Dinis on their issues, and clean the sixteen old ones.
 - 2027-01-01T10:39Z out, to cl-2.send.conductor@dinis: done, with the two pages.
+- 2027-01-01T10:38Z compaction; the area looked at again, and it is mine.

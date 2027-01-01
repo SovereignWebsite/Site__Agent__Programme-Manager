@@ -2,9 +2,10 @@
 
 Newest first. Times UTC, from date -u.
 
-**Cost, from get_session at 07:17 UTC, 1 January 2027: 16.03 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 233,366 tokens of context. The first pass: 6.13 USD of it, a compaction included. Pushes today: 2 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
+**Cost, from get_session at 10:40 UTC, 1 January 2027: 19.95 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill), 295,519 tokens of context. Pushes today: 6 to this repository, this one included; none to Issues__Send. Paid tools: none. Sessions started: none.**
 
 ## 2027-01-01 10:39Z
+- Context compacted between 10:36Z and 10:38Z. Before: about 250,000 tokens; after: not read at once, and 295,519 at 10:40Z with the work of this task in it.
 - **Dinis answered part c of the list** in the session of cl-2.send.conductor, 10:35:18Z, event fd2ec486, read at the source. 22 comments on Issues__Send: 20 decisions, and what was said on #1152 with a pointer on #1153.
 - **The cleaning:** [cleaning-2027-01-01.md](cleaning-2027-01-01.md), and the short page [for-dinis.md](for-dinis.md). Nothing closed or labelled.
 - cl-2.licence-to-operate says: no close and no label before my key stands in rules/roles.json.
