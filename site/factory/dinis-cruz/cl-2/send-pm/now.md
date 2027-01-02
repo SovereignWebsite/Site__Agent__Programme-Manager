@@ -5,12 +5,12 @@ Newest first. Times UTC, from date -u.
 **Cost, from get_session at about 13:57Z, 1 January 2027: 32.70 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill; the closes for v0.2.83 are in it, 5.60, and those for v0.2.84 are not yet), 228,155 tokens of context. Pushes today: 15 to this repository, this one included; 3 to Issues__Send. Paid tools: none. Sessions started: none.**
 
 ## 2027-01-02 12:37Z, v0.2.87 is live (12:16 UTC)
-- **The list of cl-2.send.crm stands on #1324:** 73 places, 34 gone, 8 smaller, 31 stay. Its signature was checked when it was opened.
+- **The list of cl-2.send.crm stands on #1324,** since 12:38Z in the form of pull request 1505: 74 places, 35 gone, 39 stay (8 of them smaller), and one new. So 40 are open. Its signature was checked when it was opened.
 - **Nothing closed.** #1367 and #1291 are live, and cl-2.send.dev-ops names a rest in each. Here on 141c6054 the tests google, first_persona and vault_arrives are good. #1103 has an open claim of cg-2, and #1331 a question to Dinis (the amount).
 - **No result:** the tests of the cards (card_key) were stopped by my own time limit.
 - **Live looks with the closed starter:** 12:29 UTC, 2 page loads of Send, in Chromium. A made-up file was chosen, and nothing was sent or signed in. A try just before it did not reach the site.
 - The table on #1491 says now that v0.2.87 is live.
-- **Cost of this task: not read.** Pushes today: 3 to this repository, this one included; 0 to Issues__Send.
+- **Cost of this task: not read.** Pushes today: 4 to this repository, this one included; 0 to Issues__Send.
 
 ## 2027-01-02 11:36Z, the articles of the newsroom (#1491)
 - **Ten of 60 articles are read,** and their rows stand on #1491 and in articles.md. Ten a pass, whole by 5 January.

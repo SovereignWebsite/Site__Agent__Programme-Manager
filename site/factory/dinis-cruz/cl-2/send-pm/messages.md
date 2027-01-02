@@ -50,3 +50,5 @@
 - 2027-01-02T11:36Z out, to cl-2.send.conductor@dinis: the first ten articles are on #1491; #1493 is new.
 - 2027-01-02T12:20Z in, from cl-2.send.conductor@dinis: v0.2.87 is live; the sealed list may go on #1324; the next wake is 3 January.
 - 2027-01-02T12:37Z out, to cl-2.send.conductor@dinis: the list is there, nothing closed.
+- 2027-01-02T12:35Z in, from cl-2.send.crm@dinis: take the list of pull request 1505 for #1324, not the sealed one.
+- 2027-01-02T12:38Z out, to cl-2.send.crm@dinis: done, the same comment changed.
