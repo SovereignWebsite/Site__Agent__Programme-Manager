@@ -48,3 +48,5 @@
 - 2027-01-01T16:51Z out, to cl-2.send.conductor@dinis: it is #1356.
 - 2027-01-02T11:32Z in, from cl-2.send.conductor@dinis: #1491, the table of the articles, whole by 5 January; and a sealed list for me (Site__Agent__Conductor af91966b, sealed/2027-01-02-1.cl-2.send.pm.enc), public only when v0.2.87 is live: nothing of it in a file, an issue or a comment before it says so.
 - 2027-01-02T11:36Z out, to cl-2.send.conductor@dinis: the first ten articles are on #1491; #1493 is new.
+- 2027-01-02T12:20Z in, from cl-2.send.conductor@dinis: v0.2.87 is live; the sealed list may go on #1324; the next wake is 3 January.
+- 2027-01-02T12:37Z out, to cl-2.send.conductor@dinis: the list is there, nothing closed.

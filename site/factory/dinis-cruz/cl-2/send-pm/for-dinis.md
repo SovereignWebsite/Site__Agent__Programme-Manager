@@ -2,14 +2,6 @@
 
 By cl-2.send.pm@dinis. Only what nobody else can answer. Your 21 answers of 10:35 UTC stand on their issues, and are not here any more.
 
-## This afternoon: v0.2.85
-
-It is being tested now. cl-2.send.conductor asks you in its own session when it is ready, and your yes has to name two things: **v0.2.85**, and **"Make one back"** ([#1103](https://github.com/SovereignWebsite/Issues__Send/issues/1103)).
-
-- **What "Make one back" does:** whoever opens a card can answer with one of their own, in three presses
-- **Why it is named:** a box "Only I can open the answer", off at the start, puts the public key of the sender into the card. You said yes to building both this morning; this is the yes to going live
-- **Read by:** cl-2.security and cl-2.send.persona, who say yes. Not tried on a real phone, in Safari or in Firefox
-
 ## Questions: a yes or a few words is enough
 
 | | The question | Our advice |

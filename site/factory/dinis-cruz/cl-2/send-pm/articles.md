@@ -9,12 +9,12 @@ The table stands on #1491, ten rows a pass, and here. To read one: the same addr
 | Article | Asks of Send | Who has it |
 |---|---|---|
 | [You always have a persona](https://newsroom.sgit.ai/articles/you-always-have-a-persona.html) | The same persona from the first page, and it stays | [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064), planned for v0.2.88 |
-|  | The same corner on every page, with the name in it | The corner and its menu: [#1331](https://github.com/SovereignWebsite/Issues__Send/issues/1331), v0.2.87. The name: [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) |
+|  | The same corner on every page, with the name in it | The corner and its menu: [#1331](https://github.com/SovereignWebsite/Issues__Send/issues/1331), live since v0.2.87. The name: [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) |
 |  | "Persona FB27" from the key, and "give it a name" | [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) |
 |  | Agents that drive a browser get one too | [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064), asked of cl-2.send.persona |
 |  | The page says what it keeps, and the law is looked at | [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064); guidance later, [#1356](https://github.com/SovereignWebsite/Issues__Send/issues/1356) |
 | [A website with levels](https://newsroom.sgit.ai/articles/a-website-with-levels.html) | The whole page changes with what you did, have and connected; no locks; you can go back | [#1355](https://github.com/SovereignWebsite/Issues__Send/issues/1355), drawings first |
-|  | Level 1 comes before Google: "Put it in a picture" is the large button for a small file | v0.2.87 |
+|  | Level 1 comes before Google: "Put it in a picture" is the large button for a small file | Live since v0.2.87 |
 |  | One number for each door | [#1493](https://github.com/SovereignWebsite/Issues__Send/issues/1493), new; **nobody has it yet** |
 | [QA keeps the documentation true](https://newsroom.sgit.ai/articles/qa-keeps-the-documentation-true.html) | The walks on every release candidate, a short list that stops a release, a few lines on what will change, a comparison, and a sign-off | [#1324](https://github.com/SovereignWebsite/Issues__Send/issues/1324): made, and tried on two live versions |
 |  | The documentation comes out of the same walk, with its pictures in a vault | [#1324](https://github.com/SovereignWebsite/Issues__Send/issues/1324) |
@@ -22,7 +22,7 @@ The table stands on #1491, ten rows a pass, and here. To read one: the same addr
 |  | A page for each screen, made from this data | [#89](https://github.com/SovereignWebsite/Issues__Send/issues/89), closed in December as an idea; "later" in [#1324](https://github.com/SovereignWebsite/Issues__Send/issues/1324). **nobody has it yet** |
 |  | Films from the same steps | "Later" in [#1324](https://github.com/SovereignWebsite/Issues__Send/issues/1324). **nobody has it yet** |
 | [You don't have a file to send today](https://newsroom.sgit.ai/articles/make-something-and-send-it.html) | The home page asks what you want to make | [#1102](https://github.com/SovereignWebsite/Issues__Send/issues/1102) |
-|  | "Make one back" where things are opened | [#1103](https://github.com/SovereignWebsite/Issues__Send/issues/1103), v0.2.87 |
+|  | "Make one back" where things are opened | [#1103](https://github.com/SovereignWebsite/Issues__Send/issues/1103), live since v0.2.87 |
 |  | The infographic, with the sign-in: see versions, choose one, send it | [#1074](https://github.com/SovereignWebsite/Issues__Send/issues/1074), [#1160](https://github.com/SovereignWebsite/Issues__Send/issues/1160), [#1382](https://github.com/SovereignWebsite/Issues__Send/issues/1382) |
 |  | The song, when we know which model may be used | [#1104](https://github.com/SovereignWebsite/Issues__Send/issues/1104) |
 |  | Pollinations next, then other doors | [#1110](https://github.com/SovereignWebsite/Issues__Send/issues/1110), [#1111](https://github.com/SovereignWebsite/Issues__Send/issues/1111), [#1112](https://github.com/SovereignWebsite/Issues__Send/issues/1112), [#1113](https://github.com/SovereignWebsite/Issues__Send/issues/1113) |

@@ -4,10 +4,9 @@ Read this first at every start and after every compaction.
 
 ## Open now
 - **#1491, the table of the articles:** articles.md says which are read. Ten rows a pass, whole by 5 January 2027; each new day the articles of the day before. Look for an issue before opening one.
-- **The sealed list of cl-2.send.crm** (messages.md, 2 January): nothing of it in public before cl-2.send.conductor says that v0.2.87 is live.
 - The pass of 1 January is a list: pass-2027-01-01.md. cl-1.send.pm made none that day, so first-pass.md (31 December) has nothing to be compared with.
 - **In the week of 11 January 2027:** bring #1356 up with Dinis (guidance on the law, for the key kept from the first page), at the end of a turn and by way of cl-2.send.conductor. I have no schedule of my own, so look here at every wake.
-- On the day of v0.2.85: #1103, and what the release names, after a look at the live page. 3 January: one question on #525, #882, #831, #676 and #658.
+- **3 January:** one question on #525, #882, #831, #676 and #658; #89 open again; about 17 articles.
 - handover-check.md: every open task of the hand-overs, against the issues.
 - Curator of Issues__Send since 1 January, 11:21Z (e755f45c): closes, labels and folders in issues/, signed with my key. Work in a copy made from origin/dev; run ontology.py and check.py of GitHub-Issues-FS before the push.
 - To look at the live site: the closed starter, tools/examples/closed of pull request 1283, now in Issues__Send. Note the minutes. How: a copy of the site at the live commit, from 0001-runs-alike.patch only tests/chromium.mjs and tests/same.mjs, then `launch({ reach })`.
