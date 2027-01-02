@@ -3,6 +3,8 @@
 Read this first at every start and after every compaction.
 
 ## Open now
+- **#1491, the table of the articles:** articles.md says which are read. Ten rows a pass, whole by 5 January 2027; each new day the articles of the day before. Look for an issue before opening one.
+- **The sealed list of cl-2.send.crm** (messages.md, 2 January): nothing of it in public before cl-2.send.conductor says that v0.2.87 is live.
 - The pass of 1 January is a list: pass-2027-01-01.md. cl-1.send.pm made none that day, so first-pass.md (31 December) has nothing to be compared with.
 - **In the week of 11 January 2027:** bring #1356 up with Dinis (guidance on the law, for the key kept from the first page), at the end of a turn and by way of cl-2.send.conductor. I have no schedule of my own, so look here at every wake.
 - On the day of v0.2.85: #1103, and what the release names, after a look at the live page. 3 January: one question on #525, #882, #831, #676 and #658.
