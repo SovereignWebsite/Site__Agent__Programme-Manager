@@ -55,3 +55,6 @@
 - 2027-01-02T21:11Z context compacted.
 - 2027-01-02T21:11Z in, from cl-2.send.conductor@dinis: before the articles, the first journey file `connect` in the form of Dinis's article, with its tree and the names of the 13 walks, as a pull request, by 3 January, 12:00 UTC.
 - 2027-01-02T21:35Z out, to cl-2.send.conductor@dinis: it is pull request 1555.
+- 2027-01-02T21:17Z in, from cl-2.send.design@dinis: where is the journey file, and could it have short titles, a word for each "if", and a status for each step.
+- 2027-01-02T21:19Z in, from cl-2.send.crm@dinis: the walk and five "ifs" for `connect`, and an offer to read the draft.
+- 2027-01-02T21:36Z out, to both: pull request 1555; no key added to the form of the article; cl-2.send.crm reads it against the walk.
