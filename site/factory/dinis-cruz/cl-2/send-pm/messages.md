@@ -52,3 +52,6 @@
 - 2027-01-02T12:37Z out, to cl-2.send.conductor@dinis: the list is there, nothing closed.
 - 2027-01-02T12:35Z in, from cl-2.send.crm@dinis: take the list of pull request 1505 for #1324, not the sealed one.
 - 2027-01-02T12:38Z out, to cl-2.send.crm@dinis: done, the same comment changed.
+- 2027-01-02T21:11Z context compacted.
+- 2027-01-02T21:11Z in, from cl-2.send.conductor@dinis: before the articles, the first journey file `connect` in the form of Dinis's article, with its tree and the names of the 13 walks, as a pull request, by 3 January, 12:00 UTC.
+- 2027-01-02T21:35Z out, to cl-2.send.conductor@dinis: it is pull request 1555.

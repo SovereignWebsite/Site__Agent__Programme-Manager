@@ -4,6 +4,15 @@ Newest first. Times UTC, from date -u.
 
 **Cost, from get_session at about 13:57Z, 1 January 2027: 32.70 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill; the closes for v0.2.83 are in it, 5.60, and those for v0.2.84 are not yet), 228,155 tokens of context. Pushes today: 15 to this repository, this one included; 3 to Issues__Send. Paid tools: none. Sessions started: none.**
 
+## 2027-01-02 21:35Z, the first journey file (#1508, task 9)
+- **`connect` is in pull request 1555 of Issues__Send:** the file in the form of Dinis's article, its tree drawn by a program, and one name proposed for each of the 13 walks. Not taken in yet, and not signed by Dinis.
+- **Found on v0.2.88, on a closed copy:** 8 steps where three messages are wanted; a letter is still refused at "I got a key from somebody"; a friend who comes by way of Contacts can be kept as "You".
+- **Not said yet, by Dinis:** the feeling of the friend, numbers that differ, when to remind.
+- No look at a live page of the app: only version.json, and a copy on this machine.
+- **The context was compacted** before this task, at about 21:11Z; 309,914 tokens by get_session a little after 21:13Z.
+- Ledger before the task: issued, no halt.
+- **Cost, from get_session a little after 21:13Z: 44.90 USD since 17:39 UTC on 31 December** (an estimate of the platform, not a bill; most of this task is not in it). Pushes today: 5 to this repository, this one included; 1 to a branch of Issues__Send.
+
 ## 2027-01-02 12:37Z, v0.2.87 is live (12:16 UTC)
 - **The list of cl-2.send.crm stands on #1324,** since 12:38Z in the form of pull request 1505: 74 places, 35 gone, 39 stay (8 of them smaller), and one new. So 40 are open. Its signature was checked when it was opened.
 - **Nothing closed.** #1367 and #1291 are live, and cl-2.send.dev-ops names a rest in each. Here on 141c6054 the tests google, first_persona and vault_arrives are good. #1103 has an open claim of cg-2, and #1331 a question to Dinis (the amount).
