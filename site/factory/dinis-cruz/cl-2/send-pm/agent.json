@@ -18,7 +18,7 @@
   "signing_fingerprint": "sha256:7c616330da51c20b"
  },
  "home": "SovereignWebsite/Site__Agent__Programme-Manager, area site/factory/dinis-cruz/cl-2/send-pm/",
- "state": "curator of Issues__Send since 1 January 2027, 11:21Z; seven issues closed as done so far; next: the closes for v0.2.85, the pass of 2 January",
+ "state": "curator of Issues__Send; the table of the newsroom's articles (#1491), 10 of 60 read; next: ten more, and #89",
  "waiting_on": [
   {
    "what": "guidance on the law (#1356): bring it up with Dinis in the week of 11 January 2027",
@@ -27,5 +27,5 @@
   }
  ],
  "setup": "setup.json (agent.setup/1)",
- "updated": "2027-01-01T16:51Z"
+ "updated": "2027-01-02T11:36Z"
 }

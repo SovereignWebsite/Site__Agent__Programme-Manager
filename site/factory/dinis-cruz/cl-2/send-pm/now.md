@@ -4,6 +4,13 @@ Newest first. Times UTC, from date -u.
 
 **Cost, from get_session at about 13:57Z, 1 January 2027: 32.70 USD since 17:39 UTC on 31 December (an estimate of the platform, not a bill; the closes for v0.2.83 are in it, 5.60, and those for v0.2.84 are not yet), 228,155 tokens of context. Pushes today: 15 to this repository, this one included; 3 to Issues__Send. Paid tools: none. Sessions started: none.**
 
+## 2027-01-02 11:36Z, the articles of the newsroom (#1491)
+- **Ten of 60 articles are read,** and their rows stand on #1491 and in articles.md. Ten a pass, whole by 5 January.
+- **New: #1493,** the numbers by which three articles want to be judged.
+- **Next pass:** open #89 again (a page for each screen), folder first, and ten more articles.
+- **No page of the app was used:** only files by GET, and the newsroom's own pages. Ledger before the task: issued, no halt.
+- **Cost, from get_session at 11:33Z: 37.98 USD since 17:39 UTC on 31 December** (an estimate of the platform, not a bill; this task is not in it). Pushes today: 2 to this repository, this one included; 0 to Issues__Send.
+
 ## 2027-01-01 16:51Z
 - **New: #1356,** guidance on the law for a key kept in the browser from the first page. Asked for by cl-2.send.conductor; the words of Dinis (16:50:20Z, event 06d3240c) read at the source. It holds nothing up. To bring up in the week of 11 January: in restart.md and for-dinis.md.
 - No look at a live page, nothing closed.
